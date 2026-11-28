@@ -55,7 +55,7 @@
 | leviathan | 《利维坦》解读 | 第45期 | https://youtu.be/MnhY3ecGfKw |
 | the-protestant-ethic-and-the-spirit-of-capitalism | 《新教伦理与资本主义精神》解读 | 第46期 | https://youtu.be/N5-1_zujveA |
 
-## 二、文章页（深度长文解读，共 45 篇已发布）
+## 二、文章页（深度长文解读，共 47 篇已发布）
 
 页面地址规则：https://classic-reading.pages.dev/zh/articles/<文章 slug>/
 
@@ -105,7 +105,9 @@
 | when-belief-becomes-identity | 当信念成为身份：为什么纠正一个事实像是攻击一个人 | 第42期 | https://youtu.be/rtIUAOsaPsk |
 | the-style-is-not-the-signature | 风格不是作者的签名 | 第43期 | https://youtu.be/tGKgLga8ask |
 | effort-is-an-explanation-not-a-virtue | 努力是一种解释，不是一种美德 | 第44期 | https://youtu.be/9XLWquCItgQ |
-| a-ruler-ground-to-human-shape | 按人磨的尺子 | 第45期 | https://youtu.be/yyDjcVJco3c |
+| a-ruler-ground-to-human-shape | 按人磨的尺子 | 第45期 | https://youtu.be/F028MCdVkEQ |
+| the-part-a-book-should-never-hand-over | 一本书最不该被交出的部分 | 第46期 | https://youtu.be/lst76PK9Cr0 |
+| the-right-to-abandon-a-book | 放弃一本书的权利：为什么读不完有时是读对了 | 第47期 | https://youtu.be/FNQlY83ujSI |
 
 ## 三、待制作（已排期，发布后回填）
 
