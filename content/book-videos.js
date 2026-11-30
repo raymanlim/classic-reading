@@ -77,4 +77,6 @@ export const bookVideos = {
   'leviathan': { url: 'https://youtu.be/MnhY3ecGfKw', episode: '第45期' },
   // 2026-11-27 回填（第46期）
   'the-protestant-ethic-and-the-spirit-of-capitalism': { url: 'https://youtu.be/N5-1_zujveA', episode: '第46期' },
+  // 2026-11-30 回填（第47期）
+  'competitive-strategy': { url: 'https://youtu.be/LkC2Gt3HmlA', episode: '第47期' },
 };
