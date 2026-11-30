@@ -113,6 +113,8 @@ export const articleVideos = {
   'the-part-a-book-should-never-hand-over': { url: 'https://youtu.be/lst76PK9Cr0', episode: 46 },
   // 第 47 期（2026-11-27 回填）
   'the-right-to-abandon-a-book': { url: 'https://youtu.be/FNQlY83ujSI', episode: 47 },
+  // 第 48 期（2026-11-30 回填）
+  'who-makes-a-classic': { url: 'https://youtu.be/nLE3DPV5l9c', episode: 48 },
 };
 
 /** 「不做-清单指南类」：明确不会制作视频，永久留空 */
