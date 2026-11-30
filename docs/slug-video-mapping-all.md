@@ -56,7 +56,7 @@
 | the-protestant-ethic-and-the-spirit-of-capitalism | 《新教伦理与资本主义精神》解读 | 第46期 | https://youtu.be/N5-1_zujveA |
 | competitive-strategy | 《竞争战略》解读 | 第47期 | https://youtu.be/LkC2Gt3HmlA |
 
-## 二、文章页（深度长文解读，共 47 篇已发布）
+## 二、文章页（深度长文解读，共 48 篇已发布）
 
 页面地址规则：https://classic-reading.pages.dev/zh/articles/<文章 slug>/
 
@@ -109,6 +109,7 @@
 | a-ruler-ground-to-human-shape | 按人磨的尺子 | 第45期 | https://youtu.be/F028MCdVkEQ |
 | the-part-a-book-should-never-hand-over | 一本书最不该被交出的部分 | 第46期 | https://youtu.be/lst76PK9Cr0 |
 | the-right-to-abandon-a-book | 放弃一本书的权利：为什么读不完有时是读对了 | 第47期 | https://youtu.be/FNQlY83ujSI |
+| who-makes-a-classic | 谁让一本书成了经典：禁书目录、评奖与课程表 | 第48期 | https://youtu.be/nLE3DPV5l9c |
 
 ## 三、待制作（已排期，发布后回填）
 
