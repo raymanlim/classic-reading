@@ -57,7 +57,7 @@
 | competitive-strategy | 《竞争战略》解读 | 第47期 | https://youtu.be/LkC2Gt3HmlA |
 | das-kapital | 《资本论》解读 | 第48期 | https://youtu.be/Fqkf0n6mI_M |
 
-## 二、文章页（深度长文解读，共 48 篇已发布）
+## 二、文章页（深度长文解读，共 49 篇已发布）
 
 页面地址规则：https://classic-reading.pages.dev/zh/articles/<文章 slug>/
 
@@ -111,6 +111,7 @@
 | the-part-a-book-should-never-hand-over | 一本书最不该被交出的部分 | 第46期 | https://youtu.be/lst76PK9Cr0 |
 | the-right-to-abandon-a-book | 放弃一本书的权利：为什么读不完有时是读对了 | 第47期 | https://youtu.be/FNQlY83ujSI |
 | who-makes-a-classic | 谁让一本书成了经典：禁书目录、评奖与课程表 | 第48期 | https://youtu.be/nLE3DPV5l9c |
+| the-translation-goes-further | 译本走得更远：为什么长寿的经典都是被改写出来的 | 第49期 | https://youtu.be/6tEscQVbVyE |
 
 ## 三、待制作（已排期，发布后回填）
 
