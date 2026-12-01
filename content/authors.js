@@ -2449,6 +2449,48 @@ export const authors = {
     bio_en: 'American programmer and technical writer who has been writing about programming since 1985 and is a recognised figure in the Windows programming world. In 1994 he was one of only seven, and the only writer, to be awarded the Windows Pioneer Award jointly by Windows Magazine and Microsoft. His Programming Windows, now in its sixth edition, is one of the best-known books in the field. Code: The Hidden Language of Computer Hardware and Software, published by Microsoft Press in 1999, starts from a flashlight, Morse code and Braille and rebuilds logic gates, the adding machine, memory, the microprocessor, the operating system and the graphical interface layer by layer, and is widely treated as a watershed in computing popularisation, with a Goodreads score of 4.40 from more than ten thousand ratings. The simplified Chinese edition was translated by Zuo Fei and Xue Tongtong and published by the Publishing House of Electronics Industry in 2012; a second edition, translated by Zhang Jianfeng, was published by Machine Press in 2025.',
     ideas_zh: ['自下而上重建复杂系统：每一层的存在都由下一层的约束来解释，而不是先给结论再补解释', '编码先于计算：任何符号系统只要两种符号加上组合规则就能承载复杂含义，二进制并非因为计算机擅长算二而被选中', '聪明人的死路：十进制与机械方案看起来更自然却不可扩展，二进制加 von Neumann 架构胜出是因为更容易被搭出来'],
     ideas_en: ['Rebuilding complicated systems from the bottom, with each layer explained by the constraints of the one beneath rather than asserted and illustrated afterwards', 'Encoding comes before computation: any symbol system needs two symbols plus rules of combination to carry complex meaning, and binary was not chosen because computers are good at arithmetic in base two', 'The dead ends of clever people: decimal and mechanical schemes looked more natural yet would not scale, and binary plus the von Neumann architecture won because it was easier to build']
+  },
+  'juan-rulfo': {
+    name_en: 'Juan Rulfo',
+    name_zh: '胡安·鲁尔福',
+    life: '1917–1986',
+    nationality_zh: '墨西哥',
+    nationality_en: 'Mexican',
+    role_zh: '小说家、摄影师',
+    role_en: 'Novelist and photographer',
+    bio_zh: '墨西哥小说家、摄影师，1917 年生于哈利斯科州，1986 年卒于墨西哥城。他幼年父母双亡，由孤儿院抚养长大，后迁居墨西哥城，在移民局做职员。二十世纪四十年代他参与创办文学杂志并开始写作短篇小说，1953 年出版第一部小说集《燃烧的原野》（西语原名 El llano en llamas），1955 年推出中篇小说《佩德罗·巴拉莫》——那是他一生唯一的长篇。1956 年后他回到墨西哥城从事电影剧本写作，其中包括后来由卡洛斯·富恩特斯与加西亚·马尔克斯参与改编的《金鸡》。职业生涯后期他任职于墨西哥国立印第安研究所，以摄影记录墨西哥原住民生活。1970 年他获哈维尔·比利亚乌鲁蒂亚奖与墨西哥国家文学奖，1983 年获西班牙阿斯图里亚斯王子文学奖。他被称为拉丁美洲新小说的先驱，与诺奥克托维奥·帕斯、卡洛斯·富恩特斯并称墨西哥文学二十世纪后半叶的「三驾马车」。他生前只留下三部长短篇小说，中译本由译林出版社结集为「鲁尔福三部曲」（赵振江、屠孟超、张伟劼、金灿译），其《佩德罗·巴拉莫》另有人民文学出版社 1986 年以《人鬼之间》为名的单行本。',
+    bio_en: 'Mexican novelist and photographer, born in Jalisco in 1917 and dead in Mexico City in 1986. Orphaned young and raised in an orphanage, he moved to Mexico City and worked as a clerk in the immigration department. In the 1940s he helped found a literary magazine and began writing short stories; his first collection, El llano en llamas, known in Chinese as 燃烧的原野, appeared in 1953, and his novella Pedro Páramo came out in 1955, the only novel he ever wrote. From 1956 he worked in Mexico City on screenplays, among them El gallo de oro, later adapted with the involvement of Carlos Fuentes and Gabriel García Márquez. Later in his career he served at Mexico\'s National Indigenist Institute, photographing indigenous life. In 1970 he received the Javier Villaurrutia Award and the Mexican National Literature Prize, and in 1983 the Prince of Asturias Award for Literature. He is called the precursor of the new Latin American novel and, with Octavio Paz and Carlos Fuentes, one of the three leading figures of Mexican literature in the second half of the twentieth century. He left only three volumes of fiction; the Chinese translations are collected by Yilin Press as the Rulfo Trilogy, translated by Zhao Zhenjiang, Tu Mengchao, Zhang Weijie and Jin Can, while his Pedro Páramo also appeared in a 1986 People\'s Literature Publishing House single volume under the title 人鬼之间.',
+    ideas_zh: [
+      '把缺席写成在场：小说不靠事件推进，而靠声音推进，亡者的低语先于人物抵达，读者必须从一句话里拼出一个已死的人',
+      '超自然不需要解释：叙述者对亡魂的出现毫不惊讶，如同提及天气，于是魔幻无须被相信',
+      '家族暴力的循环：庄园主死后统治仍在，父权以鬼魂的形式继续在村庄里运作'
+    ],
+    ideas_en: [
+      'Writing absence as presence: the novel advances by voices rather than events, the murmurs of the dead arriving before their persons, so the reader must assemble a dead man out of a few sentences',
+      'The supernatural needs no explanation: the narrator meets the dead without the slightest astonishment, as one might note the weather, so the magic requires no belief',
+      'The cycle of family violence: after the hacienda master dies the rule persists, with patriarchy continuing to operate in the village in the form of ghosts'
+    ]
+  },
+  'qian-mu': {
+    name_en: 'Qian Mu',
+    name_zh: '钱穆',
+    life: '1895–1990',
+    nationality_zh: '中国',
+    nationality_en: 'Chinese',
+    role_zh: '历史学家、教育家',
+    role_en: 'Historian and educator',
+    bio_zh: '中国现代历史学家、教育家，1895 年生于江苏无锡，1990 年卒于台北，字宾四。他九岁入私塾，1912 年辍学后自学并任家乡中小学教师；1930 年因撰成《刘向歆父子年谱》成名，经顾颉刚推荐受聘为燕京大学国文讲师，此后历任北京大学、清华大学、西南联合大学、齐鲁大学、华西大学、四川大学、云南大学、江南大学等校教授。他撰《国史大纲》，坚持国人必对国史具有温情与敬意，被公推为中国通史最佳著作之一。1949 年秋他只身赴香港，1950 年创办新亚书院并任院长；1955 年获香港大学名誉博士学位，1960 年应邀赴美国耶鲁大学讲学，学期结束时获该校人文学名誉博士学位。1967 年他迁居台北双溪素书楼，1968 年膺选中央研究院院士，晚年专致于讲学与著述，谢世后骨灰散入太湖。他与陈垣、陈寅恪、吕思勉并称「史学四大家」。1952 年春他应邀作五次讲演，据讲稿整理成《中国历代政治得失》，以汉、唐、宋、明、清五代的政府组织、考试监察、赋税制度与兵役国防作横向比照，成为中文世界最常被引用的简明中国政治制度史；该书英译本 Merits and Demerits of Political Systems in Dynastic China 由章思英翻译，2019 年由 Springer 出版，2021 年外语教学与研究出版社出汉英对照本。',
+    bio_en: 'Chinese historian and educator, born in Wuxi, Jiangsu in 1895 and dead in Taipei in 1990, courtesy name Binsi. He entered a private school at nine, left it in 1912 to study on his own and then taught in primary and secondary schools in his home town; he came to prominence in 1930 with his monograph on the Liu Xiang and Liu Xin father and son, was recommended by Gu Jiegang to a lectureship in Chinese literature at Yenching University, and afterwards held posts at Peking University, Tsinghua University, Southwest Associated University, Qilu University, West China Union University, Sichuan University, Yunnan University and Jiangnan University. His An Outline of Chinese History insists that a people must hold their own national history with a tender respect and is widely taken as the finest general history of China. He left for Hong Kong alone in the autumn of 1949, founded New Asia College in 1950 and served as its president; he received an honorary doctorate from the University of Hong Kong in 1955 and, after lecturing at Yale in 1960, an honorary doctorate in humanities from that university. He moved to Shushulou in Shuangxi, Taipei, in 1967, was elected an Academician of the Academia Sinica in 1968, and spent his last years teaching and writing, his ashes being scattered in Lake Tai after his death. With Chen Yuan, Chen Yinke and Lü Simian he is known as one of the Four Great Historians of Modern China. In the spring of 1952 he was invited to give five lectures which became 中国历代政治得失, comparing the Han, Tang, Song, Ming and Qing across government organisation, examinations and censorship, taxation, and military service, and it became the most frequently cited concise political history of China in the Chinese language; the English translation, Merits and Demerits of Political Systems in Dynastic China, was translated by Zhang Siying, published by Springer in 2019 and issued in a bilingual edition by Foreign Language Teaching and Research Press in 2021.',
+    ideas_zh: [
+      '制度自根自生，须与人、事相配合：任何制度都必须与它所处的人事条件匹配，脱离条件的移植与模仿必然变形',
+      '中国历代政治既不封建，亦不专制，更不黑暗：不能用一个标签解释五个朝代千年的制度差异',
+      '用四个维度横切五个朝代：政府组织、考试监察、赋税制度、兵役国防——这套比较矩阵本身就是可迁移的分析工具'
+    ],
+    ideas_en: [
+      'Institutions grow from their own roots and must be matched to the people and circumstances of their time: any system detached from its conditions will deform on transplant or imitation',
+      'Chinese political history through the ages was neither feudal nor despotic nor dark, and no single label can explain five dynasties and a thousand years of institutional difference',
+      'Four dimensions cut across five dynasties, being the organisation of government, examinations and censorship, taxation, and military service and defence, and this comparative matrix is itself a transferable analytical instrument'
+    ]
   }
 };
 
