@@ -79,4 +79,6 @@ export const bookVideos = {
   'the-protestant-ethic-and-the-spirit-of-capitalism': { url: 'https://youtu.be/N5-1_zujveA', episode: '第46期' },
   // 2026-11-30 回填（第47期）
   'competitive-strategy': { url: 'https://youtu.be/LkC2Gt3HmlA', episode: '第47期' },
+  // 2026-12-01 回填（第48期）
+  'das-kapital': { url: 'https://youtu.be/Fqkf0n6mI_M', episode: '第48期' },
 };
