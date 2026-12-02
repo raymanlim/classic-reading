@@ -1,9 +1,9 @@
 # 视频链接映射总表（书籍页 + 文章页）
 
 用途：给经典书库网站的书籍页、文章页回填对应 YouTube 视频链接。按 slug 查找，名称供人工核对。
-更新日期：2026-12-01
+更新日期：2026-12-02
 
-## 一、书籍页（每天一本经典，共 47 本）
+## 一、书籍页（每天一本经典，共 48 本）
 
 页面地址规则：https://classic-reading.pages.dev/zh/books/<书 slug>/
 
@@ -56,6 +56,7 @@
 | the-protestant-ethic-and-the-spirit-of-capitalism | 《新教伦理与资本主义精神》解读 | 第46期 | https://youtu.be/N5-1_zujveA |
 | competitive-strategy | 《竞争战略》解读 | 第47期 | https://youtu.be/LkC2Gt3HmlA |
 | das-kapital | 《资本论》解读 | 第48期 | https://youtu.be/Fqkf0n6mI_M |
+| guns-germs-and-steel | 《枪炮、病菌与钢铁》解读 | 第49期 | https://youtu.be/6WiyOheP8po |
 
 ## 二、文章页（深度长文解读，共 49 篇已发布）
 

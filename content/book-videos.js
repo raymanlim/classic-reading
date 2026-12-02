@@ -81,4 +81,6 @@ export const bookVideos = {
   'competitive-strategy': { url: 'https://youtu.be/LkC2Gt3HmlA', episode: '第47期' },
   // 2026-12-01 回填（第48期）
   'das-kapital': { url: 'https://youtu.be/Fqkf0n6mI_M', episode: '第48期' },
+  // 2026-12-02 回填（第49期）
+  'guns-germs-and-steel': { url: 'https://youtu.be/6WiyOheP8po', episode: '第49期' },
 };
