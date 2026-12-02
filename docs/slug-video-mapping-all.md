@@ -58,7 +58,7 @@
 | das-kapital | 《资本论》解读 | 第48期 | https://youtu.be/Fqkf0n6mI_M |
 | guns-germs-and-steel | 《枪炮、病菌与钢铁》解读 | 第49期 | https://youtu.be/6WiyOheP8po |
 
-## 二、文章页（深度长文解读，共 49 篇已发布）
+## 二、文章页（深度长文解读，共 50 篇已发布）
 
 页面地址规则：https://classic-reading.pages.dev/zh/articles/<文章 slug>/
 
@@ -113,6 +113,7 @@
 | the-right-to-abandon-a-book | 放弃一本书的权利：为什么读不完有时是读对了 | 第47期 | https://youtu.be/FNQlY83ujSI |
 | who-makes-a-classic | 谁让一本书成了经典：禁书目录、评奖与课程表 | 第48期 | https://youtu.be/nLE3DPV5l9c |
 | the-translation-goes-further | 译本走得更远：为什么长寿的经典都是被改写出来的 | 第49期 | https://youtu.be/6tEscQVbVyE |
+| how-misreadings-keep-books-alive | 一本书的生命力藏在它的误读里：经典不是被读懂的，是被误读后活下来的 | 第50期 | https://youtu.be/0hVlNlghePQ |
 
 ## 三、待制作（已排期，发布后回填）
 

@@ -117,6 +117,8 @@ export const articleVideos = {
   'who-makes-a-classic': { url: 'https://youtu.be/nLE3DPV5l9c', episode: 48 },
   // 第 49 期（2026-12-01 回填）
   'the-translation-goes-further': { url: 'https://youtu.be/6tEscQVbVyE', episode: 49 },
+  // 第 50 期（2026-12-02 回填）
+  'how-misreadings-keep-books-alive': { url: 'https://youtu.be/0hVlNlghePQ', episode: 50 },
 };
 
 /** 「不做-清单指南类」：明确不会制作视频，永久留空 */
