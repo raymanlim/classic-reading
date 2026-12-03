@@ -2491,6 +2491,52 @@ export const authors = {
       'Chinese political history through the ages was neither feudal nor despotic nor dark, and no single label can explain five dynasties and a thousand years of institutional difference',
       'Four dimensions cut across five dynasties, being the organisation of government, examinations and censorship, taxation, and military service and defence, and this comparative matrix is itself a transferable analytical instrument'
     ]
+  },
+  'roland-barthes': {
+    name_en: 'Roland Barthes',
+    name_zh: '罗兰·巴特',
+    life: '1915–1980',
+    nationality_zh: '法国',
+    nationality_en: 'French',
+    role_zh: '思想家、符号学家、散文家',
+    role_en: 'Thinker, semiologist and essayist',
+    bio_zh: '法国思想家、符号学家与批评家，被视为萨特之后法国知识界的领袖人物，也是蒙田之后最有才华的散文家。他以索绪尔的语言学为基础建立符号学体系，《神话学》（1957）由《新文学》杂志的专栏文章结集而成，奠定结构主义文化分析的基础；1976 年出任法兰西学院文学符号学讲席教授，为该讲席首位学者。',
+    bio_en: 'French thinker, semiologist and critic, regarded as the leading figure in French intellectual life after Sartre and as the most gifted essayist since Montaigne. Working from Saussure’s linguistics he built a general semiology; Mythologies (1957), assembled from his columns in Les Lettres nouvelles, established the method of structuralist cultural analysis. In 1976 he took the chair of literary semiology at the Collège de France, the first holder of that chair.',
+    ideas_zh: [
+      '神话是把历史转成自然的二级符号系统',
+      '日常事物是最不显眼也最需要解释的意识形态现场',
+      '写作零度：语言的沉默与意识形态的自然化',
+      '可读文本与可写文本：读者与作者的两种处境'
+    ],
+    ideas_en: [
+      'Myth as a second-order semiological system that turns history into nature',
+      'Everyday objects as the least conspicuous and most in need of explanation sites of ideology',
+      'Writing degree zero: the silence of language and the naturalization of ideology',
+      'Readerly and writerly texts: two positions of reader and writer'
+    ]
+  },
+  'james-w-loewen': {
+    name_en: 'James W. Loewen',
+    name_zh: '詹姆斯·W·洛温',
+    life: '1942–2021',
+    nationality_zh: '美国',
+    nationality_en: 'American',
+    role_zh: '社会学家、历史教育研究者',
+    role_en: 'Sociologist and researcher in history education',
+    bio_zh: '美国社会学家、公共教育家，佛蒙特大学社会学荣退教授。他以社会学训练审视美国历史教育，1995 年出版《老师的谎言》，逐章核查十二种通行中学历史教科书，获美国图书奖与奥利弗·克伦威尔·库克斯奖，并撰有《谎言遍布美国》《日落之镇》等研究历史纪念物与教材的著作。2021 年 8 月 19 日于美国马里兰州去世。',
+    bio_en: 'American sociologist and public educator, professor emeritus of sociology at the University of Vermont. Trained in sociology and turned to American history education, he published Lies My Teacher Told Me in 1995 after checking twelve widely used high-school history textbooks line by line; it won the American Book Award and the Oliver Cromwell Cox Award. He also wrote Lies Across America and Sundown Towns on historical sites and textbooks. He died in Maryland on 19 August 2021.',
+    ideas_zh: [
+      '英雄化是一个石灰化的过程：把有血有肉的人变成完美造物',
+      '教科书因只给树与枝条、不给森林而扼杀意义与因果',
+      '爱国主义是谎言的主要温床，进步叙事替代了解释',
+      '教科书写作与选书是被制度与政治塑造的过程'
+    ],
+    ideas_en: [
+      'Hero-making is a process of calcification that turns flesh-and-blood people into perfect idols',
+      'Textbooks kill meaning and causation by giving trees and twigs but never the forest',
+      'Patriotism is the main incubator of lies, and the progress narrative substitutes for explanation',
+      'Textbook writing and selection are shaped by institutions and politics'
+    ]
   }
 };
 
