@@ -1,9 +1,9 @@
 # 视频链接映射总表（书籍页 + 文章页）
 
 用途：给经典书库网站的书籍页、文章页回填对应 YouTube 视频链接。按 slug 查找，名称供人工核对。
-更新日期：2026-12-02
+更新日期：2026-12-03
 
-## 一、书籍页（每天一本经典，共 48 本）
+## 一、书籍页（每天一本经典，共 49 本）
 
 页面地址规则：https://classic-reading.pages.dev/zh/books/<书 slug>/
 
@@ -57,8 +57,9 @@
 | competitive-strategy | 《竞争战略》解读 | 第47期 | https://youtu.be/LkC2Gt3HmlA |
 | das-kapital | 《资本论》解读 | 第48期 | https://youtu.be/Fqkf0n6mI_M |
 | guns-germs-and-steel | 《枪炮、病菌与钢铁》解读 | 第49期 | https://youtu.be/6WiyOheP8po |
+| poor-charlies-almanack | 《穷查理宝典》解读 | 第50期 | https://youtu.be/htFhe6vDrKM |
 
-## 二、文章页（深度长文解读，共 50 篇已发布）
+## 二、文章页（深度长文解读，共 51 篇已发布）
 
 页面地址规则：https://classic-reading.pages.dev/zh/articles/<文章 slug>/
 
@@ -114,6 +115,7 @@
 | who-makes-a-classic | 谁让一本书成了经典：禁书目录、评奖与课程表 | 第48期 | https://youtu.be/nLE3DPV5l9c |
 | the-translation-goes-further | 译本走得更远：为什么长寿的经典都是被改写出来的 | 第49期 | https://youtu.be/6tEscQVbVyE |
 | how-misreadings-keep-books-alive | 一本书的生命力藏在它的误读里：经典不是被读懂的，是被误读后活下来的 | 第50期 | https://youtu.be/0hVlNlghePQ |
+| the-complete-text-always-arrives-late | 经典的完整版总是迟到：删节、增补与伪造如何制造我们手中的"经典版本" | 第51期 | https://youtu.be/b9zZgQaJXHA |
 
 ## 三、待制作（已排期，发布后回填）
 

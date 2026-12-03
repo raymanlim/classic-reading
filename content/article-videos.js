@@ -119,6 +119,8 @@ export const articleVideos = {
   'the-translation-goes-further': { url: 'https://youtu.be/6tEscQVbVyE', episode: 49 },
   // 第 50 期（2026-12-02 回填）
   'how-misreadings-keep-books-alive': { url: 'https://youtu.be/0hVlNlghePQ', episode: 50 },
+  // 第 51 期（2026-12-03 回填）
+  'the-complete-text-always-arrives-late': { url: 'https://youtu.be/b9zZgQaJXHA', episode: 51 },
 };
 
 /** 「不做-清单指南类」：明确不会制作视频，永久留空 */

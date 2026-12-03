@@ -83,4 +83,6 @@ export const bookVideos = {
   'das-kapital': { url: 'https://youtu.be/Fqkf0n6mI_M', episode: '第48期' },
   // 2026-12-02 回填（第49期）
   'guns-germs-and-steel': { url: 'https://youtu.be/6WiyOheP8po', episode: '第49期' },
+  // 2026-12-03 回填（第50期）
+  'poor-charlies-almanack': { url: 'https://youtu.be/htFhe6vDrKM', episode: '第50期' },
 };
