@@ -121,6 +121,8 @@ export const articleVideos = {
   'how-misreadings-keep-books-alive': { url: 'https://youtu.be/0hVlNlghePQ', episode: 50 },
   // 第 51 期（2026-12-03 回填）
   'the-complete-text-always-arrives-late': { url: 'https://youtu.be/b9zZgQaJXHA', episode: 51 },
+  // 第 52 期（2026-12-04 回填）
+  'written-to-one': { url: 'https://youtu.be/UFEYlJJ_NBI', episode: 52 },
 };
 
 /** 「不做-清单指南类」：明确不会制作视频，永久留空 */
