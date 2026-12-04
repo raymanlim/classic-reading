@@ -2537,6 +2537,34 @@ export const authors = {
       'Patriotism is the main incubator of lies, and the progress narrative substitutes for explanation',
       'Textbook writing and selection are shaped by institutions and politics'
     ]
+  },
+
+  'elena-ferrante': {
+    name_en: 'Elena Ferrante',
+    name_zh: '埃莱娜·费兰特',
+    life: '1943–',
+    nationality_zh: '意大利',
+    nationality_en: 'Italian',
+    role_zh: '作家',
+    role_en: 'Novelist',
+    bio_zh: '意大利当代作家，本名至今未公开，自 1992 年首部小说《烦人的爱》起始终以笔名写作，从不接受当面采访，也未留下任何公开照片。她的代表作「那不勒斯四部曲」（意大利文原版 2011—2014 年由 Edizioni e/o 出版）以战后那不勒斯一个贫困街区为背景，讲述埃莱娜与莉拉两个女孩跨越六十年的友谊与命运，全球销量逾千万册。第四部《失踪的孩子》获意大利斯特雷加奖与国际布克奖提名。2016 年入选《时代》周刊「全球百大影响力人物」，同年获《金融时报》「年度女性」；HBO 剧集《我的天才女友》自 2018 年起播至第四季。',
+    bio_en: 'Italian contemporary novelist whose real identity has never been made public. Since her debut, Troubling Love, in 1992 she has published only under a pen name, granting no in-person interviews and leaving no public photographs. Her best-known work, the Neapolitan Novels (published in Italian by Edizioni e/o between 2011 and 2014), is set in a poor neighbourhood on the outskirts of postwar Naples and follows two girls, Elena and Lila, across sixty years; it has sold more than ten million copies worldwide. The fourth volume, The Story of the Lost Child, was nominated for the Premio Strega and the International Booker Prize. Time included her among the 100 Most Influential People in 2016, and the Financial Times named her Woman of the Year the same year; the HBO adaptation My Brilliant Friend has run through four seasons since 2018.',
+    ideas_zh: ['笔名与匿名写作', '「那不勒斯四部曲」', '战后意大利的阶层与女性处境', '成长小说（bildungsroman）的写法'],
+    ideas_en: ['Writing under a pen name', 'The Neapolitan Novels', 'Class and female experience in postwar Italy', 'The bildungsroman form']
+  },
+
+  'wu-jun': {
+    name_en: 'Jun Wu',
+    name_zh: '吴军',
+    life: '1967–',
+    nationality_zh: '华裔美国',
+    nationality_en: 'Chinese-American',
+    role_zh: '计算机科学家、作家、投资人',
+    role_en: 'Computer scientist, writer and investor',
+    bio_zh: '华裔美国计算机科学家、畅销书作家与风险投资人，1967 年 4 月生于北京，毕业于清华大学计算机系与电子工程系（本科、硕士），1996 年赴美，2002 年获约翰·霍普金斯大学计算机科学博士学位。在清华与霍普金斯期间专攻语音识别、自然语言处理与统计语言模型，曾获 1995 年全国人机语音智能接口会议最佳论文奖与 2000 年 Eurospeech 最佳论文奖。2002 年加入谷歌，与同事开创网络搜索反作弊研究领域并主导中日韩文搜索算法设计，2010 至 2012 年任腾讯主管搜索的副总裁，后任丰元资本创始合伙人、上海交通大学客座教授。《数学之美》由他 2006 年起在谷歌黑板报连载的系列文章结集而成，原刊文章获得上百万次点击，该书第一版获国家图书馆第八届文津图书奖。',
+    bio_en: 'Chinese-American computer scientist, bestselling author and venture investor, born in Beijing in April 1967. He took his undergraduate and master\'s degrees in computer science and electronic engineering at Tsinghua University, went to the United States in 1996 and received his PhD in computer science from Johns Hopkins in 2002. At Tsinghua and Johns Hopkins he worked on speech recognition, natural language processing and statistical language models, winning the best-paper award at the 1995 national conference on human-machine voice interfaces and the Eurospeech best-paper award in 2000. He joined Google in 2002, where he co-founded the search anti-spam research area with colleagues and designed the Chinese, Japanese and Korean search algorithms; he was then vice president in charge of search at Tencent from 2010 to 2012, and later founding partner of Amino Capital and visiting professor at Shanghai Jiao Tong University. The Beauty of Mathematics grew out of the series he wrote for Google\'s Blackbar from 2006, whose online posts drew over a million clicks; the book\'s first edition won the eighth Wenjin Book Award of the National Library of China.',
+    ideas_zh: ['信息论与统计语言模型', '化繁为简的建模准则', '谷歌中日韩文搜索算法与反作弊', '数学的极限与机器智能的可计算边界'],
+    ideas_en: ['Information theory and statistical language models', 'Modelling by simplifying', 'Google\'s CJK search algorithms and anti-spam research', 'The limits of mathematics and the computability boundary of machine intelligence']
   }
 };
 
