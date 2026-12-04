@@ -85,4 +85,6 @@ export const bookVideos = {
   'guns-germs-and-steel': { url: 'https://youtu.be/6WiyOheP8po', episode: '第49期' },
   // 2026-12-03 回填（第50期）
   'poor-charlies-almanack': { url: 'https://youtu.be/htFhe6vDrKM', episode: '第50期' },
+  // 2026-12-04 回填（第51期）
+  'the-road-to-serfdom': { url: 'https://youtu.be/rexf2Z2CO4A', episode: '第51期' },
 };
