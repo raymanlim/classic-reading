@@ -1,0 +1,16 @@
+{
+  "date": "2026-10-30",
+  "file": "daily-2026-10-30.js",
+  "books": [
+    {
+      "slug": "the-making-of-the-english-working-class",
+      "field": "why_read_zh",
+      "evidence": "经典性证据：① 维基百科有独立书籍条目；② 《泰晤士报文学增刊》（Times Literary Supplement）刊发长评，称「任何对英国人民历史有兴趣的人都不应错过这本书」；③ 入选 Modern Library 二十世纪百部最佳非虚构第 30 位；④ 被开放大学（Open University）列为早期指定教材。"
+    },
+    {
+      "slug": "the-soul-of-a-new-machine",
+      "field": "why_read_zh",
+      "evidence": "经典性证据：① 维基百科有独立书籍条目；② 1982 年获普利策通用非虚构奖（Pulitzer Prize for General Nonfiction）；③ 1982 年获美国国家图书奖非虚构类奖（National Book Award for Nonfiction）；④ 《纽约时报书评》刊发长篇评论（Samuel C. Florman，1981 年 8 月 23 日）。"
+    }
+  ]
+}

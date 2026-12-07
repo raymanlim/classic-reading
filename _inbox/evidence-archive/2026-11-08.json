@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-08",
+  "file": "daily-2026-11-08.js",
+  "books": [
+    {
+      "slug": "the-dawn-of-everything",
+      "field": "why_read_zh",
+      "evidence": "经典性证据：① 维基百科有独立书籍条目 The Dawn of Everything（2021-10-19 由 Allen Lane 首版，作者 David Graeber & David Wengrow，条目含方法论批评与学术接受专节，非仅作者页提及）；② 权威书评媒体长评：The New Yorker（Gideon Lewis-Kraus，〈Early Civilizations Had It All Figured Out〉）、The New York Review of Books（Kwame Anthony Appiah 与 David Wengrow 的长篇论战〈The Roots of Inequality〉）、The Guardian（David Priestland，〈Inequality is not the price of civilisation〉）、Times Literary Supplement（Richard Handler，〈Prehistory without hierarchy〉）。两项分属维基百科与权威书评媒体两个不同来源类型。补充荣誉不计入门槛项：2022 年 Orwell Prize for Political Writing 决选、Sunday Times / Observer / BBC History 年度图书、国家图书馆文津图书奖、2025 年 J.I. Staley Prize、译成 30 余种语言。时间检验：首版至 2026-11-08 已满 5 年 20 天，满足 ≥5 年。中文版为九州出版社 2024-9 正式引进，ISBN 9787522527949；该中文版豆瓣 8.3 分、1228 人评价，低于 8.5 分门槛，故不作为门槛证据计入。Goodreads 评分与评价人数、微信读书推荐值本次均未获取，不列为证据。"
+    },
+    {
+      "slug": "designing-data-intensive-applications",
+      "field": "why_read_zh",
+      "evidence": "经典性证据：① 豆瓣读书中文版《数据密集型应用系统设计》（中国电力出版社 2018-9，ISBN 9787519821968）为 9.6 分、1947 人评价，超过 8.5 分 / 1000 人门槛；② Goodreads 条目 23463279 为 4.69 分、11.4 thousand ratings、1,015 reviews，超过 4.0 分 / 5000 人门槛。两项分属中文读者平台与国际读者平台两个不同来源类型。维基百科无该书独立条目（本次查询返回「没有此名称的条目」），故不计入；Google Scholar 引用数、≥2 所顶尖大学课程必读书、权威书评媒体长评、微信读书推荐值本次均未获取，不列为证据。来源冲突与回避：Goodreads 详情页标 First published April 25, 2015，中文百科与 O\\'Reilly 版本信息为 2017 年 3 月，按「以出版社官网为准、回避有争议的细节」纪律，站点 year 取 2017 且不写具体月日。中文正式版信息以豆瓣条目为准；作者中文译名在正式渠道存在「马丁·科勒普曼」等不一致写法，按红线不自拟，author_zh 保留英文原名；维基百科无作者条目、本人公开主页未明示国籍，而中文来源有「英国剑桥大学研究员」、电商渠道标「[美]」的冲突，故国籍字段写「未获取」，不作推断。时间检验：2017 年首版，至 2026-11-08 已满 9 年，满足 ≥5 年。"
+    }
+  ]
+}

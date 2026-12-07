@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-13",
+  "file": "daily-2026-11-13.js",
+  "books": [
+    {
+      "slug": "1491-new-revelations-of-the-americas-before-columbus",
+      "field": "why_read_zh",
+      "evidence": "经典性证据（命中 3 项）：① 英文维基百科有独立书籍条目 1491: New Revelations of the Americas Before Columbus，记录 2005 年 Knopf 首版、2006 年 National Academies Communication Award、Kevin Baker 2005 年书评、High/Low Counters 之争、Clovis 共识动摇、玛雅崩溃的生态承载力解释及 contra Mann 的亚马逊研究，非仅作者页提及；② 权威奖项：2006 年 National Academies Communication Award 年度最佳图书，该奖授予帮助公众理解科学、工程或医学议题的最佳创造性作品（维基条目原文引述）；③ 权威书评媒体长评：The New York Times Book Review 2005 年 10 月 9 日刊 Kevin Baker 长评 \\'1491\\': Vanished Americans，称其处理方式 in the best scientific tradition, carefully sifting the evidence, never jumping to hasty conclusions，同时指出关于印第安人的几乎每件事都处于激烈争论之中。补充背景（不单独计入命中项）：④ 正式中文版中信出版社 2014 年 3 月（胡亦南译，ISBN 9787508644028），豆瓣该书作者简介页亦记载《1491》获美国国家学院传播奖年度最佳图书奖；⑤ 《华盛顿邮报》Alan Taylor、American Scientist 的 Michael Coe 等另有专评。三项命中分属百科独立条目、权威奖项与权威书评媒体三个不同来源类型。时间检验：2005 年首版，至 2026-11-13 已满 21 年，满足 ≥5 年。参考源说明：今日主题含 history，按规则先查安争鸣池（60 本，history 19 本）与 Hacker Books 池（history 8 本），前者多为中文通史与教材型条目、后者两本核心史著《人类新史》《原子弹秘史》已在库，均不达标，遂改走独立检索；HN 提及人数不作为经典性证据。未计入项：中文版豆瓣精确评分与评价人数本次未获取（检索片段曾出现 8.1，既未核实人数也低于 8.5 门槛），Goodreads 评分与人数未获取，微信读书推荐值未获取，Google Scholar 引用数未获取，均不编造。"
+    },
+    {
+      "slug": "normal-accidents",
+      "field": "why_read_zh",
+      "evidence": "经典性证据（命中 2 项）：① 英文维基百科有独立书籍条目 Normal Accidents，记录 1984 年 Basic Books 首版、三哩岛的启发、normal/system accidents 定义、复杂/紧耦合/灾难潜势三条件、冗余反噬的三种机制，并设独立 Readership 节与 New reactor designs 节，非仅作者页提及；② 学术引用（学术类口径，≥1000 门槛）：OpenAlex 收录该书 1985 年版被引 4,956 次、1984 年版 2,899 次、1999/2000 更新版 498 次；维基百科引 Perrow (2004) 与 Sagan《Learning from Normal Accidents》记载，截至 2003 年在 Social Sciences Citation Index 与 Science Citation Index 合计引用超过 1,000 次。说明：Google Scholar 精确数字本次未获取，故不声称命中 Google Scholar 这一具体子项，改以可核验的 OpenAlex 与 SSCI/SCI 数字列示，两个口径均远超 1,000，不编造。补充背景（不单独计入命中项）：③ Princeton University Press 官网为 1999 更新版设有独立书目页与内容概述，明确「复杂与线性交互、紧耦合与松耦合」两维框架；④ Nature 2011 年 9 月 22 日刊 Nick Pidgeon 的 In retrospect: Normal accidents（477: 404–405），维基条目引其称本书为 1980 年代改变安全与风险观念的思想进展提供了关键概念；⑤ 正式中译本 1988 年科学技术文献出版社，ISBN 9787502305604。两项命中分属百科独立条目与学术引用两个不同来源类型。时间检验：1984 年首版，至 2026-11-13 已满 42 年，满足 ≥5 年。参考源说明：今日主题含 technology，按规则先查 Hacker Books 池（technology 40 本），前列为 Clean Code、Code Complete、Introduction to Algorithms、Compilers、Design Patterns 等操作手册与教科书式通识，命中排除清单④，其余思想型条目多已在库，遂改走独立检索；HN 提及人数不作为经典性证据。未计入项：豆瓣英文版 8.4 分但仅 13 人评价（远低于 1000 人门槛）、中文版评分与评价人数本次未获取、Goodreads 页面本次返回错误未取得评分与人数、微信读书推荐值未获取；检索到的大学课程大纲把本书列在「拓展阅读」而非「必读」，且校属标注不一致，故不计入课程必读项，均不编造。"
+    }
+  ]
+}

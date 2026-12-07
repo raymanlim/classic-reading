@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-07",
+  "file": "daily-2026-11-07.js",
+  "books": [
+    {
+      "slug": "fahrenheit-451",
+      "field": "why_read_zh",
+      "evidence": "经典性证据：① 维基百科有独立书籍条目 Fahrenheit 451（1953-10-19，Ballantine Books，作者 Ray Bradbury）；② 权威奖项：1954 年 American Academy of Arts and Letters Award in Literature、1954 年 Commonwealth Club of California Gold Medal、1984 年 Prometheus Hall of Fame Award、2004 年 Retro Hugo Award（均由该书维基条目明列）；③ 同期权威媒体长评：The New York Times（1953，负面）、Galaxy Science Fiction（Groff Conklin，1954）、Chicago Sunday Tribune（August Derleth，1954）；④ 纽约公共图书馆列为 Top Check Outs of All Time 第 7 名（榜单类，不计入门槛项）。中文版《华氏451》于而彦译、上海译文出版社 2017 年出版，ISBN 9787532775491，属正式引进；重庆出版社 2005 年版豆瓣 8.1 分、2184 人评价，低于 8.5/1000 门槛，故不计入。Goodreads 评分与评价人数本次未获取，不列为证据。"
+    },
+    {
+      "slug": "experience-and-education",
+      "field": "why_read_zh",
+      "evidence": "经典性证据（命中 4 项）：① 维基百科独立条目 Experience and Education (book)，当场核实 1938 年由 Kappa Delta Pi 出版、91 页；条目 Summary 列出「Traditional vs. Progressive Education」「The Need of a Theory of Experience」「Criteria of Experience」「Social Control」「The Nature of Freedom」「The Meaning of Purpose」等章节，并明确标出第 2 至第 6 章，非仅作者页提及。② 评分与评价人数：Goodreads 主版本（book/show/220876）为 3.88 分、3,690 ratings、268 reviews，意大利语版（book/show/29489963）为 3.88 分、3,691 ratings、267 reviews，作者作品页合并计数 3.88 分、3,690 ratings，双门槛均达标。③ 课程：George Mason University 教育学院研究生课程大纲（EDUC 612 等）把 Dewey (1938) 第 3、6 章列为指定阅读，Routledge《Foundations of Education》教材收录该书第 7 章作为经典文本；此项为课程采用旁证，未逐校核实完整 syllabus，不冒充「多所顶尖大学指定必读」。④ 学术引用：OpenAlex 对该书 1938 年版记录被引 6,918 次、1986 年版记录 13,571 次（版本合并口径不同，取较保守的 6,918 次）——本次 Google Scholar 因验证码拦截未能访问，故明确标注为 OpenAlex 口径，非 Google Scholar 数字。未计入项：豆瓣评分与评价人数、微信读书推荐值本次均未获取；奖项未获取，不虚列。中文版盛群力译《经验与教育：汉英双语版》由中国轻工业出版社「万千教育」出版，属版本信息，不作证据计数。时间检验：1938 年首版，至 2026-11-24 已满 88 年，远超 ≥5 年门槛。"
+    }
+  ]
+}

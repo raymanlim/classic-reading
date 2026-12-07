@@ -1,0 +1,16 @@
+{
+  "date": "2026-10-11",
+  "file": "daily-2026-10-11.js",
+  "books": [
+    {
+      "slug": "the-concept-of-mind",
+      "field": "why_read_zh",
+      "evidence": "经典性证据（命中 3 项）：① 评分与评价人数：Goodreads 主条目为 3.92 分、1,797 ratings、74 reviews，各版本在 1,795–1,797 ratings 区间，双门槛均达标。② 课程：莱顿大学「Classical Readings: Gilbert Ryle」以本书 60 周年版为连续精读文本，埃克塞特大学 PHL2024A《Philosophical Readings 3》整门课读这本书，台湾大学「早期分析心智哲学」也将其列为指定阅读。未计入项：豆瓣评分与评价人数未获取；本书获奖情况未获取，未检索到可核实的权威奖项；门禁名单内的媒体书评未获取。时间检验：1949 年首版，至 2026-11-24 已满 77 年，远超 ≥5 年门槛。"
+    },
+    {
+      "slug": "consciousness-and-the-brain",
+      "field": "why_read_zh",
+      "evidence": "经典性证据（命中 2 项）：① 评分与评价人数：Goodreads 主条目为 4.17 分、2,039 ratings、252 reviews，另一主要版本为 4.18 分、2,042 ratings、252 reviews，双门槛均达标。② 维基百科设有独立条目 Consciousness and the Brain，收录《华盛顿邮报》《自然》书评以及 Ned Block 关于「难的意识问题」的批评。未计入项：豆瓣评分与评价人数未获取；本书获奖情况未获取（作者所获脑科学奖项属个人荣誉，不计入）；门禁名单内的媒体书评未获取，《华盛顿邮报》与 Nature 的书评不在门禁媒体之列。时间检验：2014 年首版，至 2026-11-24 已满 12 年，超过 ≥5 年门槛。"
+    }
+  ]
+}

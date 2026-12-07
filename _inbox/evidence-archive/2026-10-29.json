@@ -1,0 +1,16 @@
+{
+  "date": "2026-10-29",
+  "file": "daily-2026-10-29.js",
+  "books": [
+    {
+      "slug": "beloved",
+      "field": "why_read_zh",
+      "evidence": "经典性证据：① 维基百科有独立条目；② 1988 年获普利策小说奖（Pulitzer Prize for Fiction），1993 年作者获诺贝尔文学奖；③ 2006 年《纽约时报书评》组织的「过去 25 年最佳美国小说」评选中位列第一；④ 中译本《宠儿》（潘岳、雷格译，南海出版公司 2013 年版）豆瓣 8.5 分、2,187 人评价。"
+    },
+    {
+      "slug": "the-closing-of-the-american-mind",
+      "field": "why_read_zh",
+      "evidence": "经典性证据：① 维基百科有独立条目；② 权威书评媒体长评：London Review of Books（Alexander Nehamas）、Times Literary Supplement（David Rieff）、The New York Times（Christopher Lehmann-Haupt，1987）、The New Yorker（Matt Feeney，2012）；③ 在《纽约时报》非虚构类畅销榜连续四个月位居第一，精装销量近 50 万册；④ 中译本《美国精神的封闭》（战旭英译、冯克利校，译林出版社）豆瓣 8.7 分（评价人数未获取）。"
+    }
+  ]
+}

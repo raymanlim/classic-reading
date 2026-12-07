@@ -1,0 +1,16 @@
+{
+  "date": "2026-10-26",
+  "file": "daily-2026-10-26.js",
+  "books": [
+    {
+      "slug": "lord-of-the-flies",
+      "field": "why_read_zh",
+      "evidence": "经典性证据（命中 3 项）：① 评分与评价人数：Goodreads 主版本（William Golding, Lord of the Flies，首版 1954 年 9 月 17 日）当前 3.71 分、3,323,796 ratings、73,616 reviews，其他版本 ratings 数在 3,325,052–3,342,929 之间，双门槛均达标。② 奖项：作者戈尔丁于 1983 年获诺贝尔文学奖，Goodreads 作者页与维基条目均载明，授奖说明从本书讲起。③ 未计入项：Goodreads 将其归入「Read For School」常见课外读物，但具体大学指定书目本次未检索到可核验记录，未获取。时间检验：1954 年首版，至 2026-11-24 已满 72 年，远超 ≥5 年门槛。"
+    },
+    {
+      "slug": "emile-or-on-education",
+      "field": "why_read_zh",
+      "evidence": "经典性证据（命中 2 项）：① 评分与评价人数：Goodreads 英文版词条（Emile, or On Education，首版 1762 年）当前 3.57 分、5,367 ratings、442 reviews；另一版本 5,496 ratings、454 reviews，作者页汇总为 5,445 ratings，双门槛均达标。② 未计入项：本书遭查禁与流亡是出版史事实而非权威奖项；维基独立条目、媒体长评与大学采用情况本次未检索到可核验记录，奖项、媒体与教学采用未获取。时间检验：1762 年首版，至 2026-11-24 已满 264 年，远超 ≥5 年门槛。"
+    }
+  ]
+}

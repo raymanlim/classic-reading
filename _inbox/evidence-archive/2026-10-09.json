@@ -1,0 +1,16 @@
+{
+  "date": "2026-10-09",
+  "file": "daily-2026-10-09.js",
+  "books": [
+    {
+      "slug": "the-sleepwalkers",
+      "field": "why_read_zh",
+      "evidence": "经典性证据（命中 4 项）：① 评分与评价人数：Goodreads 主条目为 4.25 分、14,892 ratings、1,484 reviews，各版本在 14,892–15,144 ratings 区间，双门槛均达标。② 奖项：获 2015 年洛杉矶时报图书奖（历史类）（Los Angeles Times Book Prize, History），由出版社版本说明当场核实。③ 媒体：《纽约时报书评》(New York Times Book Review) 将其列入 2012 年度十佳图书。未计入项：豆瓣评分与评价人数未获取。时间检验：2012 年首版，至 2026-11-24 已满 14 年，超过 ≥5 年门槛。"
+    },
+    {
+      "slug": "artificial-intelligence-a-guide-for-thinking-humans",
+      "field": "why_read_zh",
+      "evidence": "经典性证据（命中 3 项）：① 评分与评价人数：Goodreads 主条目为 4.32 分、4,380 ratings、601 reviews，各版本在 4,373–4,390 ratings 区间，双门槛均达标。② 媒体：《纽约时报》(The New York Times) 刊文称「After reading Mitchell\\'s guide, you\\'ll know what you don\\'t know」，可用于校准对 AI 的判断。未计入项：本书获奖情况未获取，作者其他作品的荣誉不计入；豆瓣评分与评价人数未获取。时间检验：2019 年首版，至 2026-11-24 已满 7 年，超过 ≥5 年门槛。"
+    }
+  ]
+}

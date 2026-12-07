@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-06",
+  "file": "daily-2026-11-06.js",
+  "books": [
+    {
+      "slug": "pilgrim-at-tinker-creek",
+      "field": "why_read_zh",
+      "evidence": "经典性证据：① 1975 年普利策通用非虚构奖（Pulitzer Prize for General Nonfiction，获奖，时年 29 岁）；② 维基百科有独立书籍条目；③ 权威书评媒体长评：The New York Times（Eudora Welty）、Time（Melvin Maddocks）、Saturday Evening Post；④ 入选 Modern Library 二十世纪百佳非虚构（1998 年编委榜与读者榜双榜），并被选入美国高中与大学精读教材、平装本广泛用于大学高等语文课程。中文版《听客溪的朝圣》余幼珊译，广西师范大学出版社 2015 年出版，ISBN 978-7-5495-6383-8；该中文版豆瓣评分 8.2、587 人评价，未达 8.5/1000 门槛，故未计入证据。"
+    },
+    {
+      "slug": "weapons-of-math-destruction",
+      "field": "why_read_zh",
+      "evidence": "经典性证据：① 维基百科有独立书籍条目；② 2016 年美国国家图书奖非虚构类长名单（National Book Award for Nonfiction longlist，长名单提名，非获奖）；③ 2019 年获美国数学协会 Euler Book Prize（获奖）；④ 权威书评媒体长评：The New York Times Book Review（Clay Shirky，2016 年 10 月 3 日），另有 Science、Scientific American、Notices of the AMS 等专业刊物书评。中文版《算法霸权》马青玲译，中信出版社 2018 年 9 月出版，ISBN 9787508692067；Goodreads 与豆瓣的评分人数本次未获取，故不列为证据。"
+    }
+  ]
+}

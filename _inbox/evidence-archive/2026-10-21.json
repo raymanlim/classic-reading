@@ -1,0 +1,16 @@
+{
+  "date": "2026-10-21",
+  "file": "daily-2026-10-21.js",
+  "books": [
+    {
+      "slug": "an-essay-concerning-human-understanding",
+      "field": "why_read_zh",
+      "evidence": "经典性证据（命中 2 项）：① 评分：Goodreads 主条目为 3.86 分，当场核实。② 评价人数：同一条目 17,524 ratings、269 reviews（各版本 17,437–17,524 ratings），人数门槛达标。未计入项：豆瓣评分与评价人数未获取；维基百科独立条目未获取；权威奖项未获取；高校教学大纲与权威媒体长评未获取。时间检验：1690 年首版，至 2026-11-24 已满 336 年，远超 ≥5 年门槛。"
+    },
+    {
+      "slug": "the-blank-slate",
+      "field": "why_read_zh",
+      "evidence": "经典性证据（命中 3 项）：① 评分：Goodreads 主条目为 4.09 分，当场核实。② 评价人数：同一条目 25,765 ratings、1,230 reviews（各版本 25,687–25,765 ratings），人数门槛达标。③ 媒体：图书销售页引《经济学人》(Economist) 短评「Startling … This is a breath of air for a topic that has been politicized for too long」，并引《时代》周刊书评；来源为书页所引，未直接核对原刊。未计入项：豆瓣评分与评价人数未获取；维基百科独立条目未获取；奖项仅见销售页称入围 2003 年 Aventis Prize for Science Books，非规范所列权威奖项，奖项一项未获取；高校教学大纲未获取。时间检验：2002 年首版，至 2026-11-24 已满 24 年，远超 ≥5 年门槛。"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-01",
+  "file": "daily-2026-11-01.js",
+  "books": [
+    {
+      "slug": "the-left-hand-of-darkness",
+      "field": "why_read_zh",
+      "evidence": "经典性证据（命中 2 项）：① 评分与评价人数：Goodreads 主版本（Ursula K. Le Guin, The Left Hand of Darkness，首版 1969 年 3 月 1 日）当前 4.09 分、241,292 ratings、24,015 reviews，另一版本 240,001 ratings、23,818 reviews，双门槛均达标。② 未计入项：本书获雨果奖与星云奖，Goodreads 书页明确标注，但这两项不在门禁所列的奖项名称中，奖项一项不计入；维基独立条目、门禁所列媒体与大学采用情况本次未检索到可核验记录，未获取。时间检验：1969 年首版，至 2026-11-24 已满 57 年，远超 ≥5 年门槛。"
+    },
+    {
+      "slug": "mindstorms",
+      "field": "why_read_zh",
+      "evidence": "经典性证据（命中 2 项）：① 评分与评价人数：Goodreads 主版本（Seymour Papert, Mindstorms: Children, Computers, and Powerful Ideas，首版 1980 年）当前 4.31 分、872 ratings、101 reviews；1993 年 Basic Books 平装版为 4.33 分、783 ratings，作者页汇总 855 ratings，双门槛均达标。② 未计入项：部分版本页所附简介混入了其他图书的获奖文字，与本书无关，不予计入；维基独立条目、权威奖项、门禁所列媒体与大学采用情况本次未检索到可核验记录，未获取。时间检验：1980 年首版，至 2026-11-24 已满 46 年，远超 ≥5 年门槛。"
+    }
+  ]
+}
