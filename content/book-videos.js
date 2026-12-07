@@ -87,4 +87,6 @@ export const bookVideos = {
   'poor-charlies-almanack': { url: 'https://youtu.be/htFhe6vDrKM', episode: '第50期' },
   // 2026-12-04 回填（第51期）
   'the-road-to-serfdom': { url: 'https://youtu.be/rexf2Z2CO4A', episode: '第51期' },
+  // 2026-12-07 回填（第52期）
+  'sapiens': { url: 'https://youtu.be/Oszd4CWOYc0', episode: '第52期' },
 };
