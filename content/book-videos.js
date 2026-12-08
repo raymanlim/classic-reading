@@ -89,4 +89,6 @@ export const bookVideos = {
   'the-road-to-serfdom': { url: 'https://youtu.be/rexf2Z2CO4A', episode: '第51期' },
   // 2026-12-07 回填（第52期）
   'sapiens': { url: 'https://youtu.be/Oszd4CWOYc0', episode: '第52期' },
+  // 2026-12-08 回填（第53期）
+  'the-myth-of-sisyphus': { url: 'https://youtu.be/Z2WkmZ3j09g', episode: '第53期' },
 };
