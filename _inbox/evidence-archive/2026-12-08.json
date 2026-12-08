@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-08",
+  "file": "_inbox/2026-12-08.json",
+  "books": [
+    {
+      "slug": "war-and-peace",
+      "field": "books-vault-pool",
+      "evidence": "Books 全量池（content/sources/books-vault.js，2026-12-08 刷新）literature 分类收录 War and Peace / Leo Tolstoy / 1869；候选池仅作线索，不作经典性证据。"
+    },
+    {
+      "slug": "war-and-peace",
+      "field": "wikipedia-standalone-entry",
+      "evidence": "维基百科有《战争与和平》（War and Peace）独立条目；中文维基百科条目《战争与和平》载明作者托尔斯泰、俄语原著、1865—1869 年连载/出版。检索日期 2026-12-08。"
+    },
+    {
+      "slug": "war-and-peace",
+      "field": "goodreads-rating",
+      "evidence": "Goodreads War and Peace（Leo Tolstoy）4.17 分，381,057 人评分，22,501 篇评论；检索日期 2026-12-08（goodreads.com/book/show/2853168）。≥4.0 且 ≥5000 人。"
+    },
+    {
+      "slug": "war-and-peace",
+      "field": "douban-rating",
+      "evidence": "豆瓣读书《战争与和平》（人民文学出版社 2015 年版）9.4 分，12,356 人评价；检索日期 2026-12-08（经 douc.cc 转引豆瓣读书条目）。≥8.5 且 ≥1000 人。"
+    },
+    {
+      "slug": "war-and-peace",
+      "field": "time-100-books",
+      "evidence": "《时代周刊》史上最伟大的 100 部书籍书单收录《战争与和平》；检索日期 2026-12-08（豆瓣同主题豆列转引）。"
+    },
+    {
+      "slug": "what-is-life",
+      "field": "independent-search-rationale",
+      "evidence": "Books 全量池 4548 本 technology 与 HackerBooks 池 117 本中均无此书（2026-12-08 逐条检索确认），按流程走独立检索：维基百科 + 豆瓣/百度百科 + Goodreads + 出版社官网。"
+    },
+    {
+      "slug": "what-is-life",
+      "field": "wikipedia-standalone-entry",
+      "evidence": "英文维基百科有 What Is Life? 独立条目（What Is Life? The Physical Aspect of the Living Cell，1944，Erwin Schrödinger，Cambridge University Press，语言 English）；检索日期 2026-12-08（Wikiwand 镜像 en/What_is_life%3F）。"
+    },
+    {
+      "slug": "what-is-life",
+      "field": "goodreads-rating",
+      "evidence": "Goodreads What Is Life?（Erwin Schrödinger）4.12—4.13 分，约 8,026—8,193 人评分；检索日期 2026-12-08。≥4.0 且 ≥5000 人。"
+    },
+    {
+      "slug": "what-is-life",
+      "field": "douban-rating",
+      "evidence": "豆瓣读书具体评分与评价人数：未获取（本轮检索未取得可核验的豆瓣数值，故不用于凑门槛）。"
+    },
+    {
+      "slug": "what-is-life",
+      "field": "academic-reception",
+      "evidence": "维基百科载明 Watson 与 Crick 均将本书列为启发其研究的早期理论描述；剑桥大学出版社版本介绍称其为二十世纪伟大科学经典之一，Karl Popper 称其 beautiful and important book；检索日期 2026-12-08。"
+    }
+  ]
+}

@@ -2594,6 +2594,33 @@ export const authors = {
     ideas_en: ['The signalling model: the primary function of education is to certify the intelligence, conscientiousness and conformity students already have, and employers pay for the screening certificate rather than for what was taught', 'The mechanism of credential inflation: as education becomes affordable and universal the signal loses discriminating power, employers raise the bar in response, and everyone spends extra years to arrive at the same piece of paper', 'The sheepskin effect as evidence: the income jump in the year of graduation outruns the smooth accumulation a human-capital account predicts, which is exactly what signalling explains', 'Two policy directions: educational austerity, meaning steep cuts to public education spending, and more vocational education, on the argument that the occupational route pays better than the academic one for students unlikely to finish a four-year degree', 'Refutable: the estimate that eighty per cent of the return is signal has been called guesswork, and Bourdieu on education reproducing social stratification offers a competing frame, on which the programme entrenches privilege rather than dissolving it']
   },
 
+  'leo-tolstoy': {
+    name_en: 'Leo Tolstoy',
+    name_zh: '列夫·托尔斯泰',
+    life: '1828–1910',
+    nationality_zh: '俄国',
+    nationality_en: 'Russian',
+    role_zh: '小说家、道德思想家',
+    role_en: 'Novelist and moral thinker',
+    bio_zh: '俄国小说家与道德思想家，生于图拉省亚斯纳亚波利亚纳的贵族家庭。早期军旅经历与克里米亚战争为其写作提供了素材；1860 年代完成《战争与和平》，以拿破仑入侵俄国为轴心追问历史究竟由什么推动，随后写出《安娜·卡列尼娜》。1870 年代经历精神危机后，他把重心转向宗教与道德追问，写成《忏悔录》与《什么是艺术》，并主张以非暴力抵抗回应暴力；这一脉思想后来影响了甘地与马丁·路德·金。他的作品以对人物内心动作的细密追踪和对历史机制的直接辩论并存著称，既不是纯粹的故事，也不是纯粹的论文。',
+    bio_en: 'Russian novelist and moral thinker, born into an aristocratic family at Yasnaya Polyana in Tula province. His early military service and the Crimean War supplied material for his writing. In the 1860s he completed War and Peace, built around the 1812 invasion of Russia by Napoleon and the question of what actually drives history, followed by Anna Karenina. After a spiritual crisis in the 1870s he turned to religious and moral inquiry, writing A Confession and What Is Art?, and argued for non-violent resistance to violence; that current of thought later influenced Gandhi and Martin Luther King, Jr. His work is distinctive for placing minute tracking of inner movements alongside direct argument about historical mechanism, being neither pure story nor pure treatise.',
+    ideas_zh: ['历史合力论：伟人只是贴在事件上的标签，真正的动力来自无数微小行动的汇合', '自由与必然的并置：个人体验到的自由与历史尺度上的限定同时成立', '道德落在具体生活而非抽象理念之中', '非暴力抵抗的思想影响了甘地与马丁·路德·金'],
+    ideas_en: ['History as resultant force: great men are labels, while the real motion comes from the confluence of small acts', 'Freedom and necessity held together: experienced choice and historical constraint are both real', 'Morality lives in concrete life rather than abstract doctrine', 'Non-violent resistance as an influence on Gandhi and Martin Luther King, Jr.']
+  },
+
+  'erwin-schrodinger': {
+    name_en: 'Erwin Schrödinger',
+    name_zh: '埃尔温·薛定谔',
+    life: '1887–1961',
+    nationality_zh: '奥地利',
+    nationality_en: 'Austrian',
+    role_zh: '理论物理学家、量子力学奠基人之一',
+    role_en: 'Theoretical physicist and a founder of quantum mechanics',
+    bio_zh: '奥地利理论物理学家，量子力学的奠基人之一。1926 年提出波动力学与薛定谔方程，并证明其与海森堡等人的矩阵力学在数学上等价；1933 年因发展原子理论的富有成果的新形式与保罗·狄拉克共同获得诺贝尔物理学奖。纳粹德国时期他离开故土，几经辗转后于 1940 年受邀出任都柏林高等研究院理论物理学院首任院长，在那里停留十六年。1943 年 2 月他在都柏林圣三一学院发表以「生命是什么」为题的系列公开讲座，次年由剑桥大学出版社出版，提出生命体以负熵维持有序、遗传信息或存储于非周期性晶体之中；沃森与克里克均曾表示此书启发了他们对遗传信息存储的早期思考。他晚年继续思考意识与物质的关系，写下《心灵与物质》。',
+    bio_en: 'Austrian theoretical physicist and one of the founders of quantum mechanics. In 1926 he formulated wave mechanics and the Schrödinger equation, showing its mathematical equivalence to the matrix mechanics of Heisenberg and others, and in 1933 he shared the Nobel Prize in Physics with Paul Dirac for new productive forms of atomic theory. He left Nazi Germany and, after several stops, became the first director of the School of Theoretical Physics at the Dublin Institute for Advanced Studies in 1940, remaining there for sixteen years. In February 1943 he gave a series of public lectures at Trinity College, Dublin, under the title What Is Life?, published the following year by Cambridge University Press; the book proposed that an organism maintains order by feeding on negative entropy and that genetic information might be stored in an aperiodic crystal, an account both Watson and Crick acknowledged as an early inspiration. He continued to reflect on mind and matter in later work.',
+    ideas_zh: ['波动力学与薛定谔方程，奠定量子力学的数学形式之一', '1933 年与狄拉克共同获得诺贝尔物理学奖', '《生命是什么》以负熵与非周期性晶体解释生命与遗传，启发分子生物学的诞生', '《心灵与物质》把同一套追问延伸到意识问题'],
+    ideas_en: ['Wave mechanics and the Schrödinger equation as one of the mathematical foundations of quantum mechanics', 'Shared the 1933 Nobel Prize in Physics with Paul Dirac', 'What Is Life? explains life and heredity through negative entropy and the aperiodic crystal, helping to inspire molecular biology', 'Mind and Matter extends the same line of questioning to consciousness']
+  }
 };
 
 export default authors;
