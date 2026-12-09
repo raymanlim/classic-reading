@@ -91,4 +91,6 @@ export const bookVideos = {
   'sapiens': { url: 'https://youtu.be/Oszd4CWOYc0', episode: '第52期' },
   // 2026-12-08 回填（第53期）
   'the-myth-of-sisyphus': { url: 'https://youtu.be/Z2WkmZ3j09g', episode: '第53期' },
+  // 2026-12-09 回填（第54期）
+  'influence': { url: 'https://youtu.be/jEPJKXcQ414', episode: '第54期' },
 };
