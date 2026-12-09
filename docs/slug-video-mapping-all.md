@@ -63,7 +63,7 @@
 | the-myth-of-sisyphus | 《西西弗神话》解读 | 第53期 | https://youtu.be/Z2WkmZ3j09g |
 | influence | 《影响力》解读 | 第54期 | https://youtu.be/jEPJKXcQ414 |
 
-## 二、文章页（深度长文解读，共 52 篇已发布）
+## 二、文章页（深度长文解读，共 53 篇已发布）
 
 页面地址规则：https://classic-reading.pages.dev/zh/articles/<文章 slug>/
 
@@ -121,6 +121,7 @@
 | how-misreadings-keep-books-alive | 一本书的生命力藏在它的误读里：经典不是被读懂的，是被误读后活下来的 | 第50期 | https://youtu.be/0hVlNlghePQ |
 | the-complete-text-always-arrives-late | 经典的完整版总是迟到：删节、增补与伪造如何制造我们手中的"经典版本" | 第51期 | https://youtu.be/b9zZgQaJXHA |
 | written-to-one | 写给一个人的书：为什么最锋利的经典都不是写给所有人的 | 第52期 | https://youtu.be/UFEYlJJ_NBI |
+| the-threshold-decides-what-counts-as-work | 门槛决定什么算劳动：为什么同样的事在家里做就不算数 | 第55期 | https://youtu.be/adw55LqaIu0 |
 
 ## 三、待制作（已排期，发布后回填）
 

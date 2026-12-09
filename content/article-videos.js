@@ -123,6 +123,8 @@ export const articleVideos = {
   'the-complete-text-always-arrives-late': { url: 'https://youtu.be/b9zZgQaJXHA', episode: 51 },
   // 第 52 期（2026-12-04 回填）
   'written-to-one': { url: 'https://youtu.be/UFEYlJJ_NBI', episode: 52 },
+  // 第 55 期（2026-12-09 回填）
+  'the-threshold-decides-what-counts-as-work': { url: 'https://youtu.be/adw55LqaIu0', episode: 55 },
 };
 
 /** 「不做-清单指南类」：明确不会制作视频，永久留空 */
