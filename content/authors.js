@@ -2620,6 +2620,34 @@ export const authors = {
     bio_en: 'Austrian theoretical physicist and one of the founders of quantum mechanics. In 1926 he formulated wave mechanics and the Schrödinger equation, showing its mathematical equivalence to the matrix mechanics of Heisenberg and others, and in 1933 he shared the Nobel Prize in Physics with Paul Dirac for new productive forms of atomic theory. He left Nazi Germany and, after several stops, became the first director of the School of Theoretical Physics at the Dublin Institute for Advanced Studies in 1940, remaining there for sixteen years. In February 1943 he gave a series of public lectures at Trinity College, Dublin, under the title What Is Life?, published the following year by Cambridge University Press; the book proposed that an organism maintains order by feeding on negative entropy and that genetic information might be stored in an aperiodic crystal, an account both Watson and Crick acknowledged as an early inspiration. He continued to reflect on mind and matter in later work.',
     ideas_zh: ['波动力学与薛定谔方程，奠定量子力学的数学形式之一', '1933 年与狄拉克共同获得诺贝尔物理学奖', '《生命是什么》以负熵与非周期性晶体解释生命与遗传，启发分子生物学的诞生', '《心灵与物质》把同一套追问延伸到意识问题'],
     ideas_en: ['Wave mechanics and the Schrödinger equation as one of the mathematical foundations of quantum mechanics', 'Shared the 1933 Nobel Prize in Physics with Paul Dirac', 'What Is Life? explains life and heredity through negative entropy and the aperiodic crystal, helping to inspire molecular biology', 'Mind and Matter extends the same line of questioning to consciousness']
+  },
+
+  'john-holt': {
+    name_en: 'John Holt',
+    name_zh: '约翰·霍尔特',
+    life: '1923–1985',
+    nationality_zh: '美国',
+    nationality_en: 'American',
+    role_zh: '教育改革家、作家',
+    role_en: 'Education reformer and writer',
+    bio_zh: '美国教育改革家与作家，被视为在家自学运动的奠基人物之一。他早年在美国私立学校任教，与同事合作，一人授课、一人观察课堂互动，把观察写成教学手记。1964 年出版《孩子为何失败》(How Children Fail)，主张孩子天生热爱学习，是学校里对犯错与取悦老师的恐惧让他们变得「笨」；1967 年出版姊妹篇《孩子是如何学习的》。两书促成 1960 年代美国教育改革运动，全球销量数百万册、译成十余种语言。1968 至 1969 年他先后在哈佛大学教育研究所与加州大学伯克利分校任教，1977 年创办《无学校成长杂志》(Growing Without Schooling)，为在家自学家庭提供讨论园地。他一生著述十本，被《生活》杂志称为「理性的温和声音」。',
+    bio_en: 'An American education reformer and writer, widely regarded as a founding figure of the homeschooling movement. He taught in private schools and kept teaching journals, working with a colleague who observed classroom interaction while he taught. In 1964 he published How Children Fail, arguing that children are born eager to learn and that it is the fear of error and of pleasing the teacher that makes them appear stupid; the companion How Children Learn followed in 1967. Together the books helped spark the 1960s American education reform movement, selling millions of copies in more than a dozen languages. He taught at Harvard\'s Graduate School of Education and at UC Berkeley in 1968–69, and in 1977 founded Growing Without Schooling, a magazine for homeschooling families. Life Magazine called him "the gentle voice of reason".',
+    ideas_zh: ['孩子天生爱学习，是被教的过程让他们厌恶学习', '课堂是一场师生争夺优势的战争，恐惧与取悦扼杀了真实理解', '真懂与假懂之别：能背出算法不等于理解算法为何成立', '考试测不到真实学习，因为材料靠临时突击且无实际用途'],
+    ideas_en: ['Children love to learn; it is being taught that makes them hate it', 'The classroom is a battle for advantage where fear and approval-seeking crowd out real understanding', 'Knowing versus seeming to know: reproducing an algorithm is not understanding why it works', 'Achievement tests miss real learning because material is crammed and has no practical use']
+  },
+
+  'w-e-b-du-bois': {
+    name_en: 'W. E. B. Du Bois',
+    name_zh: 'W.E.B.杜波依斯',
+    life: '1868–1963',
+    nationality_zh: '美国',
+    nationality_en: 'American',
+    role_zh: '社会学家、历史学家、作家、民权运动领袖',
+    role_en: 'Sociologist, historian, writer and civil rights leader',
+    bio_zh: '美国社会学家、历史学家与作家，非裔美国思想史上的关键人物。他毕业于菲斯克学院，1890 年获哈佛大学学士学位，1894 年获哈佛历史学博士学位，曾赴柏林大学进修，并在亚特兰大大学教授经济学与历史学。1903 年出版《黑人的灵魂》(The Souls of Black Folk)，提出「双重意识」与「面纱」两个影响深远的概念，成为非裔美国文学的基石与社会学早期经典。他是全国有色人种协进会 (NAACP) 的创始人之一，1910 至 1934 年主编其机关刊物《危机》(The Crisis)，并推动泛非运动，被称为泛非主义之父。',
+    bio_en: 'An American sociologist, historian and writer, a central figure in African-American intellectual history. He graduated from Fisk College, earned his BA at Harvard in 1890 and a Harvard doctorate in history in 1894, studied at the University of Berlin, and taught economics and history at Atlanta University. In 1903 he published The Souls of Black Folk, introducing the enduring concepts of double consciousness and the veil; the book became a cornerstone of African-American literature and an early classic of sociology. He was a founder of the NAACP, edited its journal The Crisis from 1910 to 1934, and advanced the Pan-African movement, earning the name father of Pan-Africanism.',
+    ideas_zh: ['双重意识：以他人的眼光丈量自己的灵魂，一个身体里两种不协调的力争', '面纱隐喻：种族界限既遮蔽彼此认知，又赋予被隔绝者「第二重视觉」', '二十世纪的核心问题是肤色界限的问题', '反对布克·华盛顿的妥协路线，主张通过高等教育与公民权利争取平等'],
+    ideas_en: ['Double consciousness: measuring one\'s soul by the tape of a world that looks on in amused contempt and pity', 'The veil: the color line both blocks mutual recognition and grants a gift of second sight', 'The problem of the twentieth century is the problem of the color line', 'Against Booker T. Washington\'s accommodation, he argued for higher education and civil rights as the path to equality']
   }
 };
 
