@@ -10572,6 +10572,82 @@ The live question is plain: once observable differences are written out one by o
     questions_en: ['Why are skills absolute while signals are relative, and how does that gap make private returns exceed social ones?', 'Which educational benefits does signalling theory fail to explain, and how far do these counterexamples challenge Caplan?', 'Why is credential inflation a collective dilemma that nobody will exit first?'],
     answers_en: ['Skills add to total social capacity — if everyone learns another language, everyone gains. Signals only decide who stands where: one person\'s advantage comes from another\'s lag. So when families add education, the individual advances in the queue while its overall position is unchanged; the line merely grows longer and dearer, and private gain need not become social gain.', 'It struggles with the genuine improvements in cognition, health and civic participation among the educated, which cannot all be filed as proof of pre-existing traits. That is a real challenge: if a substantial part of education\'s return is a true increment, the radical call to cut subsidies runs ahead of what signalling theory can support.', 'Because the cost of exiting falls on the individual alone while the benefit is shared by those who stay in line. If one person quits, others move up a place and the quitter loses. So everyone keeps investing: individual choices stay rational while the collective result is waste.'],
     topics: ['education', 'class-and-inequality', 'decision-making']
+  },
+  {
+    id: 'note-282',
+    slug: 'what-is-life-the-question-not-the-answer',
+    book: 'what-is-life',
+    date: '2026-12-10',
+    voice: 'editorial',
+    key_insight_zh:
+      '这本小书真正留下的不是一个生命定义，而是一个问题：遗传信息如何以物理方式稳定保存。它为一个尚不存在的学科指定了任务，分子生物学的第一代研究者正是照着这份任务书工作的。',
+    key_insight_en:
+      'Schrodinger\'s little book left behind not a definition of life but a question: how can hereditary information be stably stored in physical terms? It assigned a task to a discipline that did not yet exist, and molecular biology\'s first generation worked from that brief.',
+    quote_zh: '',
+    quote_en: '',
+    thinking_zh:
+      '《生命是什么》1944 年出版，源自都柏林的一组讲座。作者是物理学家，不是生物学家。全书的核心动作是把生命问题翻译成物理学问题：一个生物体凭什么在热力学第二定律要求一切趋于平衡的宇宙中维持自身的有序。薛定谔给出的答案是「负熵」——生命靠从环境汲取秩序为生。\n\n真正改变生物学的是论遗传的那几章。当时基因还是抽象的遗传因子，薛定谔追问它的物理载体必须满足什么条件：既要编码复杂指令，又要稳定复制，还要容许偶发的突变。他提出「非周期晶体」这一设想——既不像重复晶格那样单调，也不像气体那样无序。这为当时还不知道该找什么的研究者指定了一个具体的寻找方向。\n\n这本书的力量在于提问而非作答。它把一个含混的「生命」概念拆成可操作的物理问题，于是新一代研究者知道该去找什么。一本被引用远多于被通读的书，其影响力恰恰来自它给出了任务的框架，而不是完成了任务。\n\n但这份成功也常被夸大。负熵在严格的热力学推敲下只是一个方便的比喻；非周期晶体在双螺旋被发现之后迅速失去具体意义——DNA 的结构既非他所设想的晶体，遗传密码的破译也依赖另一套完全不同的实验传统。把分子生物学的诞生归于一位物理学家的哲学式讲座，是后人追认的谱系，而不是实际的历史因果。\n\n更稳妥的读法是：这本书的价值不在它说对了什么，而在于示范了一种跨界提问的方式——用一门成熟学科的严格性，去逼问另一门学科尚且含混的基本概念。关键在于后来者是否把框架当作起点，而非结论。',
+    thinking_en:
+      'Published in 1944 from a lecture series in Dublin, What Is Life? was written by a physicist, not a biologist. Its central move is to translate the problem of life into a problem of physics: how can an organism maintain its order in a universe where the second law drives everything towards equilibrium? Schrodinger\'s answer is "negative entropy" — living things feed on order drawn from their environment.\n\nThe chapters that changed biology concern heredity. At a time when genes were still abstract factors, Schrodinger asked what a physical carrier would have to satisfy: encode complex instructions, copy itself stably, and yet permit occasional mutation. His notion of an "aperiodic crystal" — neither the monotony of a repeating lattice nor the disorder of a gas — gave researchers something concrete to look for. Crick and Watson belonged to that generation.\n\nThe book\'s power lies in asking rather than answering. It broke a vague concept into operable physical questions, so that a new generation knew what to seek. Its influence, measured in citations far more than in readers, comes from supplying the frame of a task rather than completing it.\n\nYet the success is often overstated. Negative entropy works as a convenient metaphor but grows troublesome under strict thermodynamic scrutiny; the aperiodic crystal lost its specific meaning once the double helix was found, and the deciphering of the genetic code drew on experimental traditions quite unlike Schrodinger\'s. Crediting a physicist\'s philosophical lectures with the birth of molecular biology is a retrospective genealogy, not a simple chain of cause.\n\nThe safer reading is this: the book\'s value is not in being right but in demonstrating a way of asking across disciplines — using the rigour of a mature field to press on another field\'s still-vague basics. That method can spark breakthroughs and can misdirect them; the point is to treat the frame as a starting point, never a conclusion.',
+    questions_zh: [
+      '为什么薛定谔选择用物理学的语言追问生命，而不是给出一个新的生物学定义？',
+      '「非周期晶体」的设想为什么既能激发分子生物学，又很快失去具体意义？',
+      '把分子生物学的诞生追溯到一本讲座结集的书，这种谱系叙述需要注意什么？',
+    ],
+    answers_zh: [
+      '因为当时的生物学缺少精确的基本概念，而热力学与量子力学已有成熟的严格性。用成熟学科的尺子去逼问含混的对象，能把「生命是什么」拆成可操作的物理问题。',
+      '它正确指出了遗传载体必须兼顾复杂编码、稳定复制与偶尔突变，为研究者指定了寻找方向；但双螺旋发现之后，实际结构既非他所设想的晶体，密码破译也依赖另一套实验传统，设想的具体内容随之失效。',
+      '要区分激发作用与实际因果。后来的研究者确实读过这本书并受其问题框架影响，但学科的建立依赖多个实验传统与机构条件。追认的谱系说明问题如何被提出，不能替代对历史过程的考察。',
+    ],
+    questions_en: [
+      'Why choose the language of physics to ask about life rather than offer a new biological definition?',
+      'Why could the idea of an aperiodic crystal both inspire molecular biology and quickly lose its specific meaning?',
+      'What caution is needed when tracing the birth of molecular biology back to a book of lectures?',
+    ],
+    answers_en: [
+      'Because biology then lacked precise basic concepts while thermodynamics and quantum mechanics had mature rigour. Applying a mature discipline\'s standards to a vague object turns "what is life" into operable physical questions.',
+      'It rightly saw that a genetic carrier must combine complex encoding, stable copying and occasional mutation, giving researchers a direction. But after the double helix, the actual structure was not the crystal imagined, and code deciphering relied on another experimental tradition; the specific proposal expired.',
+      'Distinguish inspiration from causation. Later researchers did read the book and inherit its frame, yet the discipline rests on several experimental traditions and institutional conditions. A retrospective genealogy shows how a question was posed; it cannot replace examination of the historical process.',
+    ],
+    topics: ['science-and-nature', 'philosophy', 'technology']
+  },
+  {
+    id: 'note-283',
+    slug: 'shooting-an-elephant-the-performance-of-decisiveness',
+    book: 'shooting-an-elephant-and-other-essays',
+    date: '2026-12-10',
+    voice: 'editorial',
+    key_insight_zh:
+      '奥威尔在这篇随笔里解剖的不是大象，而是开枪的殖民者：他扣扳机既不为象牙也不为安全，而是为了在旁观者面前表演一个果断的统治者。权力逼他扮演一个自己并不相信的角色。',
+    key_insight_en:
+      'In this essay the object dissected is not the elephant but the colonial officer who fires. Orwell shoots neither for ivory nor for safety but to perform decisiveness before onlookers; power compels a role the officer does not believe in.',
+    quote_zh: '',
+    quote_en: '',
+    thinking_zh:
+      '这篇随笔的叙事极为简省：一头象踩死了人，奥威尔作为殖民警察被召去处理，他本已打定主意不开枪，却在人群的注视下扣动了扳机。全篇最锋利的一笔是对动机的追认——行动的根据既不是象牙的价值，也不是公共安全，而是不愿在围观者面前显得软弱。\n\n关键在于观看的结构。人群站在那里，是被统治者，却以沉默的期待规定了统治者必须做什么。奥威尔由此看见殖民权力的悖论：表面上官员握有全部权威，实际上他被自己扮演的角色劫持——一个白人官员必须永远显得决断，否则统治的整出戏就会穿帮。那一枪是一次被迫的表演。\n\n这层洞察超出了殖民题材。任何靠「看起来如何」维持的权威，都会把行动者推向自己并不认同的行为。角色的要求先于个人的判断，面具长进了脸上；被要求演的人与被观看的人，在同一场戏里一同被扭曲。\n\n但把这篇随笔读成一则纯粹的反殖民寓言，会漏掉它自身的限度。叙述依赖一种坦白即解脱的预设：承认动机可耻，似乎就完成了道德清算。而对缅甸人的描写——他们的表情、沉默与期待——仍然经由一位殖民者的想象过滤，带着那个时代的偏见。文章批判了表演性的权力，却没有让叙述者真正离开观看者的位置。\n\n更值得保留的是那个机制性的发现：权力不只压在被统治者身上，它也反过来扭曲统治者，逼他把一份不属于自己的果断演出来。抓住这个机制，比判定奥威尔的政治立场更有价值。',
+    thinking_en:
+      'The narrative of this essay is spare. An elephant has killed a man; Orwell, a colonial police officer, is called to deal with it. He has decided not to shoot, yet fires before a crowd. The sharpest stroke is an admission about motive: the trigger is pulled neither for the value of ivory nor for public safety, but from an unwillingness to look weak before onlookers.\n\nWhat matters is the structure of looking. The crowd stands there as the ruled, yet its silent expectation dictates what the ruler must do. Orwell glimpses the paradox of colonial power: the officer appears to hold all authority while being held hostage by the role he plays. A white official must always seem decisive, or the theatre of rule breaks down. The shot is a forced performance.\n\nThat insight travels beyond the colonial setting. Any authority sustained by appearances pushes its agent towards acts the agent does not endorse. The demand of the role arrives before personal judgment; the mask grows into the face, and performer and watched are distorted in the same scene.\n\nBut reading the essay as a pure anti-colonial fable misses its limits. The narrative relies on the premise that confession brings release — naming a shameful motive seems to settle the moral account. Its portrait of the Burmese, their expressions and silences, still passes through a colonial imagination and carries the prejudices of its time. The piece attacks performative power without letting its narrator fully leave the position of the watcher.\n\nWhat survives is the mechanical discovery: power does not only press on the ruled, it also distorts the ruler, compelling a decisiveness that is not truly his. Grasping that mechanism matters more than settling Orwell\'s politics.',
+    questions_zh: [
+      '开枪的动机为什么既不是象牙的价值，也不是公共安全？',
+      '为什么说人群的沉默反而决定了统治者必须做什么？',
+      '这篇随笔在批判表演性权力的同时，自身保留了哪些局限？',
+    ],
+    answers_zh: [
+      '因为行动的真实根据是维持官员在围观者面前的形象。若不开枪就显得软弱，而软弱会戳破整个统治的戏，所以扣扳机是对角色的服从，而不是对利害的计算。',
+      '因为权威靠「看起来如何」维持。被统治者虽无正式权力，其期待却规定了统治者必须表演的果断；角色的要求先于个人判断，权力于是在两端同时造成扭曲。',
+      '它预设坦白动机就等于完成道德清算，且对缅甸人的描写仍经由殖民者的想象过滤，带着时代偏见。批判表演性的权力，并未使叙述者真正离开观看者的位置。',
+    ],
+    questions_en: [
+      'Why is the motive for the shot neither the value of ivory nor public safety?',
+      'Why does the crowd\'s silence dictate what the ruler must do?',
+      'What limits does the essay retain even as it criticises performative power?',
+    ],
+    answers_en: [
+      'Because the real ground of the act is the officer\'s image before onlookers. To refuse would look weak, and weakness would break the theatre of rule; the shot is obedience to a role, not a calculation of interests.',
+      'Because authority lives on appearances. The ruled hold no formal power, yet their expectation dictates the decisiveness the ruler must perform. The role\'s demand arrives before personal judgment, so power distorts both ends of the scene.',
+      'It assumes that confessing a motive settles the moral account, and its portrait of the Burmese still passes through a colonial imagination with the prejudices of its time. Criticising performative power does not remove the narrator from the watcher\'s position.',
+    ],
+    topics: ['power-and-politics', 'essays-and-reflection', 'modern-society']
   }
 ];
 
