@@ -93,4 +93,6 @@ export const bookVideos = {
   'the-myth-of-sisyphus': { url: 'https://youtu.be/Z2WkmZ3j09g', episode: '第53期' },
   // 2026-12-09 回填（第54期）
   'influence': { url: 'https://youtu.be/jEPJKXcQ414', episode: '第54期' },
+  // 2026-12-10 回填（第55期）
+  'the-clash-of-civilizations': { url: 'https://youtu.be/kkgGMOyKiAU', episode: '第55期' },
 };

@@ -1,9 +1,9 @@
 # 视频链接映射总表（书籍页 + 文章页）
 
 用途：给经典书库网站的书籍页、文章页回填对应 YouTube 视频链接。按 slug 查找，名称供人工核对。
-更新日期：2026-12-09
+更新日期：2026-12-10
 
-## 一、书籍页（每天一本经典，共 53 本）
+## 一、书籍页（每天一本经典，共 54 本）
 
 页面地址规则：https://classic-reading.pages.dev/zh/books/<书 slug>/
 
@@ -62,6 +62,7 @@
 | sapiens | 《人类简史》解读 | 第52期 | https://youtu.be/Oszd4CWOYc0 |
 | the-myth-of-sisyphus | 《西西弗神话》解读 | 第53期 | https://youtu.be/Z2WkmZ3j09g |
 | influence | 《影响力》解读 | 第54期 | https://youtu.be/jEPJKXcQ414 |
+| the-clash-of-civilizations | 《文明的冲突与世界秩序的重建》解读 | 第55期 | https://youtu.be/kkgGMOyKiAU |
 
 ## 二、文章页（深度长文解读，共 53 篇已发布）
 
