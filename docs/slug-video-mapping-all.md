@@ -1,9 +1,9 @@
 # 视频链接映射总表（书籍页 + 文章页）
 
 用途：给经典书库网站的书籍页、文章页回填对应 YouTube 视频链接。按 slug 查找，名称供人工核对。
-更新日期：2026-12-07
+更新日期：2026-12-10
 
-## 一、书籍页（每天一本经典，共 51 本）
+## 一、书籍页（每天一本经典，共 54 本）
 
 页面地址规则：https://classic-reading.pages.dev/zh/books/<书 slug>/
 
@@ -60,8 +60,11 @@
 | poor-charlies-almanack | 《穷查理宝典》解读 | 第50期 | https://youtu.be/htFhe6vDrKM |
 | the-road-to-serfdom | 《通往奴役之路》解读 | 第51期 | https://youtu.be/rexf2Z2CO4A |
 | sapiens | 《人类简史》解读 | 第52期 | https://youtu.be/Oszd4CWOYc0 |
+| the-myth-of-sisyphus | 《西西弗神话》解读 | 第53期 | https://youtu.be/Z2WkmZ3j09g |
+| influence | 《影响力》解读 | 第54期 | https://youtu.be/jEPJKXcQ414 |
+| the-clash-of-civilizations | 《文明的冲突与世界秩序的重建》解读 | 第55期 | https://youtu.be/kkgGMOyKiAU |
 
-## 二、文章页（深度长文解读，共 52 篇已发布）
+## 二、文章页（深度长文解读，共 53 篇已发布）
 
 页面地址规则：https://classic-reading.pages.dev/zh/articles/<文章 slug>/
 
@@ -119,6 +122,7 @@
 | how-misreadings-keep-books-alive | 一本书的生命力藏在它的误读里：经典不是被读懂的，是被误读后活下来的 | 第50期 | https://youtu.be/0hVlNlghePQ |
 | the-complete-text-always-arrives-late | 经典的完整版总是迟到：删节、增补与伪造如何制造我们手中的"经典版本" | 第51期 | https://youtu.be/b9zZgQaJXHA |
 | written-to-one | 写给一个人的书：为什么最锋利的经典都不是写给所有人的 | 第52期 | https://youtu.be/UFEYlJJ_NBI |
+| the-threshold-decides-what-counts-as-work | 门槛决定什么算劳动：为什么同样的事在家里做就不算数 | 第55期 | https://youtu.be/adw55LqaIu0 |
 
 ## 三、待制作（已排期，发布后回填）
 
