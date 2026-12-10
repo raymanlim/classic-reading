@@ -21,6 +21,7 @@ const DIST = join(ROOT, 'dist');
 
 const errors = [];
 const notes = [];
+let legacyDailyCount = 0;
 
 const REQUIRED_ZH = ['description_zh', 'why_read_zh', 'who_should_read_zh', 'today_idea_zh'];
 const REQUIRED_EN = ['description_en', 'why_read_en', 'who_should_read_en', 'today_idea_en'];
@@ -32,6 +33,71 @@ const LIST_PROSE_EN = ['description_en', 'why_read_en', 'who_should_read_en', 'r
 function isBlank(value) {
   if (Array.isArray(value)) return value.length === 0 || value.every((v) => !String(v).trim());
   return !value || !String(value).trim();
+}
+
+/* ---------------- 文案质量下限 ----------------
+ * 2026-11-19 新增。
+ * 背景：11-18 那期两本 why_read_zh 只有 55 / 71 字、且完全没有「经典性证据」行，
+ * 却通过了全部原有校验（字段非空即放行）并直接上线。
+ * 原有校验只管「有没有」，不管「够不够」——这里补上「够不够」的下限。
+ */
+
+/* 每日推荐阅读指引的正文下限（中文） */
+const PROSE_MIN = {
+  description_zh: 150,
+  why_read_zh: 300,
+  who_should_read_zh: 60,
+  reading_note_zh: 80,
+};
+
+/* 严格文案门禁的生效日：此前的历史书单只提示、不阻断。 */
+const STRICT_SINCE = '2026-11-19';
+
+/* 长文正文与章节下限（中文，不计空白） */
+const ARTICLE_MIN_ZH = 2400;
+const ARTICLE_MIN_SECTIONS = 4;
+
+/* 「经典性证据」行必须命中至少 2 类具体来源 */
+const EVIDENCE_MIN_ITEMS = 2;
+/* 证据行里必须出现的具体来源类型（评分 / 人数 / 奖项 / 课程 / 媒体 / 维基百科 / 出版社） */
+const EVIDENCE_PATTERNS = [
+  { name: '评分', re: /\d+(\.\d+)?\s*(分|\/\s*5|\/\s*10)/ },
+  { name: '评价人数', re: /[\d,，]+\s*(人|名|位|rating|ratings|reviews)/i },
+  { name: '奖项', re: /(普利策|诺贝尔|Nobel|Pulitzer|Bancroft|Cundill|Axiom|国家图书奖|图书奖)/i },
+  { name: '课程', re: /(课程|必读|书单|syllabus|curriculum)/i },
+  { name: '媒体', re: /(New York Review|NYRB|New York Times|WSJ|Economist|Financial Times|London Review|New Yorker|Times Literary|经济学人|纽约时报|华尔街日报)/i },
+  { name: '维基百科', re: /(维基百科|Wikipedia)/i },
+  { name: '出版社', re: /(出版社|Press|Publishing|University Press|OUP|CUP)/i },
+];
+
+/** 统计中文字符数（不含空白与 markdown 标记） */
+function zhLen(text) {
+  return String(text || '').replace(/\s/g, '').replace(/[#*`>\-\[\]()]/g, '').length;
+}
+
+/** 统计 markdown 二级标题（## 开头的独立行）数量 */
+function countSections(text) {
+  return String(text || '')
+    .split('\n')
+    .filter((line) => /^##\s+\S/.test(line)).length;
+}
+
+/**
+ * 校验一条阅读指引是否包含合格的「经典性证据」行。
+ * 证据行须同时满足：① 含「经典性证据」标识；② 至少命中 2 类具体数值证据。
+ */
+function checkEvidence(book, whyText, label) {
+  const text = String(whyText || '');
+  if (!text.includes('经典性证据')) {
+    errors.push(`[${label}] ${book.slug} 缺少「经典性证据」行（SOP 强制项）`);
+    return;
+  }
+  const hits = EVIDENCE_PATTERNS.filter((p) => p.re.test(text));
+  if (hits.length < EVIDENCE_MIN_ITEMS) {
+    errors.push(
+      `[${label}] ${book.slug} 经典性证据不足 ${EVIDENCE_MIN_ITEMS} 项（实际命中 ${hits.length} 类：${hits.map((h) => h.name).join('、') || '无'}）`,
+    );
+  }
 }
 
 async function checkData() {
@@ -72,6 +138,21 @@ async function checkData() {
       if (isBlank(book.core_ideas_en) || book.core_ideas_en.length < 3) errors.push(`[书单] ${book.slug} core_ideas_en 少于 3 条`);
       if (isBlank(book.key_questions_zh) || book.key_questions_zh.length < 2) errors.push(`[书单] ${book.slug} key_questions_zh 少于 2 条`);
       if (isBlank(book.key_questions_en) || book.key_questions_en.length < 2) errors.push(`[书单] ${book.slug} key_questions_en 少于 2 条`);
+
+      /* 文案质量下限：防止极短文案零阻力上线（2026-11-19 新增）
+         只作用于「每日推荐」这一自动产出来源。anzhengming / xiaomingshuo / backfill
+         是人工导入的存量内容，不追溯历史。 */
+      if (book.source === 'daily' && String(book.daily_date || '') >= STRICT_SINCE) {
+        for (const [field, min] of Object.entries(PROSE_MIN)) {
+          const len = zhLen(book[field]);
+          if (len < min) {
+            errors.push(`[书单] ${book.slug} ${field} 过短（${len} 字，下限 ${min} 字）`);
+          }
+        }
+        checkEvidence(book, book.why_read_zh, '书单');
+      } else if (book.source === 'daily') {
+        legacyDailyCount += 1;
+      }
       continue;
     }
 
@@ -92,6 +173,9 @@ async function checkData() {
     if (!book.index || book.index < 50) errors.push(`[书籍] ${book.slug} 经典指数异常：${book.index}`);
     if (![1, 2, 3].includes(Number(book.difficulty))) errors.push(`[书籍] ${book.slug} 难度异常：${book.difficulty}`);
     if (!book.reading_time) errors.push(`[书籍] ${book.slug} 缺少 reading_time`);
+
+    /* 策展经典是站点初始的 100 本存量内容，字段本就简短，不追溯长度下限。
+       长度下限只作用于新增的书单条目（见上方 [书单] 分支）—— 那些才是每日产出。 */
   }
 
   /* 全库书名查重：归一化后比对中文名与英文名，防止「每日推荐」或手工导入产生重复书目 */
@@ -140,8 +224,53 @@ async function checkData() {
     if (!article.content_zh && !article.content_en) errors.push(`[文章] ${article.slug} 没有任何语言的正文`);
     if (article.content_zh && article.content_zh.length < 600) errors.push(`[文章] ${article.slug} 中文正文过短（${article.content_zh.length} 字）`);
     if (article.content_en && article.content_en.length < 600) errors.push(`[文章] ${article.slug} 英文正文过短（${article.content_en.length} 字符）`);
+
+    /* 长文质量下限（2026-11-19 新增）：王牌栏目，不接受短稿与结构松散 */
+    if (article.content_zh) {
+      const len = zhLen(article.content_zh);
+      if (len < ARTICLE_MIN_ZH) {
+        errors.push(`[文章] ${article.slug} 中文正文过短（${len} 字，下限 ${ARTICLE_MIN_ZH} 字）`);
+      }
+      const sections = countSections(article.content_zh);
+      if (sections < ARTICLE_MIN_SECTIONS) {
+        errors.push(`[文章] ${article.slug} 章节过少（${sections} 个，下限 ${ARTICLE_MIN_SECTIONS} 个）`);
+      }
+      /* 关联性思考：正文需真正用到所关联的书，不能只是挂名 */
+      const linked = (article.related_books || []).filter((slug) => {
+        const t = article.content_zh || '';
+        const name = data.bookBySlug[slug]?.title_zh || '';
+        return name && t.includes(name);
+      }).length;
+      if (linked < 2) {
+        errors.push(
+          `[文章] ${article.slug} 关联性不足（${linked}/${(article.related_books || []).length} 本关联书籍在正文中被实际论及，下限 2 本）`,
+        );
+      }
+      /* 去 AI 味：检测模板化的空话与过度分节 */
+      const aiPhrases = ['在当今社会', '随着科技的飞速发展', '值得注意的是', '总而言之', '综上所述', '让我们一起'];
+      const found = aiPhrases.filter((p) => article.content_zh.includes(p));
+      if (found.length) {
+        errors.push(`[文章] ${article.slug} 含模板化表述：${found.join('、')}`);
+      }
+    }
     for (const book of article.related_books || []) {
       if (!data.bookBySlug[book]) errors.push(`[文章] ${article.slug} 关联了不存在的书 ${book}`);
+    }
+  }
+
+  /* 阅读笔记质量下限（2026-11-19 新增）
+   * 笔记的价值在于「我如何理解这本书」，thinking_zh 是核心字段，必须有实质思考；
+   * key_insight_zh 要是一句可被引用的判断，而不是书的复述。 */
+  const NOTE_MIN = { key_insight_zh: 40, thinking_zh: 300 };
+  for (const note of data.notes) {
+    for (const [field, min] of Object.entries(NOTE_MIN)) {
+      const len = zhLen(note[field]);
+      if (len < min) {
+        errors.push(`[笔记] ${note.id} ${field} 过短（${len} 字，下限 ${min} 字）`);
+      }
+    }
+    if (!Array.isArray(note.questions_zh) || note.questions_zh.length < 3) {
+      errors.push(`[笔记] ${note.id} 提问少于 3 条`);
     }
   }
 
@@ -199,6 +328,9 @@ function checkLinks() {
 
 async function main() {
   await checkData();
+  if (legacyDailyCount) {
+    notes.push(`历史书单 ${legacyDailyCount} 本未追溯新文案门禁（生效日 ${STRICT_SINCE}）`);
+  }
   checkLinks();
 
   console.log('');
@@ -206,8 +338,7 @@ async function main() {
   console.log('');
   if (errors.length) {
     console.log(`❌ 发现 ${errors.length} 个问题：`);
-    for (const e of errors.slice(0, 80)) console.log(`   - ${e}`);
-    if (errors.length > 80) console.log(`   ... 其余 ${errors.length - 80} 条省略`);
+    for (const e of errors) console.log(`   - ${e}`);
     process.exitCode = 1;
   } else {
     console.log('✅ 校验通过，未发现问题。');
