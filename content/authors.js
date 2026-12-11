@@ -2648,6 +2648,32 @@ export const authors = {
     bio_en: 'An American sociologist, historian and writer, a central figure in African-American intellectual history. He graduated from Fisk College, earned his BA at Harvard in 1890 and a Harvard doctorate in history in 1894, studied at the University of Berlin, and taught economics and history at Atlanta University. In 1903 he published The Souls of Black Folk, introducing the enduring concepts of double consciousness and the veil; the book became a cornerstone of African-American literature and an early classic of sociology. He was a founder of the NAACP, edited its journal The Crisis from 1910 to 1934, and advanced the Pan-African movement, earning the name father of Pan-Africanism.',
     ideas_zh: ['双重意识：以他人的眼光丈量自己的灵魂，一个身体里两种不协调的力争', '面纱隐喻：种族界限既遮蔽彼此认知，又赋予被隔绝者「第二重视觉」', '二十世纪的核心问题是肤色界限的问题', '反对布克·华盛顿的妥协路线，主张通过高等教育与公民权利争取平等'],
     ideas_en: ['Double consciousness: measuring one\'s soul by the tape of a world that looks on in amused contempt and pity', 'The veil: the color line both blocks mutual recognition and grants a gift of second sight', 'The problem of the twentieth century is the problem of the color line', 'Against Booker T. Washington\'s accommodation, he argued for higher education and civil rights as the path to equality']
+  },
+  'howard-zinn': {
+    name_en: 'Howard Zinn',
+    name_zh: '霍华德·津恩',
+    life: '1922–2010',
+    nationality_zh: '美国',
+    nationality_en: 'American',
+    role_zh: '历史学家、政治学者、社会评论家、剧作家',
+    role_en: 'Historian, political scientist, social critic and playwright',
+    bio_zh: '美国左翼历史学家、政治学者与社会评论家，波士顿大学政治学退休教授。1922 年生于纽约布鲁克林，曾赴朝鲜战争战场担任轰炸机飞行员，这段经历使他转向反战与社会运动。1960 年代起积极参与美国民权与反越战运动。1980 年出版代表作《美国人民史》(A People\'s History of the United States)，主张从印第安人、黑奴、劳工、妇女与反战者等下层群体的视角重写美国历史，反对以统治者与征服者的眼光叙事；该书成为 1980 年美国国家图书奖亚军，被众多高中与大学列为必读，英文销量逾四百万册。他反对「历史是国家的记录」这一成说，强调历史书写应反映人民立场。另著有《你无法在行进的列车上保持中立》等。',
+    bio_en: 'An American left-wing historian, political scientist and social critic, and professor emeritus of political science at Boston University. Born in Brooklyn in 1922, he served as a B-29 bombardier in the Korean War, an experience that turned him toward antiwar and social movements. From the 1960s he was active in the American civil-rights and anti-Vietnam-War movements. In 1980 he published his landmark A People\'s History of the United States, which retells American history from the standpoint of Native Americans, enslaved people, workers, women and war resisters rather than rulers and conquerors; the book was runner-up for the National Book Award, became assigned reading in many schools and colleges, and sold over four million English copies. He rejected the idea that history is merely the record of the state, insisting that historical writing should reflect the standpoint of ordinary people.',
+    ideas_zh: ['历史应从下往上写：主角是被征服者、劳动者与反抗者，而非总统与将军', '历史学家无法中立，选择的立场本身决定哪些史料进入叙事', '社会进步从来来自底层运动的抗争，而非精英的善意', '「安静的革命」：从制度内部由人民夺取权力，而非古典意义上的夺权'],
+    ideas_en: ['History should be written from the bottom up, with the conquered, workers and rebels as its subjects rather than presidents and generals', 'The historian cannot be neutral; the chosen standpoint determines which sources enter the narrative', 'Social progress has always come from the struggle of bottom-up movements, not from the goodwill of elites', 'A quiet revolution: people taking power from within institutions rather than a classical seizure of power']
+  },
+  'joseph-weizenbaum': {
+    name_en: 'Joseph Weizenbaum',
+    name_zh: '约瑟夫·维森鲍姆',
+    life: '1923–2008',
+    nationality_zh: '德裔美国',
+    nationality_en: 'German-American',
+    role_zh: '计算机科学家、人工智能伦理先驱',
+    role_en: 'Computer scientist and pioneer of AI ethics',
+    bio_zh: '德裔美籍计算机科学家，1923 年生于德国柏林，麻省理工学院计算机科学教授。1966 年在 MIT 开发早期对话程序 ELIZA，用模式匹配模拟罗杰斯式心理治疗师，成为对话式人工智能的里程碑；用户对其产生情感依恋的现象后来被称为「ELIZA 效应」。这一反应令他不安，促使他从人工智能的乐观建设者转为最尖锐的批判者。1976 年出版《计算机权力和人类理性：从决断到计算》，从数学、技术、哲学、法律与政治多角度批判将人类智能简化为信息处理的倾向，主张某些事情即使在技术上可行也不应交由机器决定。他批判「工具理性的帝国主义」，强调科学家的社会责任，被视为人工智能伦理的奠基文本之一。2008 年在柏林逝世。',
+    bio_en: 'A German-American computer scientist born in Berlin in 1923, and professor of computer science at the Massachusetts Institute of Technology. In 1966 he built ELIZA at MIT, an early conversational program using pattern matching to imitate a Rogerian psychotherapist, a milestone in conversational AI. The emotional attachment users formed toward it became known as the ELIZA effect. Disturbed by this reaction, he moved from being an optimistic builder of AI to one of its sharpest critics. In 1976 he published Computer Power and Human Reason: From Judgment to Calculation, a many-sided critique—mathematical, technical, philosophical, legal and political—of reducing human intelligence to information processing, arguing that some tasks should never be handed to machines even when technically possible. He attacked the imperialism of instrumental reason and stressed the moral responsibility of scientists; the book is regarded as a founding text of AI ethics. He died in Berlin in 2008.',
+    ideas_zh: ['「决定」(deciding) 是可被编程的计算，「选择」(choosing) 出自判断，是人之为人的能力', 'ELIZA 效应：人极易把模式匹配误认为了解与共情，从而高估机器', '反对工具理性的帝国主义：把人的问题重定义为技术问题，会剥离其伦理与政治维度', '有些事技术上能做，也不应该交给机器做——科学家须为社会后果负责'],
+    ideas_en: ['Deciding is a computational activity that can be programmed, while choosing is the product of judgment and is what makes us human', 'The ELIZA effect: people readily mistake pattern matching for understanding and empathy, overestimating machines', 'Against the imperialism of instrumental reason: redefining human problems as technical ones strips them of their ethical and political dimensions', 'Some things should not be done by machines even when technically possible—scientists are responsible for social consequences']
   }
 };
 
