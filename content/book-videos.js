@@ -95,4 +95,6 @@ export const bookVideos = {
   'influence': { url: 'https://youtu.be/jEPJKXcQ414', episode: '第54期' },
   // 2026-12-10 回填（第55期）
   'the-clash-of-civilizations': { url: 'https://youtu.be/kkgGMOyKiAU', episode: '第55期' },
+  // 2026-12-11 回填（第56期）
+  '1587-a-year-of-no-significance': { url: 'https://youtu.be/mrBWwUOqiY8', episode: '第56期' },
 };
