@@ -35,6 +35,32 @@ function isBlank(value) {
   return !value || !String(value).trim();
 }
 
+/* 内部证据归档缓存：2026-12-07 新口径把「经典性证据」从正文移入
+   _inbox/evidence-archive/<日期>.json，正文禁止再出现证据罗列。校验门禁据此改为
+   回退读取归档，而不是要求正文含证据行——既保留「≥2 类证据」的质量门槛，又与新口径一致。 */
+let _evidenceArchiveCache = null;
+function evidenceFromArchive(slug) {
+  if (_evidenceArchiveCache === null) {
+    _evidenceArchiveCache = new Map();
+    const dir = join(ROOT, '_inbox', 'evidence-archive');
+    if (existsSync(dir)) {
+      for (const name of readdirSync(dir)) {
+        if (!name.endsWith('.json') || name === 'README.md') continue;
+        try {
+          const data = JSON.parse(readFileSync(join(dir, name), 'utf8'));
+          for (const item of data.books || []) {
+            if (!item || !item.slug) continue;
+            const list = _evidenceArchiveCache.get(item.slug) || [];
+            list.push(String(item.evidence || ''));
+            _evidenceArchiveCache.set(item.slug, list);
+          }
+        } catch { /* 归档文件损坏则跳过，不阻断构建 */ }
+      }
+    }
+  }
+  return (_evidenceArchiveCache.get(slug) || []).join('\n');
+}
+
 /* ---------------- 文案质量下限 ----------------
  * 2026-11-19 新增。
  * 背景：11-18 那期两本 why_read_zh 只有 55 / 71 字、且完全没有「经典性证据」行，
@@ -87,11 +113,16 @@ function countSections(text) {
  * 证据行须同时满足：① 含「经典性证据」标识；② 至少命中 2 类具体数值证据。
  */
 function checkEvidence(book, whyText, label) {
-  const text = String(whyText || '');
-  if (!text.includes('经典性证据')) {
-    errors.push(`[${label}] ${book.slug} 缺少「经典性证据」行（SOP 强制项）`);
+  const body = String(whyText || '');
+  // 新口径（2026-12-07）：证据只写内部归档、不进正文。优先从归档取证；
+  // 兼容旧条目——正文若仍带「经典性证据」行，也照样认可。
+  const archived = evidenceFromArchive(book.slug);
+  const hasBodyEvidence = body.includes('经典性证据');
+  if (!hasBodyEvidence && !archived) {
+    errors.push(`[${label}] ${book.slug} 缺少可核验的经典性证据（正文证据行与内部归档均未找到）`);
     return;
   }
+  const text = hasBodyEvidence ? body : archived;
   const hits = EVIDENCE_PATTERNS.filter((p) => p.re.test(text));
   if (hits.length < EVIDENCE_MIN_ITEMS) {
     errors.push(
