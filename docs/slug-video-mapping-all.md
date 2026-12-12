@@ -1,7 +1,7 @@
 # 视频链接映射总表（书籍页 + 文章页）
 
 用途：给经典书库网站的书籍页、文章页回填对应 YouTube 视频链接。按 slug 查找，名称供人工核对。
-更新日期：2026-12-11
+更新日期：2026-12-12
 
 ## 一、书籍页（每天一本经典，共 55 本）
 
@@ -65,7 +65,7 @@
 | the-clash-of-civilizations | 《文明的冲突与世界秩序的重建》解读 | 第55期 | https://youtu.be/kkgGMOyKiAU |
 | 1587-a-year-of-no-significance | 《万历十五年》解读 | 第56期 | https://youtu.be/mrBWwUOqiY8 |
 
-## 二、文章页（深度长文解读，共 53 篇已发布）
+## 二、文章页（深度长文解读，共 55 篇已发布）
 
 页面地址规则：https://classic-reading.pages.dev/zh/articles/<文章 slug>/
 
@@ -124,6 +124,8 @@
 | the-complete-text-always-arrives-late | 经典的完整版总是迟到：删节、增补与伪造如何制造我们手中的"经典版本" | 第51期 | https://youtu.be/b9zZgQaJXHA |
 | written-to-one | 写给一个人的书：为什么最锋利的经典都不是写给所有人的 | 第52期 | https://youtu.be/UFEYlJJ_NBI |
 | the-threshold-decides-what-counts-as-work | 门槛决定什么算劳动：为什么同样的事在家里做就不算数 | 第55期 | https://youtu.be/adw55LqaIu0 |
+| the-book-explained-to-death | 被讲透的书，就没人读了：论解读如何成为阅读的替代品 | 第56期 | https://youtu.be/mIOBUFSwQlU |
+| how-conventions-forgot-their-birthday | 约定忘记了自己的生日：论「自然」如何成为规则免于追问的自证 | 第53期 | https://youtu.be/F9XFxcxpo2c |
 
 ## 三、待制作（已排期，发布后回填）
 
