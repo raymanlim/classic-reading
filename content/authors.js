@@ -2687,7 +2687,34 @@ export const authors = {
     bio_en: 'Chinese writer, independent publisher and mind explorer, founder of the WeChat public account Qingnao (Clear Mind). Until age thirty-six he was an ordinary office worker who describes himself as "asleep while awake"; a wake-up call led him to study neuroscience, cognitive science, psychology and behavioral science, and through daily reflection and writing he built a practical method of self-change for ordinary readers. He authored Cognitive Awakening: The Driving Force of Self-Change, Cognitive Drive, and a youth edition of Cognitive Awakening; the original sold over one million copies within three years of release. Since 2018 he has run a Q&A column on Qingnao as a growth counselor. His writing turns cognitive-science findings into everyday methods, built on the conviction that the clearer one\'s cognition, the firmer one\'s action.',
     ideas_zh: ['成长的本质是让认知变清晰：认知影响选择，选择改变命运', '三重大脑模型：理智脑要驱动而非对抗本能脑与情绪脑，顺应规律胜过对抗天性', '元认知是对认知的认知，是自我觉察与自我调控的核心能力', '在舒适区边缘学习、用深度学习与反馈替代低效勤奋，耐心来自对复利规律的理解', '真正的觉醒是发自内心的渴望与长久耐心，而非每天忙碌的形式'],
     ideas_en: ['Growth is the clarification of cognition: cognition shapes choice, and choice changes destiny', 'The three-brain model: the rational brain should drive rather than fight the instinctive and emotional brains; working with laws beats fighting one\'s nature', 'Metacognition is cognition about cognition, the core capacity for self-observation and self-regulation', 'Learn at the edge of the comfort zone and replace inefficient diligence with deep learning and feedback; patience comes from understanding compounding', 'Real awakening is an inner desire and long-term patience, not the mere form of daily busyness']
-  }
+  },
+
+  'jean-paul-sartre': {
+    name_en: 'Jean-Paul Sartre',
+    name_zh: '让-保罗·萨特',
+    life: '1905–1980',
+    nationality_zh: '法国',
+    nationality_en: 'French',
+    role_zh: '哲学家、小说家、剧作家',
+    role_en: 'Philosopher, novelist and playwright',
+    bio_zh: '法国哲学家、小说家与剧作家，存在主义哲学的主要代表。1938 年出版第一部小说《恶心》，以文学方式呈现「存在先于本质」的核心命题；此后陆续写出《存在与虚无》《闭包》等哲学著作与《禁闭》等剧本。他主张人没有预定本质，先存在、再通过选择定义自己，并以此重塑了对自由、责任与自欺的理解。1964 年获诺贝尔文学奖，但拒绝接受。',
+    bio_en: 'French philosopher, novelist and playwright, a leading figure of existentialism. He published his first novel, Nausea, in 1938, presenting the core thesis that existence precedes essence in literary form, and went on to write philosophical works such as Being and Nothingness and plays including No Exit. He argued that human beings have no predestined nature: we exist first and define ourselves through choice, a claim that reshaped thinking about freedom, responsibility and bad faith. He was awarded the 1964 Nobel Prize in Literature, which he declined.',
+    ideas_zh: ['存在先于本质：人以选择定义自身', '自由是无法逃避的承担，自欺是逃避自由的方式', '《恶心》以小说形式呈现形而上的偶然性体验'],
+    ideas_en: ['Existence precedes essence: humans define themselves through choice', 'Freedom is an inescapable burden; bad faith is the flight from it', 'Nausea renders the metaphysical experience of contingency as fiction']
+  },
+  'rachel-carson': {
+    name_en: 'Rachel Carson',
+    name_zh: '蕾切尔·卡森',
+    life: '1907–1964',
+    nationality_zh: '美国',
+    nationality_en: 'American',
+    role_zh: '海洋生物学家、科普作家',
+    role_en: 'Marine biologist and science writer',
+    bio_zh: '美国海洋生物学家与科普作家，约翰·霍普金斯大学动物学硕士。以《我们周围的海洋》获美国国家图书奖，1962 年出版《寂静的春天》，系统揭示持久性农药沿食物链富集对生态与人体健康的危害，被广泛视为现代环保运动的奠基之作，并推动美国禁用 DDT、促成环保署成立。她入选美国艺术与科学学院院士，1980 年被追授总统自由勋章。',
+    bio_en: 'American marine biologist and science writer with a master\'s degree in zoology from Johns Hopkins University. She won the U.S. National Book Award for The Sea Around Us, and in 1962 published Silent Spring, a systematic account of how persistent pesticides bioaccumulate through food chains to harm ecosystems and human health. Widely regarded as a founding text of the modern environmental movement, it helped bring about the U.S. ban on DDT and the creation of the Environmental Protection Agency. She was elected to the American Academy of Arts and Sciences and posthumously awarded the Presidential Medal of Freedom in 1980.',
+    ideas_zh: ['生态是相互关联的系统，干预会沿食物链产生连锁反应', '持久性污染物的危害看不见、来得慢、难以撤销', '公众有权知情并参与决定施加于环境的风险'],
+    ideas_en: ['Ecology is an interconnected system; intervention produces chain reactions up the food chain', 'Persistent pollutants harm invisibly, slowly and irreversibly', 'The public has a right to know and to help decide risks imposed on the environment']
+  },
 };
 
 export default authors;
