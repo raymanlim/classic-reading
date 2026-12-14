@@ -10692,6 +10692,50 @@ The live question is plain: once observable differences are written out one by o
     questions_en: ['Why does prescience change the structure of choice rather than the amount of information?', 'Why does prophecy become its own evidence?', 'What limits must be kept when reading Dune as a fable against determinism?'],
     answers_en: ['Because once the future is witnessed, present acts are not open decisions but re-enactments of a known ending. Action continues while decision is drained; the nearer to omniscience, the more one is dragged by the ending.', 'Because what is seen is a self-fulfilling trajectory: precisely because it is seen, one walks toward the sight. It comes true because it is believed and enacted, so each attempt to avert becomes a step toward it.', 'Prescience is an extreme device, not a description of reality; real uncertainty never collapses into one path. Reading it only as epistemology also misses its concrete treatment of colonisation, resources and religious politics.'],
     topics: ['literature', 'science-and-nature', 'uncertainty']
+  },
+  {
+    id: 'note-286',
+    slug: 'aeneid-foundation-myth-cost',
+    book: 'aeneid',
+    date: '2026-12-14',
+    voice: 'editorial',
+    key_insight_zh:
+      '《埃涅阿斯纪》的真正主题不是罗马的荣耀，而是荣耀的账单：建国神话必须把特洛伊人的流亡写成命运，也就必须把挡路的人写成注定的牺牲者，史诗的正当性建立在这笔未曾清偿的账上。',
+    key_insight_en:
+      'The real subject of the Aeneid is not Roman glory but its bill: a founding myth must recast Trojan exile as destiny, and so must recast those in its way as sacrificed by design, building legitimacy on an unpaid account.',
+    quote_zh: '',
+    quote_en: '',
+    thinking_zh:
+      '维吉尔受奥古斯都之托写下这部建国史诗，任务是把罗马的血统接到特洛伊的灰烬上，让新秩序拥有比内战更深的过去。全书的核心操作，是把一场征服改写为一次返乡。\n\n命运是这件改写的关键装置。埃涅阿斯不是野心勃勃的征服者，而是一个被神意推动的人，他的每一步都被描述成顺从而非选择。一旦主人公的路线被宣布为神圣的必然，挡在路上的就自动成了必然的阻力。这套语法可以被反复使用：先给暴力一个更高的目的，再把反抗说成对这个目的的反抗。神话就是这样洗清双手的。\n\n但这首诗真正的裂缝在狄多身上。她不是一个纯粹的障碍；维吉尔给了她真实的动机与尊严，她的死超出了宣传的需要。读者记住的往往是那个被牺牲的女人，而不是建立者。正当性的叙述，始终被它必须抹去的人纠缠着。\n\n这里有一个不能略过的限度。把《埃涅阿斯纪》只当作奥古斯都的宣传册，会抹平它的复杂。它一方面服务政权，一方面让代价可见；正是这种两面性，使它高于一般的颂歌。然而限度是双向的：把牺牲者写得动人，并不等于替她主张什么，同情最终仍被收编回正当性之中。\n\n值得留下的是一种读法。当一个故事解释说某人为了更大的善而不得不死，就应当追问：在这套叙事里，谁被写成了那个必需的牺牲者。这样的问题并不要求否定这首诗，只要求看见它的账单。',
+    thinking_en:
+      'Virgil wrote the Aeneid under Augustus with a task that was also a commission on legitimacy: give Rome a Trojan ancestry, and give the new order a past deeper than the civil wars that produced it. The founding operation is to recast conquest as homecoming. Aeneas is not an ambitious conqueror but a man carried by fate, and every step he takes is described as obedience rather than choice.\n\nFate is the key device. Once the hero\'s route is declared divine necessity, whoever stands in the way becomes an obstacle to necessity itself. The grammar is reusable: give violence a higher purpose, then describe resistance as resistance to that purpose. This is how a founding myth washes its hands.\n\nBut the poem\'s genuine fracture is Dido. She is not a mere obstacle; Virgil grants her real motives and real dignity, and her death exceeds what propaganda requires. What readers remember is often the sacrificed woman, not the founder. The account of legitimacy is haunted by the person it had to erase.\n\nA limit matters here. To read the Aeneid only as Augustan propaganda is to flatten it. The poem serves the regime and at the same time makes the cost visible; that doubleness is what lifts it above ordinary praise. Yet the limit runs both ways: making the victim moving does not amount to speaking for her. Sympathy is absorbed back into legitimacy.\n\nWhat survives is a method of reading. When a story explains that someone had to die for a greater good, ask who was written into the role of the necessary sacrifice. Such a question does not require rejecting the poem; it requires noticing the bill.',
+    questions_zh: ['为什么说这首诗的核心操作是把征服改写为返乡？', '狄多这个人物为什么构成史诗的裂缝，而不只是障碍？', '把《埃涅阿斯纪》读成政治宣传，会漏掉什么又会遇到什么限度？'],
+    answers_zh: ['因为把罗马的血统接到特洛伊的灰烬上，征服就被叙述成流亡者的返乡；一旦目标写成命中注定，扩张便不再是野心，而是回到应许之地。', '因为维吉尔赋予她真实的动机与尊严，她的死超出了宣传的需要；读者记住的常常是被牺牲者，正当性叙述由此被它必须抹去的人纠缠。', '会漏掉诗对代价的可见化，这正是它高于一般颂歌之处；限度在于把牺牲者写得动人并不等于替她主张，同情仍会被收编回正当性，且单一宣传读法抹平了文本复杂。'],
+    questions_en: ['Why is recasting conquest as homecoming the central operation of the poem?', 'Why does Dido constitute a fracture rather than a mere obstacle?', 'What does reading the Aeneid as political propaganda miss, and where does that reading fail?'],
+    answers_en: ['Because attaching Roman ancestry to Trojan ashes turns conquest into the return of exiles. Once the goal is written as destiny, expansion becomes not ambition but a homecoming to a promised land.', 'Because Virgil grants her real motives and dignity, and her death exceeds what propaganda needs. Readers often remember the sacrificed woman, so legitimacy is haunted by the person it had to erase.', 'It misses how the poem makes the cost visible, which lifts it above ordinary praise. But making the victim moving is not speaking for her, and sympathy is reabsorbed into legitimacy; the single reading also flattens the text.'],
+    topics: ['literature', 'power-and-politics', 'civilization']
+  },
+  {
+    id: 'note-287',
+    slug: 'souls-of-black-folk-double-consciousness-vantage',
+    book: 'the-souls-of-black-folk',
+    date: '2026-12-14',
+    voice: 'editorial',
+    key_insight_zh:
+      '《黑人的灵魂》最锋利的不是把双重意识当作创伤的诊断，而是把它当作位置的认识论：被面纱隔开的人被迫从内外两处同时看世界，这种被逼出来的双重视野，恰恰是单一位置者无从获得的知识。',
+    key_insight_en:
+      'In The Souls of Black Folk, double consciousness matters less as a diagnosis of injury than as an epistemology of position: behind the veil one is forced to see the world from inside and outside at once, and that coerced double vantage yields knowledge a single position cannot reach.',
+    quote_zh: '',
+    quote_en: '',
+    thinking_zh:
+      '1903 年，杜波依斯给一种分裂的处境起了名字：一个美国人，一个黑人，两个灵魂，两种思想，两种不协调的努力。通行的读法把双重意识当作身份受伤的诊断书，一种等待政治去治愈的伤口。\n\n更有价值的读法是认识论上的。面纱是双向的：它挡住白人的视线，也迫使面纱后的人从外部回看自己置身的社会。被排斥因此变成了一个观测点——被拒绝进入中心的人，反而能同时把握内部经验与外部审视。\n\n这和盲区恰好互补。占据中心位置的人看不见自己的位置，因为中心并不把自己呈现为一个位置。双重意识却看得见中心的坐标。看似分裂的主体，同时是一个加倍的视角；第二个视角产出的知识，是第一个视角无法自行生成的。\n\n反驳是认真的。把双重意识浪漫化为认知特权，会忘记它是被迫而非选择的、带着痛感的处境。杜波依斯本人的天才十分之一说带有精英主义前提，他的材料也局限在二十世纪初的美国种族关系。把伤口说成德性，有让受伤者为洞见付费的危险。\n\n值得保留的是那个方法：把边缘从缺陷的名单移到观测设备的名单，同时不忘记获得这台设备的代价。这是这本书最难、也最有用的一项要求。',
+    thinking_en:
+      'In 1903 Du Bois gave a name to a divided condition: an American and a Negro, two souls, two thoughts, two unreconciled strivings. The usual reading treats double consciousness as a diagnosis of injury, a wound in identity that politics must heal.\n\nThe more valuable reading is epistemological. The veil runs in both directions. It hides Black life from white sight, and it compels the person behind it to see the surrounding society from outside as well as from within. Exclusion becomes an observation post: the one refused entry to the centre can also map the centre\'s coordinates.\n\nThis complements the idea of a blind spot. Those who occupy the centre cannot see their own position, because the centre does not present itself as a position. Double consciousness sees it. What looks like a divided subject is also a doubled vantage, and the second vantage yields knowledge the first cannot produce on its own.\n\nThe objection is serious. Romanticising double consciousness as cognitive privilege forgets that it is compulsory and painful, not chosen. Du Bois\'s own talented-tenth argument carries an elitist premise, and his evidence is rooted in American race relations of the early twentieth century. Turning a wound into a virtue risks asking the wounded to pay for their insight.\n\nWhat remains is a method: move the margin off the list of defects and onto the list of instruments, while never forgetting what the instrument costs to acquire. That is the book\'s hardest and most useful demand.',
+    questions_zh: ['为什么说面纱是双向的，而不只是白人看不清黑人？', '双重意识作为观测点，与中心位置的盲区如何互补？', '把双重意识当作认知特权会带来什么危险？'],
+    answers_zh: ['因为它既挡住白人的视线，也迫使面纱后的人从外部回看自己置身的社会；被排斥因此成为一种特殊观测点，同时掌握内部经验与外部审视。', '因为中心不把自己呈现为一个位置，占据者看不见自身的坐标；被排斥者却能同时看到内部与外部，于是能指出中心自身看不见的位置。', '会忘记它是被迫而带痛感的处境，不是可选择的天赋；把伤口说成德性，等于让受伤者为洞见付费，且杜波依斯的天才十分之说本身带有精英主义前提。'],
+    questions_en: ['Why does the veil run in both directions rather than merely blinding white observers?', 'How does double consciousness as an observation post complement the blind spot of the centre?', 'What is the danger of treating double consciousness as cognitive privilege?'],
+    answers_en: ['Because it hides Black life from white sight and compels the person behind it to see the surrounding society from outside as well as within. Exclusion becomes an observation post holding both internal experience and external scrutiny.', 'Because the centre does not present itself as a position, so occupants cannot see their own coordinates. The excluded figure sees inside and outside at once and can name the position the centre cannot see.', 'It forgets that the condition is compulsory and painful, not a chosen gift. Calling a wound a virtue asks the wounded to pay for their insight, and Du Bois\'s own talented-tenth thesis carries an elitist premise.'],
+    topics: ['philosophy', 'class-and-inequality', 'modern-society']
   }
 ];
 
