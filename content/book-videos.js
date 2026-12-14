@@ -97,4 +97,6 @@ export const bookVideos = {
   'the-clash-of-civilizations': { url: 'https://youtu.be/kkgGMOyKiAU', episode: '第55期' },
   // 2026-12-11 回填（第56期）
   '1587-a-year-of-no-significance': { url: 'https://youtu.be/mrBWwUOqiY8', episode: '第56期' },
+  // 2026-12-14 回填（第57期）
+  'artificial-intelligence-a-modern-approach': { url: 'https://youtu.be/WRJh3PWa1w0', episode: '第57期' },
 };

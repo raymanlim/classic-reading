@@ -129,6 +129,8 @@ export const articleVideos = {
   'the-book-explained-to-death': { url: 'https://youtu.be/mIOBUFSwQlU', episode: 56 },
   // 第 53 期（2026-12-12 回填）
   'how-conventions-forgot-their-birthday': { url: 'https://youtu.be/F9XFxcxpo2c', episode: 53 },
+  // 第 57 期（2026-12-14 回填）
+  'the-ledger-of-failure': { url: 'https://youtu.be/hrs2CaA06sI', episode: 57 },
 };
 
 /** 「不做-清单指南类」：明确不会制作视频，永久留空 */
