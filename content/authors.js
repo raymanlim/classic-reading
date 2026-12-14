@@ -2674,6 +2674,19 @@ export const authors = {
     bio_en: 'A German-American computer scientist born in Berlin in 1923, and professor of computer science at the Massachusetts Institute of Technology. In 1966 he built ELIZA at MIT, an early conversational program using pattern matching to imitate a Rogerian psychotherapist, a milestone in conversational AI. The emotional attachment users formed toward it became known as the ELIZA effect. Disturbed by this reaction, he moved from being an optimistic builder of AI to one of its sharpest critics. In 1976 he published Computer Power and Human Reason: From Judgment to Calculation, a many-sided critique—mathematical, technical, philosophical, legal and political—of reducing human intelligence to information processing, arguing that some tasks should never be handed to machines even when technically possible. He attacked the imperialism of instrumental reason and stressed the moral responsibility of scientists; the book is regarded as a founding text of AI ethics. He died in Berlin in 2008.',
     ideas_zh: ['「决定」(deciding) 是可被编程的计算，「选择」(choosing) 出自判断，是人之为人的能力', 'ELIZA 效应：人极易把模式匹配误认为了解与共情，从而高估机器', '反对工具理性的帝国主义：把人的问题重定义为技术问题，会剥离其伦理与政治维度', '有些事技术上能做，也不应该交给机器做——科学家须为社会后果负责'],
     ideas_en: ['Deciding is a computational activity that can be programmed, while choosing is the product of judgment and is what makes us human', 'The ELIZA effect: people readily mistake pattern matching for understanding and empathy, overestimating machines', 'Against the imperialism of instrumental reason: redefining human problems as technical ones strips them of their ethical and political dimensions', 'Some things should not be done by machines even when technically possible—scientists are responsible for social consequences']
+  },
+  'zhou-ling': {
+    name_en: 'Zhou Ling',
+    name_zh: '周岭',
+    life: '',
+    nationality_zh: '中国',
+    nationality_en: 'Chinese',
+    role_zh: '作家、心智探索者',
+    role_en: 'Writer and mind explorer',
+    bio_zh: '中国当代作家、自媒体人、心智探索者，公众号「清脑」创始人。36 岁前是一名普通上班族，自称「醒着的睡着的人」；受触动后广泛涉猎脑科学、认知科学、心理学、行为科学等领域，结合每日反思与写作实践，逐步构建出一套面向普通人的自我成长方法论。著有《认知觉醒：开启自我改变的原动力》《认知驱动：做成一件对他人很有用的事》《认知觉醒（青少年学习版）》等，其中《认知觉醒》上市三年多发行量突破百万册。2018 年起在个人公众号「清脑」开设问答专栏，以成长咨询师的身份持续影响读者。其写作善于把认知科学原理转化为普通人可操作的日常方法，强调「认知越清晰，行动越坚定」。',
+    bio_en: 'Chinese writer, independent publisher and mind explorer, founder of the WeChat public account Qingnao (Clear Mind). Until age thirty-six he was an ordinary office worker who describes himself as "asleep while awake"; a wake-up call led him to study neuroscience, cognitive science, psychology and behavioral science, and through daily reflection and writing he built a practical method of self-change for ordinary readers. He authored Cognitive Awakening: The Driving Force of Self-Change, Cognitive Drive, and a youth edition of Cognitive Awakening; the original sold over one million copies within three years of release. Since 2018 he has run a Q&A column on Qingnao as a growth counselor. His writing turns cognitive-science findings into everyday methods, built on the conviction that the clearer one\'s cognition, the firmer one\'s action.',
+    ideas_zh: ['成长的本质是让认知变清晰：认知影响选择，选择改变命运', '三重大脑模型：理智脑要驱动而非对抗本能脑与情绪脑，顺应规律胜过对抗天性', '元认知是对认知的认知，是自我觉察与自我调控的核心能力', '在舒适区边缘学习、用深度学习与反馈替代低效勤奋，耐心来自对复利规律的理解', '真正的觉醒是发自内心的渴望与长久耐心，而非每天忙碌的形式'],
+    ideas_en: ['Growth is the clarification of cognition: cognition shapes choice, and choice changes destiny', 'The three-brain model: the rational brain should drive rather than fight the instinctive and emotional brains; working with laws beats fighting one\'s nature', 'Metacognition is cognition about cognition, the core capacity for self-observation and self-regulation', 'Learn at the edge of the comfort zone and replace inefficient diligence with deep learning and feedback; patience comes from understanding compounding', 'Real awakening is an inner desire and long-term patience, not the mere form of daily busyness']
   }
 };
 

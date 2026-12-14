@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-14",
+  "file": "daily-2026-12-14.js",
+  "books": [
+    {
+      "slug": "cognitive-awakening",
+      "field": "why_read_zh",
+      "evidence": "可核验证据（本次为 Rayman 手动指定加入，非自动选题，故记录实际检索到的数据而非走经典性门槛筛选）：① 评分与评价人数：豆瓣读书《认知觉醒：开启自我改变的原动力》评分 8.0 分、38576 人评价（得到 App 电子书页标注「豆瓣评分 8.0」，书签聚合页标注 8.0 分 / 38576 人评价）；得到 App 用户推荐指数 4.8、7112 个评分。② 正式出版：人民邮电出版社 2020 年 10 月出版，ISBN 978-7-115-54342-4，中国青年网 book.youth.cn 2020-09-29 新书推荐条目收录完整版权页信息。③ 馆藏与推荐书单：黄淮学院图书馆「2023 年馆藏图书推荐系列·第六期」、潮新闻读书岛「21 天阅读打卡计划」阅读挑战推荐书目、乐清市图书馆「望港荐书」第 17 期导读活动均将本书列为推荐阅读书目；据潮新闻读书岛介绍，本书上市三年多发行量突破 100 万册。时间检验：首版 2020 年 10 月出版，距今约 6 年，满足 ≥5 年门槛。未计入项：无权威奖项、无独立维基百科条目、Goodreads 数据未获取，均不计入。"
+    },
+    {
+      "slug": "cognitive-awakening",
+      "field": "why_read_en",
+      "evidence": "Verifiable evidence (manually requested by Rayman rather than auto-selected; figures below are the actually retrieved data): (1) ratings and reader count — Douban lists Cognitive Awakening at 8.0 out of 10 from 38,576 ratings (the Dedao ebook page cites a Douban score of 8.0, and an aggregated bookmarks page lists 8.0 / 38,576 raters); the Dedao app shows a 4.8 recommendation index from 7,112 ratings. (2) formal publication — published by Posts & Telecom Press in October 2020, ISBN 978-7-115-54342-4, with full copyright-page details recorded in the China Youth University / book.youth.cn new-book listing of 29 September 2020. (3) library and recommendation lists — Huanghuai University Library's 2023 Recommended Books series (No. 6), Tide News Reading Island's 21-day reading challenge list, and Yueqing Library's Wanggang Book Recommendation No. 17 all include the book; Tide News reports sales above one million copies within three-plus years. Age test: first published October 2020, roughly six years old as of 2026-12-14, above the five-year threshold. Not counted: no major literary award, no standalone Wikipedia article, Goodreads data not obtained."
+    }
+  ]
+}
