@@ -67,7 +67,7 @@
 | artificial-intelligence-a-modern-approach | 《人工智能》解读 | 第57期 | https://youtu.be/WRJh3PWa1w0 |
 | deep-learning | 《深度学习》解读 | 第58期 | https://youtu.be/VjIEDecnUYs |
 
-## 二、文章页（深度长文解读，共 56 篇已发布）
+## 二、文章页（深度长文解读，共 57 篇已发布）
 
 页面地址规则：https://classic-reading.pages.dev/zh/articles/<文章 slug>/
 
@@ -129,6 +129,7 @@
 | the-book-explained-to-death | 被讲透的书，就没人读了：论解读如何成为阅读的替代品 | 第56期 | https://youtu.be/mIOBUFSwQlU |
 | how-conventions-forgot-their-birthday | 约定忘记了自己的生日：论「自然」如何成为规则免于追问的自证 | 第53期 | https://youtu.be/F9XFxcxpo2c |
 | the-ledger-of-failure | 失败的账本：为什么"允许失败"改变不了什么 | 第57期 | https://youtu.be/hrs2CaA06sI |
+| the-line-the-machine-drew | 这条线是机器划的：为什么"人的判断"越来越像一个事后追加的边界 | 第58期 | https://youtu.be/uYFqaecaR4I |
 
 ## 三、待制作（已排期，发布后回填）
 

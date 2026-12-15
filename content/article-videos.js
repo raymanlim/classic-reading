@@ -131,6 +131,8 @@ export const articleVideos = {
   'how-conventions-forgot-their-birthday': { url: 'https://youtu.be/F9XFxcxpo2c', episode: 53 },
   // 第 57 期（2026-12-14 回填）
   'the-ledger-of-failure': { url: 'https://youtu.be/hrs2CaA06sI', episode: 57 },
+  // 第 58 期（2026-12-15 回填）
+  'the-line-the-machine-drew': { url: 'https://youtu.be/uYFqaecaR4I', episode: 58 },
 };
 
 /** 「不做-清单指南类」：明确不会制作视频，永久留空 */
