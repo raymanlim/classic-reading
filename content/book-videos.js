@@ -99,4 +99,6 @@ export const bookVideos = {
   '1587-a-year-of-no-significance': { url: 'https://youtu.be/mrBWwUOqiY8', episode: '第56期' },
   // 2026-12-14 回填（第57期）
   'artificial-intelligence-a-modern-approach': { url: 'https://youtu.be/WRJh3PWa1w0', episode: '第57期' },
+  // 2026-12-15 回填（第58期）
+  'deep-learning': { url: 'https://youtu.be/VjIEDecnUYs', episode: '第58期' },
 };
