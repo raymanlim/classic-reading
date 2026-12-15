@@ -1,9 +1,9 @@
 # 视频链接映射总表（书籍页 + 文章页）
 
 用途：给经典书库网站的书籍页、文章页回填对应 YouTube 视频链接。按 slug 查找，名称供人工核对。
-更新日期：2026-12-14
+更新日期：2026-12-15
 
-## 一、书籍页（每天一本经典，共 56 本）
+## 一、书籍页（每天一本经典，共 57 本）
 
 页面地址规则：https://classic-reading.pages.dev/zh/books/<书 slug>/
 
@@ -65,6 +65,7 @@
 | the-clash-of-civilizations | 《文明的冲突与世界秩序的重建》解读 | 第55期 | https://youtu.be/kkgGMOyKiAU |
 | 1587-a-year-of-no-significance | 《万历十五年》解读 | 第56期 | https://youtu.be/mrBWwUOqiY8 |
 | artificial-intelligence-a-modern-approach | 《人工智能》解读 | 第57期 | https://youtu.be/WRJh3PWa1w0 |
+| deep-learning | 《深度学习》解读 | 第58期 | https://youtu.be/VjIEDecnUYs |
 
 ## 二、文章页（深度长文解读，共 56 篇已发布）
 
