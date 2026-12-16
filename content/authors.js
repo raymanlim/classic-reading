@@ -2715,6 +2715,32 @@ export const authors = {
     ideas_zh: ['生态是相互关联的系统，干预会沿食物链产生连锁反应', '持久性污染物的危害看不见、来得慢、难以撤销', '公众有权知情并参与决定施加于环境的风险'],
     ideas_en: ['Ecology is an interconnected system; intervention produces chain reactions up the food chain', 'Persistent pollutants harm invisibly, slowly and irreversibly', 'The public has a right to know and to help decide risks imposed on the environment']
   },
+  'hannah-arendt': {
+    name_en: 'Hannah Arendt',
+    name_zh: '汉娜·阿伦特',
+    life: '1906–1975',
+    nationality_zh: '美国（德裔）',
+    nationality_en: 'German-American',
+    role_zh: '政治理论家、哲学家',
+    role_en: 'Political theorist and philosopher',
+    bio_zh: '德裔美国政治理论家，生于汉诺威一个犹太家庭，先后在马堡大学与弗莱堡大学师从海德格尔，后在海德堡大学在雅斯贝尔斯指导下获博士学位。1933 年为躲避纳粹迫害流亡，辗转巴黎后于 1941 年抵达美国，后任教于新社会研究学院、芝加哥大学与加州大学伯克利分校。她以对极权主义、公共领域与政治行动的分析著称，代表作包括《极权主义的起源》《人的境况》《论革命》与《艾希曼在耶路撒冷》。她始终关心：在总体的支配与孤立面前，人如何保有开端的能力与政治的自由。',
+    bio_en: 'German-born American political theorist, born in Hanover to a Jewish family, who studied with Heidegger at Marburg and Freiburg and received her doctorate at Heidelberg under Karl Jaspers. Fleeing Nazi persecution in 1933, she lived in exile in Paris before reaching the United States in 1941, and later taught at the New School for Social Research, the University of Chicago and Berkeley. She is known for her analyses of totalitarianism, the public realm and political action, in works including The Origins of Totalitarianism, The Human Condition, On Revolution and Eichmann in Jerusalem. Her abiding question was how human beings can retain the capacity to begin anew and political freedom in the face of total domination and isolation.',
+    ideas_zh: ['极权主义是区别于专制与独裁的全新统治形式', '公共领域与政治行动是人的自由得以显现的场所', '「平庸的恶」：不经思考地服从会制造巨大的灾难'],
+    ideas_en: ['Totalitarianism is a novel form of rule distinct from despotism and dictatorship', 'The public realm and political action are where human freedom appears', 'The banality of evil: thoughtless obedience can produce immense catastrophe']
+  },
+  'john-rawls': {
+    name_en: 'John Rawls',
+    name_zh: '约翰·罗尔斯',
+    life: '1921–2002',
+    nationality_zh: '美国',
+    nationality_en: 'American',
+    role_zh: '政治哲学家、伦理学家',
+    role_en: 'Political philosopher and ethicist',
+    bio_zh: '美国政治哲学家，二十世纪后期英语世界最有影响力的正义理论家之一。先后求学与任教于普林斯顿大学、康奈尔大学、麻省理工学院，1962 年起在哈佛大学任哲学教授。1971 年出版《正义论》，以「原初状态」与「无知之幕」重新阐述社会契约传统，提出平等的自由与差别原则，回应并批评功利主义。后续著作《政治自由主义》《万民法》《作为公平的正义：一个重述》不断修正与扩展其理论，使其从道德哲学转向探讨多元社会中政治共识如何可能。',
+    bio_en: 'American political philosopher and one of the most influential theorists of justice in the late twentieth-century English-speaking world. He studied and taught at Princeton, Cornell and MIT before becoming professor of philosophy at Harvard in 1962. His A Theory of Justice (1971) restated the social contract tradition through the original position and the veil of ignorance, proposed the principles of equal liberty and the difference principle, and mounted a systematic challenge to utilitarianism. Later works — Political Liberalism, The Law of Peoples and Justice as Fairness: A Restatement — revised and extended the theory toward the question of how political consensus is possible in a pluralistic society.',
+    ideas_zh: ['作为公平的正义：正义原则应在公平的原初状态中被选择', '两个正义原则：平等的自由优先，不平等须有利于最不利者', '反思的平衡：原则与具体道德判断相互校正'],
+    ideas_en: ['Justice as fairness: principles of justice are chosen in a fair original position', 'Two principles: equal basic liberties first, and inequalities must benefit the least advantaged', 'Reflective equilibrium: principles and considered judgments correct one another']
+  },
 };
 
 export default authors;
