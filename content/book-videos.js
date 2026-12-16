@@ -101,4 +101,6 @@ export const bookVideos = {
   'artificial-intelligence-a-modern-approach': { url: 'https://youtu.be/WRJh3PWa1w0', episode: '第57期' },
   // 2026-12-15 回填（第58期）
   'deep-learning': { url: 'https://youtu.be/VjIEDecnUYs', episode: '第58期' },
+  // 2026-12-16 回填（第59期）
+  'a-random-walk-down-wall-street': { url: 'https://youtu.be/8GjdheN4hRI', episode: '第59期' },
 };
