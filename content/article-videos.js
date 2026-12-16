@@ -133,6 +133,8 @@ export const articleVideos = {
   'the-ledger-of-failure': { url: 'https://youtu.be/hrs2CaA06sI', episode: 57 },
   // 第 58 期（2026-12-15 回填）
   'the-line-the-machine-drew': { url: 'https://youtu.be/uYFqaecaR4I', episode: 58 },
+  // 第 59 期（2026-12-16 回填）
+  'the-abolition-of-pain': { url: 'https://youtu.be/gudPobh6RR0', episode: 59 },
 };
 
 /** 「不做-清单指南类」：明确不会制作视频，永久留空 */

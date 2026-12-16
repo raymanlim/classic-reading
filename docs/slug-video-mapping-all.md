@@ -68,7 +68,7 @@
 | deep-learning | 《深度学习》解读 | 第58期 | https://youtu.be/VjIEDecnUYs |
 | a-random-walk-down-wall-street | 《漫步华尔街》解读 | 第59期 | https://youtu.be/8GjdheN4hRI |
 
-## 二、文章页（深度长文解读，共 57 篇已发布）
+## 二、文章页（深度长文解读，共 58 篇已发布）
 
 页面地址规则：https://classic-reading.pages.dev/zh/articles/<文章 slug>/
 
@@ -131,6 +131,7 @@
 | how-conventions-forgot-their-birthday | 约定忘记了自己的生日：论「自然」如何成为规则免于追问的自证 | 第53期 | https://youtu.be/F9XFxcxpo2c |
 | the-ledger-of-failure | 失败的账本：为什么"允许失败"改变不了什么 | 第57期 | https://youtu.be/hrs2CaA06sI |
 | the-line-the-machine-drew | 这条线是机器划的：为什么"人的判断"越来越像一个事后追加的边界 | 第58期 | https://youtu.be/uYFqaecaR4I |
+| the-abolition-of-pain | 被取消的痛感：为什么一个不再疼的社会，也失去了判断的能力 | 第59期 | https://youtu.be/gudPobh6RR0 |
 
 ## 三、待制作（已排期，发布后回填）
 
