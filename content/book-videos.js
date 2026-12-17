@@ -103,4 +103,6 @@ export const bookVideos = {
   'deep-learning': { url: 'https://youtu.be/VjIEDecnUYs', episode: '第58期' },
   // 2026-12-16 回填（第59期）
   'a-random-walk-down-wall-street': { url: 'https://youtu.be/8GjdheN4hRI', episode: '第59期' },
+  // 2026-12-17 回填（第60期）
+  'the-rise-and-fall-of-the-third-reich': { url: 'https://youtu.be/_7MXrUXnyIk', episode: '第60期' },
 };
