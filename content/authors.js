@@ -2741,6 +2741,32 @@ export const authors = {
     ideas_zh: ['作为公平的正义：正义原则应在公平的原初状态中被选择', '两个正义原则：平等的自由优先，不平等须有利于最不利者', '反思的平衡：原则与具体道德判断相互校正'],
     ideas_en: ['Justice as fairness: principles of justice are chosen in a fair original position', 'Two principles: equal basic liberties first, and inequalities must benefit the least advantaged', 'Reflective equilibrium: principles and considered judgments correct one another']
   },
+  'harper-lee': {
+    name_en: 'Harper Lee',
+    name_zh: '哈珀·李',
+    life: '1926–2016',
+    nationality_zh: '美国',
+    nationality_en: 'American',
+    role_zh: '小说家',
+    role_en: 'Novelist',
+    bio_zh: '美国小说家，生于阿拉巴马州门罗维尔，父亲是一名律师。她曾短暂就读于阿拉巴马大学，后赴纽约从事航空订票工作，在友人鼓励下专心写作。1960 年出版处女作《杀死一只知更鸟》，迅速成为美国文学的经典，次年获普利策小说奖，1962 年改编为同名电影。她一生极为低调，极少公开露面，晚年因《设立守望者》的出版再度引起关注。她的写作始终围绕偏见、良知与童年视角下的成人世界，以克制的叙事追问一个社群如何把不公当作理所当然。',
+    bio_en: 'American novelist born in Monroeville, Alabama, the daughter of a lawyer. She briefly attended the University of Alabama before moving to New York to work as an airline ticket agent, and wrote at the encouragement of friends. Her debut novel, To Kill a Mockingbird (1960), quickly became an American classic, winning the Pulitzer Prize the following year and adapted into a celebrated film in 1962. Famously private, she rarely appeared in public, and drew renewed attention late in life with the publication of Go Set a Watchman. Her writing returns to prejudice, conscience and the adult world seen through a child\'s eyes, asking how a community comes to mistake injustice for common sense.',
+    ideas_zh: ['偏见往往不是恶意，而是一种被整个社群默认的生活方式', '真正的勇气是在明知会失败时仍坚持做正确的事', '理解他人意味着走进对方的处境——走进他的皮肤里走一走'],
+    ideas_en: ['Prejudice is often not malice but a way of life a whole community takes for granted', 'Real courage is doing what is right even when you know you will lose', 'To understand another person is to climb into their skin and walk around in it']
+  },
+  'alfred-north-whitehead': {
+    name_en: 'Alfred North Whitehead',
+    name_zh: '阿尔弗雷德·诺斯·怀特海',
+    life: '1861–1947',
+    nationality_zh: '英国（后入美国籍）',
+    nationality_en: 'British-American',
+    role_zh: '数学家、哲学家、教育家',
+    role_en: 'Mathematician, philosopher and educator',
+    bio_zh: '英国数学家、哲学家与教育思想家，过程哲学的奠基者之一。生于肯特郡，曾任教于剑桥大学三一学院与伦敦大学，与伯特兰·罗素合著三卷本《数学原理》。1914 年后转向哲学，1924 年赴哈佛大学任哲学教授直至退休。其思想横跨数学、科学哲学、形而上学与教育，《科学与现代世界》《过程与实在》与《教育的目的》共同构成其宏大体系。他批判脱离经验的「惰性观念」，主张教育应让知识恢复活力、指向智慧，对现代教育改革影响深远。',
+    bio_en: 'English mathematician, philosopher and educational thinker, one of the founders of process philosophy. Born in Kent, he taught at Trinity College, Cambridge, and the University of London, and co-authored the three-volume Principia Mathematica with Bertrand Russell. After 1914 he turned to philosophy, and in 1924 became professor of philosophy at Harvard, where he remained until retirement. His thought spans mathematics, philosophy of science, metaphysics and education; Science and the Modern World, Process and Reality and The Aims of Education form a single ambitious system. He attacked \'inert ideas\' divorced from experience, arguing that education must restore vitality to knowledge and aim at wisdom, an influence that shaped modern educational reform.',
+    ideas_zh: ['「惰性观念」：只被记在脑中却从未被使用、检验或组合的知识是死的', '教育的目的不是灌输事实，而是培养运用知识的智慧', '教育应遵循浪漫—精确—概括的节奏，而非把各学科割裂成孤立科目'],
+    ideas_en: ['Inert ideas: knowledge merely received into the mind, never used, tested or combined, is dead', 'The aim of education is not to impart facts but to cultivate wisdom in the use of knowledge', 'Education should follow the rhythm of romance, precision and generalization rather than split into isolated subjects']
+  },
 };
 
 export default authors;

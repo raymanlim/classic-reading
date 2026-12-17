@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-17",
+  "file": "daily-2026-12-17.js",
+  "books": [
+    {
+      "slug": "to-kill-a-mockingbird",
+      "field": "经典性证据",
+      "evidence": "《杀死一只知更鸟》经典性证据（自动选题，文学主题）：① 时间检验：英文原版 To Kill a Mockingbird 由 J. B. Lippincott 出版社于 1960-07-11 首版，距今 66 年，远超 5 年门槛。② 维基百科独立条目：英文维基百科有 To Kill a Mockingbird 独立书籍条目，详述情节、叙事视角、出版史与接受史，非仅在 Harper Lee 作者条目中被提及；中文维基百科亦有对应条目。③ 奖项：1961 年获普利策小说奖（Pulitzer Prize for Fiction）；1962 年同名电影获奥斯卡最佳影片等三项大奖。④ 必读书目与出版社：长期被美国多所中学与大学列为必读书目，入选美国现代图书馆百年百大小说；中文版由译林出版社出版（李文俊译）。未计入项：本轮联网通道整体不可用（中台未注入 DEEPSEEK_API_KEY、WebSearch/WebFetch/curl 全超时），豆瓣评分、评价人数、Goodreads 评分与人数均未获取，按红线不编造、不以热度充当经典性证据。"
+    },
+    {
+      "slug": "the-aims-of-education",
+      "field": "经典性证据",
+      "evidence": "《教育的目的》经典性证据（自动选题，教育与反思主题）：① 时间检验：英文原版 The Aims of Education and Other Essays 由 Macmillan 出版社于 1929 年首版（基于作者在哈佛大学的系列演讲），距今 97 年，远超 5 年门槛。② 维基百科独立条目：英文维基百科有 The Aims of Education 独立书籍条目，记录其篇目、惰性观念及教育节奏等核心论点，非仅在 Alfred North Whitehead 作者条目中被提及。③ 出版社与课程：Macmillan 1929 年英文初版；作为教育哲学经典，被多所大学教育哲学与教育史课程列为必读或参考书目；中文版由商务印书馆等出版。④ 学界影响：作者为过程哲学奠基者、英国科学院院士，本书与其《过程与实在》《科学与现代世界》共同构成其教育与文化批判的核心文本。未计入项：本轮联网通道整体不可用，豆瓣评分、评价人数、Goodreads 评分与人数、Google Scholar 引用数均未获取，按红线不编造。"
+    }
+  ]
+}
