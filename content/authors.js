@@ -2767,6 +2767,32 @@ export const authors = {
     ideas_zh: ['「惰性观念」：只被记在脑中却从未被使用、检验或组合的知识是死的', '教育的目的不是灌输事实，而是培养运用知识的智慧', '教育应遵循浪漫—精确—概括的节奏，而非把各学科割裂成孤立科目'],
     ideas_en: ['Inert ideas: knowledge merely received into the mind, never used, tested or combined, is dead', 'The aim of education is not to impart facts but to cultivate wisdom in the use of knowledge', 'Education should follow the rhythm of romance, precision and generalization rather than split into isolated subjects']
   },
+  'john-berger': {
+    name_en: 'John Berger',
+    name_zh: '约翰·伯格',
+    life: '1926–2017',
+    nationality_zh: '英国',
+    nationality_en: 'British',
+    role_zh: '艺术评论家、小说家、画家',
+    role_en: 'Art critic, novelist and painter',
+    bio_zh: '英国艺术史家、小说家、画家与公共知识分子。1926 年生于伦敦，早年就读于切尔西艺术学院与中央艺术学院，1952 年起为《新政治家》撰稿，迅速成为英国最有影响力的艺术批评家。1972 年主导 BBC 电视系列片《观看之道》并出版同名小册子，以马克思主义批判视角拆解艺术的神秘化，提出「男性凝视」概念，改变了几代人观看艺术的方式。同年小说《G.》获布克奖。晚年隐居法国阿尔卑斯山区，持续写作关于观看、记忆与乡村生活的作品。',
+    bio_en: 'English art critic, novelist, painter and public intellectual. Born in London in 1926, he trained at Chelsea and Central Schools of Art and began writing for New Statesman in 1952, quickly becoming Britain\'s most influential art critic. In 1972 he made the BBC series Ways of Seeing and published the accompanying book, dismantling the mystification of art from a Marxist critical perspective and introducing the concept of the male gaze. His novel G. won the Booker Prize the same year. He later lived in the French Alps, writing about seeing, memory and rural life.',
+    ideas_zh: ['观看先于言语：我们先看见，才开口解释，所见与所知的关系永远无法了结', '艺术的神秘化是意识形态遮蔽：油画传统服务于财产与阶级的表达', '男性凝视：欧洲裸像把女性塑造为被观看的对象，而非其自身'],
+    ideas_en: ['Seeing comes before words: we see before we explain, and the relation between what we see and what we know is never settled', 'The mystification of art is ideological: the oil-painting tradition served property and class', 'The male gaze: the European nude constructs woman as an object of viewing rather than herself']
+  },
+  'eric-s-raymond': {
+    name_en: 'Eric S. Raymond',
+    name_zh: '埃里克·S·雷蒙德',
+    life: '1957–',
+    nationality_zh: '美国',
+    nationality_en: 'American',
+    role_zh: '程序员、开源运动理论家与黑客文化观察者',
+    role_en: 'Programmer, open-source theorist and observer of hacker culture',
+    bio_zh: '美国程序员、作家与开源运动倡导者，常缩写为 ESR。他长期维护《新黑客词典》（Jargon File），以人类学式的观察记录互联网黑客文化。1997 年在 Linux Kongress 发表《大教堂与集市》，1999 年由 O\'Reilly 出版成书，以 Linux 与 fetchmail 为案例对比「大教堂」与「集市」两种开发模式，提出「只要有足够多的眼睛，所有 bug 都无处藏身」的林纳斯定律。该书被视为开源运动的独立宣言，他本人也一度成为开源运动的非官方发言人，并参与创立开放源代码促进会（OSI）。',
+    bio_en: 'American programmer, author and open-source advocate, commonly known as ESR. He long maintained the Jargon File, documenting internet hacker culture with an anthropologist\'s eye. In 1997 he presented The Cathedral and the Bazaar at the Linux Kongress; O\'Reilly published it as a book in 1999. Using Linux and fetchmail as cases, he contrasted the cathedral and bazaar development models and proposed Linus\'s law: given enough eyeballs, all bugs are shallow. The book is widely regarded as the declaration of independence of the open-source movement, and he became for a time its unofficial spokesman and a co-founder of the Open Source Initiative.',
+    ideas_zh: ['林纳斯定律：足够多的协作者与公开审视，能让缺陷更快暴露', '大教堂与集市：集中规划与开放协作是两种不同的知识生产机制', '把用户当作共同开发者：尽早发布、频繁发布、倾听反馈'],
+    ideas_en: ['Linus\'s law: with enough co-developers and public scrutiny, bugs surface faster', 'Cathedral and bazaar: centralized planning and open collaboration are two distinct mechanisms of knowledge production', 'Treat users as co-developers: release early, release often, listen to feedback']
+  },
 };
 
 export default authors;
