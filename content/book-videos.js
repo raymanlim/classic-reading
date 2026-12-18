@@ -105,4 +105,6 @@ export const bookVideos = {
   'a-random-walk-down-wall-street': { url: 'https://youtu.be/8GjdheN4hRI', episode: '第59期' },
   // 2026-12-17 回填（第60期）
   'the-rise-and-fall-of-the-third-reich': { url: 'https://youtu.be/_7MXrUXnyIk', episode: '第60期' },
+  // 2026-12-18 回填（第61期）
+  'the-great-transformation': { url: 'https://youtu.be/V_f2D3aVxKg', episode: '第61期' },
 };
