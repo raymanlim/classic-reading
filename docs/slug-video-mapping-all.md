@@ -1,7 +1,7 @@
 # 视频链接映射总表（书籍页 + 文章页）
 
 用途：给经典书库网站的书籍页、文章页回填对应 YouTube 视频链接。按 slug 查找，名称供人工核对。
-更新日期：2026-12-17
+更新日期：2026-12-18
 
 ## 一、书籍页（每天一本经典，共 59 本）
 
@@ -69,7 +69,7 @@
 | a-random-walk-down-wall-street | 《漫步华尔街》解读 | 第59期 | https://youtu.be/8GjdheN4hRI |
 | the-rise-and-fall-of-the-third-reich | 《第三帝国的兴亡》解读 | 第60期 | https://youtu.be/_7MXrUXnyIk |
 
-## 二、文章页（深度长文解读，共 59 篇已发布）
+## 二、文章页（深度长文解读，共 60 篇已发布）
 
 页面地址规则：https://classic-reading.pages.dev/zh/articles/<文章 slug>/
 
@@ -134,6 +134,7 @@
 | the-line-the-machine-drew | 这条线是机器划的：为什么"人的判断"越来越像一个事后追加的边界 | 第58期 | https://youtu.be/uYFqaecaR4I |
 | the-abolition-of-pain | 被取消的痛感：为什么一个不再疼的社会，也失去了判断的能力 | 第59期 | https://youtu.be/gudPobh6RR0 |
 | the-signature-added-later | 后补的署名：为什么"做自己"是一条执行不了的指令 | 第60期 | https://youtu.be/N-xkRnh18AQ |
+| the-opponent-has-the-better-argument | 反方的话总是更好听：为什么经典把最强的论证留给了它要反对的人 | 第61期 | https://youtu.be/WLD8AKsOK-Y |
 
 ## 三、待制作（已排期，发布后回填）
 

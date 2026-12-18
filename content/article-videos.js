@@ -137,6 +137,8 @@ export const articleVideos = {
   'the-abolition-of-pain': { url: 'https://youtu.be/gudPobh6RR0', episode: 59 },
   // 第 60 期（2026-12-17 回填）
   'the-signature-added-later': { url: 'https://youtu.be/N-xkRnh18AQ', episode: 60 },
+  // 第 61 期（2026-12-18 回填）
+  'the-opponent-has-the-better-argument': { url: 'https://youtu.be/WLD8AKsOK-Y', episode: 61 },
 };
 
 /** 「不做-清单指南类」：明确不会制作视频，永久留空 */
