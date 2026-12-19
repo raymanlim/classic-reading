@@ -1,3 +1,9 @@
+/*
+[INPUT]: 依赖 playwright 浏览器与线上站点 URL
+[OUTPUT]: 默认执行线上 my-reading 页客户端重建后真实封面核验
+[POS]: scripts 的线上客户端验证。与 verify-my-reading 配对，覆盖本地与线上两端
+[PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+*/
 /**
  * 线上验证：/zh/my-reading/ 与 /en/my-reading/ 客户端重建后真实封面是否正常
  * ------------------------------------------------------------------

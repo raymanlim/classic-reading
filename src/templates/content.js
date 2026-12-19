@@ -1,3 +1,9 @@
+/*
+[INPUT]: 依赖 src/lib/layout.js、src/lib/i18n.js、src/lib/markdown.js 与 data 数据集
+[OUTPUT]: 默认导出文章、笔记、列表页渲染函数集合
+[POS]: src/templates 的内容模板。长文与笔记正文经 markdown.js 渲染
+[PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+*/
 /**
  * 内容类页面：文章 / 阅读笔记 / 我的阅读 / 关于 / 搜索 / 404
  */

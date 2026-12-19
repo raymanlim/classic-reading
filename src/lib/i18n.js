@@ -1,3 +1,9 @@
+/*
+[INPUT]: 依赖 locales/zh-CN.json 与 locales/en-US.json 的文案资源
+[OUTPUT]: 导出 t、formatDate、nameOf、bookTitleMain 等 i18n 运行时函数
+[POS]: src/lib 的文案层。模板中禁止硬编码文字，一律经 t() 取值
+[PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+*/
 /**
  * i18n 运行时
  * 语言资源位于 /locales/{zh-CN,en-US}.json

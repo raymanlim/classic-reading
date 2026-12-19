@@ -1,3 +1,9 @@
+/*
+[INPUT]: 依赖 src/lib/data.js 的数据集与 dist/ 产物文件
+[OUTPUT]: 提供 main()，执行数据完整性校验（双语字段、slug 引用、tags/topics 合法性）与 dist 内部死链检查，失败置退出码 1
+[POS]: src 的数据与产物校验入口。与 src/build.mjs 并列，被 npm run check 与 CI 调用
+[PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+*/
 /**
  * 数据与产物校验
  * 用法：node src/check.mjs

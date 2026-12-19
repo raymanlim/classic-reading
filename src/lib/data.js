@@ -1,3 +1,9 @@
+/*
+[INPUT]: 依赖 content/ 下全部数据模块（manifest、taxonomy、paths、collections、authors、articles、notes）
+[OUTPUT]: 默认导出 loadData()，合并 overlay、作者、分类、路线、文章、笔记为构建期完整数据集并派生索引
+[POS]: src/lib 的数据层。src/build.mjs 与 src/check.mjs 都经它取数，是内容与构建器的唯一桥梁
+[PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+*/
 /**
  * 数据层：把 manifest、内容 overlay、作者、分类词表、路线、文章、笔记
  * 合并成一份构建期使用的完整数据集，并派生各种索引。

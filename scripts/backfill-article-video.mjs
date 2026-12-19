@@ -1,4 +1,10 @@
 #!/usr/bin/env node
+/*
+[INPUT]: 依赖 content/article-videos.js、content/book-videos.js 与 docs/slug-video-mapping-all.md 总表
+[OUTPUT]: 提供 --list 排期视图、--check 全量核对、--backfill 单命令回填（幂等，值不同需 --force）
+[POS]: scripts 的视频映射维护入口。代码与总表两处必须经它同步，防台账漂移
+[PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+*/
 /**
  * 文章视频映射：单命令回填 + 全量核对（零依赖，Node 20+）
  *

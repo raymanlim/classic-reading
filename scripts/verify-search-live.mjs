@@ -1,4 +1,10 @@
 #!/usr/bin/env node
+/*
+[INPUT]: 依赖 playwright-core 与线上站点 URL
+[OUTPUT]: 默认执行真实浏览器搜索冒烟，验证客户端 JS 渲染后的搜索结果非空
+[POS]: scripts 的搜索回归门禁。历史上 app.js 变量缺失导致搜索全挂，此脚专防该类故障
+[PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+*/
 /**
  * verify-search-live.mjs — 线上搜索冒烟测试（真实浏览器）
  * ------------------------------------------------------------------

@@ -1,3 +1,9 @@
+/*
+[INPUT]: 依赖 src/lib/layout.js、src/lib/i18n.js 与 data 数据集
+[OUTPUT]: 导出分类、主题、作者、阅读路线四类集合页渲染函数
+[POS]: src/templates 的集合类模板。与 books、content 并列
+[PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+*/
 /**
  * 集合类页面：分类 / 主题 / 作者 / 阅读路线
  */

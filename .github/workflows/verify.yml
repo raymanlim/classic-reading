@@ -58,3 +58,7 @@ jobs:
       # 所以这里跑一遍预演测试兜住。
       - name: Covers match self-test
         run: npm run covers:match-test
+
+      # Harness 五门禁：文件行数、L2 成员一致、PROTOCOL 标记、L3 文件头、代码坏味道基线
+      - name: Harness 门禁检查
+        run: npm run check:harness

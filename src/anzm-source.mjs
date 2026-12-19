@@ -1,4 +1,10 @@
 #!/usr/bin/env node
+/*
+[INPUT]: 依赖 vault Books/安争鸣油管推荐书目 下的 Markdown 数据源
+[OUTPUT]: 默认执行刷新 content/sources/anzhengming-yt.js 候选池与 docs 审阅报告；--brief 只打印候选；--check 只做去重体检
+[POS]: src 的参考源生成器之一。与 hn-books-source、books-vault-source 并列，产出不被构建加载的候选池
+[PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+*/
 /**
  * 每日推荐 · 参考源生成器：安争鸣（Stella An）YouTube 频道推荐书目
  * ------------------------------------------------------------------

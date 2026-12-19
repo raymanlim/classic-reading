@@ -1,3 +1,9 @@
+/*
+[INPUT]: 依赖 dist/ 产物与 playwright 浏览器
+[OUTPUT]: 默认执行 8 档宽度 × 11 条路由的多端响应式截图审计；--og 额外重新生成 public/og.png
+[POS]: src 的响应式审计器。大改版式后运行，截图落 _audit/，不参与构建链
+[PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+*/
 /**
  * 多端响应式审计 + OG 图生成
  * 用法：

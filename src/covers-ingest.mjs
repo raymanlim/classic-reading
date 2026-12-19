@@ -1,4 +1,10 @@
 #!/usr/bin/env node
+/*
+[INPUT]: 依赖 src/lib/cover-match.js 的匹配算法与 public/covers/ 原始图
+[OUTPUT]: 默认执行把 public/covers/ 原始封面规范化为 <slug>.webp；--apply 落地，缺省预演
+[POS]: src 的封面接入工具。与 covers-check 组成接入前后两道门
+[PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+*/
 /**
  * 封面接入工具
  * ------------------------------------------------------------------

@@ -1,4 +1,10 @@
 #!/usr/bin/env node
+/*
+[INPUT]: 依赖 WorkBuddy 自动化任务日志数据
+[OUTPUT]: 默认执行全自动化任务运行时长与成功率趋势统计；--strict 开启严格门禁
+[POS]: scripts 的运维统计脚本。零依赖，只用 Node 内置模块
+[PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+*/
 /**
  * automation-trend.mjs —— 全自动化任务运行时长与成功率趋势统计
  *

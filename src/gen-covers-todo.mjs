@@ -1,3 +1,9 @@
+/*
+[INPUT]: 依赖 content/books.manifest.js 与 public/covers/ 实际文件
+[OUTPUT]: 默认执行重新生成 COVERS-TODO.md 待出图清单，按分层与分类分组
+[POS]: src 的清单生成器。与 gen-covers-md 配对，只列还没有封面的书
+[PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+*/
 /**
  * 生成「待出图」清单 COVERS-TODO.md
  * 用法：node src/gen-covers-todo.mjs

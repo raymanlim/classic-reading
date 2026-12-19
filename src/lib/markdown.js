@@ -1,3 +1,9 @@
+/*
+[INPUT]: 无运行时依赖
+[OUTPUT]: 导出 Markdown → HTML 渲染函数，仅支持本站文章实际使用的语法
+[POS]: src/lib 的正文渲染层。文章内容经它转 HTML，零第三方依赖
+[PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+*/
 /**
  * 极简 Markdown → HTML
  * 只支持本站文章实际使用的语法：## / ### 标题、段落、无序/有序列表、

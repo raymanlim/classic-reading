@@ -1,3 +1,9 @@
+/*
+[INPUT]: 依赖 src/lib/layout.js、src/lib/i18n.js 与 data 数据集
+[OUTPUT]: 导出首页渲染函数，产出 dist 首页 HTML
+[POS]: src/templates 的首页模板。与 books、collections、content 并列
+[PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+*/
 /**
  * 首页
  */

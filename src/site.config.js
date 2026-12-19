@@ -1,3 +1,9 @@
+/*
+[INPUT]: 无运行时依赖
+[OUTPUT]: 导出 SITE_URL 常量
+[POS]: src 的站点级配置。src/build.mjs 与模板层消费它生成 canonical / hreflang / sitemap
+[PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+*/
 /**
  * 站点级配置
  * SITE_URL 用于 canonical / hreflang / sitemap / robots 的绝对地址。
@@ -28,6 +34,11 @@ export const BUILD_ID = String(Date.now()).slice(0, 10);
 export const ASSETS = {
   css: '/assets/styles.css',
   js: '/assets/app.js',
+  jsCore: '/assets/app-core.js',
+  jsReading: '/assets/app-reading.js',
+  jsSearch: '/assets/app-search.js',
+  jsBgm: '/assets/app-bgm.js',
+  jsNav: '/assets/app-nav.js',
   favicon: '/assets/favicon.svg',
   og: '/assets/og.png',
   audio: '/assets/a-quiet-place.mp3',

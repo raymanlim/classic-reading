@@ -1,3 +1,9 @@
+/*
+[INPUT]: 依赖 content/books.manifest.js 与 public/covers/ 实际文件
+[OUTPUT]: 默认执行重新生成 COVERS.md 封面清单
+[POS]: src 的清单生成器。书籍清单变动后运行，产物提交进仓库供人审阅
+[PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+*/
 /**
  * 生成封面清单 COVERS.md
  * 用法：node src/gen-covers-md.mjs

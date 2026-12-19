@@ -1,3 +1,9 @@
+/*
+[INPUT]: 依赖 src/lib/layout.js、src/lib/i18n.js 与 data 数据集
+[OUTPUT]: 导出书库总览与书籍详情页渲染函数
+[POS]: src/templates 的书籍模板。书库页说明句为 Rayman 指定保留文案
+[PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+*/
 /**
  * 书籍相关页面：书库总览 / 书籍详情
  *

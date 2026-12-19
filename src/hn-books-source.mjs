@@ -1,4 +1,10 @@
 #!/usr/bin/env node
+/*
+[INPUT]: 依赖 hackerbooks.org 的 JSON 接口（或 _stage 缓存）
+[OUTPUT]: 默认执行刷新 content/sources/hackernews-books.js 候选池与 docs 审阅报告；--offline 用缓存；--brief / --check 同 anzm-source
+[POS]: src 的参考源生成器之二。只保留可映射到七大在用主题的书，产出不被构建加载的候选池
+[PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+*/
 /**
  * 每日推荐 · 参考源生成器：Hacker Books（Hacker News 评论提及书目）
  * ------------------------------------------------------------------

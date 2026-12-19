@@ -1,4 +1,10 @@
 #!/usr/bin/env node
+/*
+[INPUT]: 依赖 content/articles/ 与 content/notes.js，目标为 vault Books/经典书库/ 目录
+[OUTPUT]: 默认执行把当天文章与笔记同步到 Obsidian；--date 指定日期；--all 全量
+[POS]: scripts 的 Obsidian 导出器。写 vault 侧目录，与站点构建互不影响
+[PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+*/
 /**
  * export-to-books.mjs — 把「经典书库」站点的文章 / 阅读笔记同步一份到 Obsidian Books 目录
  * ---------------------------------------------------------------------------------

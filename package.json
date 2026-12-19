@@ -9,6 +9,8 @@
     "serve": "node src/serve.mjs",
     "dev": "node src/build.mjs && node src/serve.mjs",
     "check": "node src/check.mjs",
+    "check:harness": "node harness/scripts/check-all.mjs",
+    "baseline:harness": "node harness/scripts/write-baseline.mjs",
     "ingest": "node src/ingest-books.mjs",
     "books:existing": "node src/ingest-books.mjs --existing",
     "sources:anzm": "node src/anzm-source.mjs",

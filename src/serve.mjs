@@ -1,3 +1,9 @@
+/*
+[INPUT]: 依赖 node:http 与 dist/ 静态产物
+[OUTPUT]: 提供本地预览 HTTP 服务，支持 HTTP Range（206）音频拖动
+[POS]: src 的本地预览服务器。构建后运行，线上由 Cloudflare Pages 等价服务
+[PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+*/
 /**
  * 本地预览服务器
  * 用法：node src/serve.mjs [port]

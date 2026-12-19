@@ -1,3 +1,9 @@
+/*
+[INPUT]: 依赖 content/ 全部数据模块与 src/lib/data.js 的完整数据集、src/site.config.js 的站点配置
+[OUTPUT]: 默认导出 build()，执行后产出 dist/ 全部静态页面、搜索索引、sitemap、robots、feed
+[POS]: src 的构建入口。src/serve.mjs 与 src/check.mjs 消费它产出的 dist/；被 npm run build 调用
+[PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+*/
 /**
  * 构建入口
  * 用法：node src/build.mjs

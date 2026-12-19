@@ -1,3 +1,9 @@
+/*
+[INPUT]: 依赖 src/lib/i18n.js 的 t() 与翻译函数
+[OUTPUT]: 导出 escapeHtml、nameOf、bookTitle、bookTitleSecondary、formatYear、t
+[POS]: src/lib 的页面骨架层。全部模板经它输出页头页尾与公共部件
+[PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+*/
 /**
  * 布局与通用组件
  * 所有界面文字来自 t()，禁止硬编码。
@@ -437,6 +443,11 @@ ${body}
 </main>
 ${footer(lang, { buildDate: meta.buildDate || '' })}
 ${bgmPlayer(lang)}
+<script src="${ASSETS.jsCore}?v=${BUILD_ID}" defer></script>
+<script src="${ASSETS.jsReading}?v=${BUILD_ID}" defer></script>
+<script src="${ASSETS.jsSearch}?v=${BUILD_ID}" defer></script>
+<script src="${ASSETS.jsBgm}?v=${BUILD_ID}" defer></script>
+<script src="${ASSETS.jsNav}?v=${BUILD_ID}" defer></script>
 <script src="${ASSETS.js}?v=${BUILD_ID}" defer></script>
 </body>
 </html>

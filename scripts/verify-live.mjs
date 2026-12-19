@@ -1,4 +1,10 @@
 #!/usr/bin/env node
+/*
+[INPUT]: 依赖线上站点 URL 与 Node 内置 fetch
+[OUTPUT]: 默认执行线上站点纯 HTTP 自检（内容上线、结构、域名配置），失败置退出码 1
+[POS]: scripts 的发布后第一道门禁。与 verify-search-live 互补：本脚本不依赖浏览器
+[PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+*/
 /**
  * verify-live.mjs — 线上站点一键自检（纯 HTTP，零依赖，无需浏览器）
  * ==================================================================

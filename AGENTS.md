@@ -303,8 +303,9 @@ node scripts/backfill-article-video.mjs --backfill ... --force
 ## 4. 质量门禁（提交前必须全绿）
 
 ```bash
-node src/build.mjs   # 必须 RC=0，且页数与预期一致
-node src/check.mjs   # 数据完整性 + 死链，必须无错误
+node src/build.mjs        # 必须 RC=0，且页数与预期一致
+node src/check.mjs        # 数据完整性 + 死链，必须无错误
+npm run check:harness     # harness 五门禁，必须 GATE OK（仓库根执行）
 ```
 
 - `check.mjs` 报错**必须修**，不要靠「先提交再说」。

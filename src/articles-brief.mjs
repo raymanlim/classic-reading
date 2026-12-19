@@ -1,4 +1,10 @@
 #!/usr/bin/env node
+/*
+[INPUT]: 依赖 content/articles/ 与 content/notes.js 的既有发布记录
+[OUTPUT]: 默认执行扫描 publish_date 与 date 并输出内容选题简报
+[POS]: src 的长文选题幂等守卫。先于每日长文写作运行，判定当日是否已完成
+[PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+*/
 /**
  * 内容选题简报（文章 + 阅读笔记）
  * ------------------------------------------------------------------

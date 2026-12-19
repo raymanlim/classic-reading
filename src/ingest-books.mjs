@@ -1,3 +1,9 @@
+/*
+[INPUT]: 依赖 content/lists/、content/list-prose/、content/taxonomy.js、content/authors.js 的合法取值
+[OUTPUT]: 提供入库与导出子命令：--file 写入每日推荐两个文件，--existing 导出已有书目供去重，--taxonomy 导出合法 slug
+[POS]: src 的每日推荐唯一写入口。读 _inbox/ 载荷 JSON，产出 content/lists 与 content/list-prose 文件
+[PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+*/
 /**
  * 每日推荐书目入库
  * ------------------------------------------------------------------

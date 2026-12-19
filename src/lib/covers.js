@@ -1,3 +1,9 @@
+/*
+[INPUT]: 依赖 public/covers/ 目录约定（文件名 = slug + 扩展名）
+[OUTPUT]: 提供封面图片扫描与 URL 解析
+[POS]: src/lib 的封面资源层。模板与构建器经它解析封面地址
+[PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+*/
 /**
  * 封面图片扫描
  *

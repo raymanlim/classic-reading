@@ -1,3 +1,9 @@
+/*
+[INPUT]: 依赖 public/covers/ 目录与 content/books.manifest.js 的 slug 清单
+[OUTPUT]: 默认执行封面文件名与书籍 slug 的一一对应校验，不匹配则报错
+[POS]: src 的封面格式门禁。构建前运行，防「文件名拼错导致封面静默不生效」
+[PROTOCOL]: 变更时更新此头部，然后检查 CLAUDE.md
+*/
 /**
  * 封面清单校验
  * 用法：node src/covers-check.mjs
