@@ -2793,6 +2793,40 @@ export const authors = {
     ideas_zh: ['林纳斯定律：足够多的协作者与公开审视，能让缺陷更快暴露', '大教堂与集市：集中规划与开放协作是两种不同的知识生产机制', '把用户当作共同开发者：尽早发布、频繁发布、倾听反馈'],
     ideas_en: ['Linus\'s law: with enough co-developers and public scrutiny, bugs surface faster', 'Cathedral and bazaar: centralized planning and open collaboration are two distinct mechanisms of knowledge production', 'Treat users as co-developers: release early, release often, listen to feedback']
   },
+  'margaret-boden': {
+    name_en: 'Margaret Boden',
+    name_zh: '玛格丽特·博登',
+    life: '1936–2023',
+    nationality_zh: '英国',
+    nationality_en: 'British',
+    role_zh: '认知科学家、人工智能哲学家',
+    role_en: 'Cognitive scientist and philosopher of artificial intelligence',
+    bio_zh: '英国认知科学家，长期任教于苏塞克斯大学，是人工智能哲学与计算创造力研究的奠基者之一。她以跨学科的视野把心理学、哲学与计算机科学结合起来，追问心智是否可以被计算理解、机器能否真正具有创造力。她提出组合式、探索式与变革式三种创造力的经典分类，深刻影响了后世对创造与人工智能关系的讨论。曾任欧洲人工智能协会主席，当选英国科学院院士。',
+    bio_en: 'British cognitive scientist, long based at the University of Sussex, and a founding figure in the philosophy of artificial intelligence and the study of computational creativity. Working across psychology, philosophy and computer science, she asked whether mind can be understood computationally and whether machines can genuinely be creative. Her influential distinction between combinational, exploratory and transformational creativity reshaped later debate on creativity and AI. She served as president of the European Association for Artificial Intelligence and was elected a Fellow of the British Academy.',
+    ideas_zh: ['创造力分为组合式、探索式与变革式三种，唯有变革式真正改写概念空间的规则',
+    '心智可以被计算地理解，但计算主义必须面对意识与创造边界的难题',
+    '人工智能既是研究心智的工具，也是检验心智理论的实验场'],
+    ideas_en: ['Creativity comes in combinational, exploratory and transformational forms, and only the transformational rewrites the rules of conceptual space',
+    'Mind can be understood computationally, but computationalism must confront the hard problems of consciousness and creative limits',
+    'Artificial intelligence is both a tool for studying mind and a testing ground for theories of mind']
+  },
+  'adam-tooze': {
+    name_en: 'Adam Tooze',
+    name_zh: '亚当·图兹',
+    life: '1967–',
+    nationality_zh: '英国',
+    nationality_en: 'British',
+    role_zh: '历史学家、经济史学者',
+    role_en: 'Historian and economic historian',
+    bio_zh: '英籍德裔历史学家，现任耶鲁大学历史学教授，曾任教于剑桥大学。他以经济史与政治史交叉的方法研究二十世纪欧洲，尤其关注战争、危机与秩序崩塌背后的物质基础。代表作《毁灭的代价》重构了纳粹德国的战争经济，获二〇〇七年沃尔夫森历史奖；此后又著有《大洪水》与《崩溃》，持续把经济分析带入对当代全球危机的理解。',
+    bio_en: 'British-German historian, currently professor of history at Yale University and formerly at the University of Cambridge. He studies twentieth-century Europe through an intersection of economic and political history, focusing on the material foundations beneath war, crisis and the collapse of order. His The Wages of Destruction reconstructs the Nazi war economy and won the 2007 Wolfson History Prize; he later wrote The Deluge and Crashed, bringing economic analysis to bear on contemporary global crises.',
+    ideas_zh: ['战争的经济基础决定其边界，意志与宣传无法突破资源约束',
+    '纳粹经济奇迹的代价被转嫁给被占领区、奴役劳工与受害者',
+    '理解极权主义必须追问谁在为宏大目标支付账单'],
+    ideas_en: ['The economic basis of war sets its limits; will and propaganda cannot break resource constraints',
+    'The cost of the Nazi economic miracle was shifted onto occupied lands, forced labour and victims',
+    'To understand totalitarianism one must ask who pays the bill for grand ambitions']
+  },
 };
 
 export default authors;
