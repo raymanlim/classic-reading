@@ -71,7 +71,7 @@
 | the-great-transformation | 《大转型》解读 | 第61期 | https://youtu.be/V_f2D3aVxKg |
 | postwar | 《战后欧洲史》解读 | 第62期 | https://youtu.be/fqMA8ukgmTQ |
 
-## 二、文章页（深度长文解读，共 60 篇已发布）
+## 二、文章页（深度长文解读，共 61 篇已发布）
 
 页面地址规则：https://classic-reading.pages.dev/zh/articles/<文章 slug>/
 
@@ -137,6 +137,7 @@
 | the-abolition-of-pain | 被取消的痛感：为什么一个不再疼的社会，也失去了判断的能力 | 第59期 | https://youtu.be/gudPobh6RR0 |
 | the-signature-added-later | 后补的署名：为什么"做自己"是一条执行不了的指令 | 第60期 | https://youtu.be/N-xkRnh18AQ |
 | the-opponent-has-the-better-argument | 反方的话总是更好听：为什么经典把最强的论证留给了它要反对的人 | 第61期 | https://youtu.be/WLD8AKsOK-Y |
+| the-line-the-author-never-wrote | 作者没写过的那句话：为什么经典最有名的一句，常常出自别人之笔 | 第62期 | https://youtu.be/Eq0wCLA5xFo |
 
 ## 三、待制作（已排期，发布后回填）
 

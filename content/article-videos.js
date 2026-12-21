@@ -139,6 +139,8 @@ export const articleVideos = {
   'the-signature-added-later': { url: 'https://youtu.be/N-xkRnh18AQ', episode: 60 },
   // 第 61 期（2026-12-18 回填）
   'the-opponent-has-the-better-argument': { url: 'https://youtu.be/WLD8AKsOK-Y', episode: 61 },
+  // 第 62 期（2026-12-21 回填）
+  'the-line-the-author-never-wrote': { url: 'https://youtu.be/Eq0wCLA5xFo', episode: 62 },
 };
 
 /** 「不做-清单指南类」：明确不会制作视频，永久留空 */
