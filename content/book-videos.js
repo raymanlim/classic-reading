@@ -107,4 +107,6 @@ export const bookVideos = {
   'the-rise-and-fall-of-the-third-reich': { url: 'https://youtu.be/_7MXrUXnyIk', episode: '第60期' },
   // 2026-12-18 回填（第61期）
   'the-great-transformation': { url: 'https://youtu.be/V_f2D3aVxKg', episode: '第61期' },
+  // 2026-12-21 回填（第62期）
+  'postwar': { url: 'https://youtu.be/fqMA8ukgmTQ', episode: '第62期' },
 };

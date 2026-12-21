@@ -1,9 +1,9 @@
 # 视频链接映射总表（书籍页 + 文章页）
 
 用途：给经典书库网站的书籍页、文章页回填对应 YouTube 视频链接。按 slug 查找，名称供人工核对。
-更新日期：2026-12-18
+更新日期：2026-12-21
 
-## 一、书籍页（每天一本经典，共 60 本）
+## 一、书籍页（每天一本经典，共 61 本）
 
 页面地址规则：https://classic-reading.pages.dev/zh/books/<书 slug>/
 
@@ -69,6 +69,7 @@
 | a-random-walk-down-wall-street | 《漫步华尔街》解读 | 第59期 | https://youtu.be/8GjdheN4hRI |
 | the-rise-and-fall-of-the-third-reich | 《第三帝国的兴亡》解读 | 第60期 | https://youtu.be/_7MXrUXnyIk |
 | the-great-transformation | 《大转型》解读 | 第61期 | https://youtu.be/V_f2D3aVxKg |
+| postwar | 《战后欧洲史》解读 | 第62期 | https://youtu.be/fqMA8ukgmTQ |
 
 ## 二、文章页（深度长文解读，共 60 篇已发布）
 
