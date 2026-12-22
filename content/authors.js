@@ -2827,6 +2827,32 @@ export const authors = {
     'The cost of the Nazi economic miracle was shifted onto occupied lands, forced labour and victims',
     'To understand totalitarianism one must ask who pays the bill for grand ambitions']
   },
+  'milan-kundera': {
+    name_en: 'Milan Kundera',
+    name_zh: '米兰·昆德拉',
+    life: '1929–2023',
+    nationality_zh: '捷克裔法国',
+    nationality_en: 'Czech-born French',
+    role_zh: '小说家、散文家',
+    role_en: 'Novelist and essayist',
+    bio_zh: '捷克裔法国小说家，1929 年生于布尔诺，2023 年逝于巴黎。父亲是钢琴家、雅纳切克音乐学院院长。他早年写诗、作画、作曲并教授电影，30 岁左右转向小说，1967 年长篇处女作《玩笑》在捷克出版即获巨大成功。1968 年苏联入侵捷克后作品被禁，1975 年移居法国，此后《笑忘录》《不能承受的生命之轻》《不朽》等均先在法国走红，再引起世界文坛注目。他把小说写成对存在问题的哲学追问，被视为二十世纪最重要的观念小说家之一，曾获耶路撒冷文学奖、欧洲文学奖、赫尔德文学奖，多次获诺贝尔文学奖提名。',
+    bio_en: 'Czech-born French novelist born in Brno in 1929 and died in Paris in 2023, son of a pianist and director of the Janáček Conservatory. He wrote poetry, painted, composed and taught film before turning to fiction around the age of thirty; his debut novel The Joke (1967) was an immediate success in Czechoslovakia. After the Soviet invasion of 1968 his work was banned, and he emigrated to France in 1975, where The Book of Laughter and Forgetting, The Unbearable Lightness of Being and Immortality first found French readers before winning world attention. He turned the novel into a philosophical inquiry into existence and is regarded as one of the twentieth century\'s great novelists of ideas, a recipient of the Jerusalem Prize, the European Prize for Literature and the Herder Prize, and a repeated Nobel laureate candidate.',
+    ideas_zh: ['以小说承载哲学追问', '轻与重、灵与肉的存在辩证法', '媚俗（kitsch）与记忆—遗忘的政治'],
+    ideas_en: ['The novel as philosophical inquiry', 'The existential dialectic of lightness and weight', 'Kitsch and the politics of memory and forgetting']
+  },
+  'jerome-bruner': {
+    name_en: 'Jerome Bruner',
+    name_zh: '杰罗姆·布鲁纳',
+    life: '1915–2016',
+    nationality_zh: '美国',
+    nationality_en: 'American',
+    role_zh: '心理学家、教育家',
+    role_en: 'Psychologist and educator',
+    bio_zh: '美国心理学家与教育家，1915 年生于纽约，2016 年逝于纽约。1937 年获杜克大学学士学位，1941 年获哈佛大学心理学博士。二战期间在盟军最高司令部心理战部门从事研究，战后回哈佛任教，受皮亚杰认知心理学影响转向思维与概念形成研究。1952 年起任哈佛大学教授，1962 年获美国心理学会科学贡献奖，1965 年任美国心理学会主席，1972 至 1980 年任牛津大学教授，后任纽约大学教授。他是美国认知心理学运动的先驱之一、结构主义教育思想代表人物，1960 年出版《教育过程》，提出螺旋课程与学科结构理论，引发全球课程改革。',
+    bio_en: 'American psychologist and educator born in New York in 1915 and died there in 2016. He took his BA at Duke in 1937 and his PhD in psychology at Harvard in 1941. During World War II he worked in psychological warfare at SHAEF, then returned to Harvard, where he turned to thinking and concept formation under the influence of Piaget. A professor at Harvard from 1952, he received the American Psychological Association\'s Distinguished Scientific Contribution Award in 1962 and served as APA president in 1965, then taught at Oxford from 1972 to 1980 and later at New York University. A pioneer of the cognitive revolution and a leading structuralist in education, he published The Process of Education in 1960, setting out the spiral curriculum and the structure of disciplines and sparking worldwide curriculum reform.',
+    ideas_zh: ['学科结构与基本观念', '螺旋课程：任何学科能以诚实形式教给任何年龄的儿童', '发现学习与直觉思维'],
+    ideas_en: ['The structure of disciplines and fundamental ideas', 'Spiral curriculum: any subject can be taught honestly at any age', 'Discovery learning and intuitive thinking']
+  },
 };
 
 export default authors;
