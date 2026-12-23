@@ -2853,6 +2853,23 @@ export const authors = {
     ideas_zh: ['学科结构与基本观念', '螺旋课程：任何学科能以诚实形式教给任何年龄的儿童', '发现学习与直觉思维'],
     ideas_en: ['The structure of disciplines and fundamental ideas', 'Spiral curriculum: any subject can be taught honestly at any age', 'Discovery learning and intuitive thinking']
   },
+  'w-ross-ashby': {
+    name_en: 'W. Ross Ashby',
+    name_zh: 'W. 罗斯·阿什比',
+    life: '1903–1972',
+    nationality_zh: '英国',
+    nationality_en: 'British',
+    role_zh: '精神病学家、控制论先驱',
+    role_en: 'Psychiatrist and cybernetics pioneer',
+    bio_zh: '英国精神病学家、数学家与复杂性理论奠基人之一，1903 年生于伦敦，1972 年去世。长期在巴恩伍德医院任职，从精神疾病的临床观察出发研究有机体如何在变动环境中维持自身稳定。1948 年造出「稳态器」（homeostat），一台能通过随机重接反馈回路自行找回平衡的机电装置，被视为最早的自组织机器之一。1952 年出版《大脑设计》（Design for a Brain），1956 年出版《控制论导论》（An Introduction to Cybernetics），把反馈、多样性与调节形式化，提出「必要多样性定律」。他与维纳、麦卡洛克、格雷·沃尔特并称早期控制论四先驱，其思想深刻影响了系统科学、组织管理与人工智能。',
+    bio_en: 'British psychiatrist, mathematician and one of the founders of cybernetics and complexity theory, born in London in 1903 and died in 1972. Working for years at Barnwood House Hospital, he approached mental illness through the question of how an organism preserves its own stability amid change. In 1948 he built the homeostat, an electromechanical device that randomly rewires its feedback connections until it regains equilibrium, widely regarded as one of the first self-organising machines. He followed Design for a Brain (1952) with An Introduction to Cybernetics (1956), giving feedback, variety and regulation a rigorous formal treatment and formulating the Law of Requisite Variety. Alongside Norbert Wiener, Warren McCulloch and Grey Walter, he is counted among the four pioneers of early British cybernetics, and his ideas shaped systems science, organisation theory and artificial intelligence.',
+    ideas_zh: ['调节者的多样性必须不低于所面对扰动的多样性',
+    '黑箱方法：不必打开内部，仅凭输入输出关系即可研究复杂系统',
+    '超稳定性：通过重组内部连接而非预设目标来维系生存'],
+    ideas_en: ['The variety of a regulator must be at least as great as the variety of the disturbances it faces',
+    'The black-box method: a complex system can be studied through input-output relations without opening it',
+    'Ultrastability: survival is maintained by reorganising internal connections rather than by pursuing a fixed goal']
+  },
 };
 
 export default authors;
