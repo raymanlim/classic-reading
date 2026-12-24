@@ -2870,6 +2870,40 @@ export const authors = {
     'The black-box method: a complex system can be studied through input-output relations without opening it',
     'Ultrastability: survival is maintained by reorganising internal connections rather than by pursuing a fixed goal']
   },
+  'manuel-de-landa': {
+  name_en: 'Manuel DeLanda',
+  name_zh: '曼纽尔·德兰达',
+  life: '1952–',
+  nationality_zh: '墨西哥裔美国',
+  nationality_en: 'Mexican-American',
+  role_zh: '哲学家、艺术家、技术与城市史研究者',
+  role_en: 'Philosopher, artist and historian of technology and cities',
+  bio_zh: '墨西哥裔美国作家、艺术家与哲学家，1952 年生于墨西哥城，1975 年起定居纽约。早年从事实验电影创作，后转向科学哲学、复杂系统与物质文化研究，深受德勒兹与伽塔利、福柯以及年鉴学派影响。1991 年以《War in the Age of Intelligent Machines》首作问世，把军事技术史、控制论与自组织理论编织成一部关于机器与战争共同演化的非线性历史；其后陆续出版《非线性历史一千年》《密集科学与虚拟哲学》《集合论与社会复杂性》等。曾在普林斯顿大学建筑学院、宾夕法尼亚大学设计学院、普拉特学院与哥伦比亚大学任教，现任欧洲研究生院德勒兹哲学讲席教授。',
+  bio_en: 'Mexican-American writer, artist and philosopher born in Mexico City in 1952 and based in New York since 1975. He began with experimental film before turning to the philosophy of science, complex systems and material culture, drawing on Deleuze and Guattari, Foucault and the Annales school. His 1991 debut War in the Age of Intelligent Machines wove together the history of military technology, cybernetics and self-organisation into a nonlinear account of the co-evolution of machines and warfare, followed by A Thousand Years of Nonlinear History, Intensive Science and Virtual Philosophy and Assemblage Theory. He has taught at Princeton, the University of Pennsylvania, Pratt Institute and Columbia, and holds the Gilles Deleuze Chair in Philosophy at the European Graduate School.',
+  ideas_zh: ['技术与战争并非彼此独立的工具，而是相互塑形的共同演化过程',
+    '自组织与「机械门」：物质在临界点上会自发形成新的秩序层级',
+    '权力既可能借集中化把人的意志排除出决策回路，也可能借分散化释放协作'],
+  ideas_en: ['Technology and warfare are not separate tools but a co-evolutionary process that shapes each other',
+    'Self-organisation and the machinic phylum: matter spontaneously forms new levels of order at critical thresholds',
+    'Power may either centralise command to remove human will from the decision loop or decentralise to enable cooperation']
+},
+  'edward-said': {
+  name_en: 'Edward W. Said',
+  name_zh: '爱德华·W·萨义德',
+  life: '1935–2003',
+  nationality_zh: '巴勒斯坦裔美国',
+  nationality_en: 'Palestinian-American',
+  role_zh: '文学理论家、文化批评家、后殖民研究奠基人',
+  role_en: 'Literary theorist, cultural critic and founder of postcolonial studies',
+  bio_zh: '巴勒斯坦裔美国文学理论家与公共知识分子，1935 年生于耶路撒冷，童年在开罗接受英式教育，后赴美获哈佛大学博士学位，1963 年起任教于哥伦比亚大学比较文学系。1978 年出版《东方学》，以福柯的话语权力论与葛兰西的文化霸权论为支点，揭示西方关于东方的学术与想象如何与殖民权力共谋，成为后殖民研究的奠基文本并引发持续数十年的学术争论。另著有《文化与帝国主义》《知识分子论》《报道伊斯兰》与回忆录《乡关何处》，并长期以公共知识分子身份介入巴以问题。',
+  bio_en: 'Palestinian-American literary theorist and public intellectual born in Jerusalem in 1935. Educated in Cairo under British-style schools, he later earned a doctorate at Harvard and taught English and comparative literature at Columbia University from 1963. His 1978 book Orientalism, drawing on Foucault\'s discourse and power and Gramsci\'s cultural hegemony, argued that Western scholarship and imagery about the Orient were entangled with colonial power; it became a foundational text of postcolonial studies and provoked decades of debate. His other works include Culture and Imperialism, The World, the Text, and the Critic, Covering Islam and the memoir Out of Place.',
+  ideas_zh: ['「东方」并非自然存在的地理事实，而是西方话语与权力关系建构出的他者',
+    '知识与权力不可分割：看似中立的学术生产也可能服务于支配',
+    '文化身份在对立面的映照中形成，只有把具体的人还原为具体经验，才能摆脱本质化标签'],
+  ideas_en: ['The Orient is not a natural geographical fact but an other constructed by Western discourse and power',
+    'Knowledge and power are inseparable: apparently neutral scholarship can serve domination',
+    'Cultural identities form in relation to their opposites; only concrete human experience can dissolve essentialist labels']
+}
 };
 
 export default authors;

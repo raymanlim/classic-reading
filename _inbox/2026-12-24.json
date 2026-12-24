@@ -57,6 +57,131 @@
         "reading_note_zh": "建议先读标题论文〈超越所给的信息〉把握主线，再读〈思维之研究〉相关的分类与概念获得篇章，最后回到关于言语与表征的论文。配合书库中的《教育过程》一起读，能看清实验心理学如何支撑起发现学习的教育主张。",
         "reading_note_en": "Begin with the title essay to grasp the central thread, move on to the chapters on categorization and concept attainment drawn from A Study of Thinking, then return to the papers on language and representation. Read alongside The Process of Education in this library to see how experimental psychology underpins the educational case for discovery learning."
       }
+    },
+    {
+      "slug": "war-in-the-age-of-intelligent-machines",
+      "category": "ai",
+      "title_zh": "智能机器时代的战争",
+      "title_en": "War in the Age of Intelligent Machines",
+      "author": "manuel-de-landa",
+      "author_zh": "曼纽尔·德兰达",
+      "author_en": "Manuel DeLanda",
+      "nationality_zh": "墨西哥裔美国",
+      "nationality_en": "Mexican-American",
+      "year": 1991,
+      "original_language": "en",
+      "list_category_zh": "每日推荐",
+      "list_category_en": "Daily Pick",
+      "theme_zh": "人工智能并非纯科学的产物，而是军事组织与机器演化长期纠缠的结果",
+      "theme_en": "Artificial intelligence emerged not from pure science but from the long entanglement of military organisation and machine evolution",
+      "tags": [
+        "ai",
+        "history",
+        "technology",
+        "computing",
+        "systems-thinking",
+        "politics"
+      ],
+      "topics": [
+        "ai",
+        "technology",
+        "history",
+        "power-and-politics"
+      ],
+      "prose": {
+        "description_zh": "《War in the Age of Intelligent Machines》出版于 1991 年，是曼纽尔·德兰达的第一部著作，也是一部把军事技术史、控制论与自组织理论拧在一起的思想史。全书以「未来的机器人历史学家会怎样书写我们」这一假设开篇：在机器的视角下，欧洲征服美洲、罗马帝国衰亡这类人类史大事不过是脚注，而十八世纪的下棋自动机、提花织机与穿孔卡片、雷达与火控系统的出现，才是真正改变智能归属的分水岭。德兰达沿着文艺复兴的机动攻城炮、三十年战争的钟表式军队、拿破仑时代的「抽象马达」、二战闪电战，一路追到海湾战争后的制导武器与卫星侦察网，追问一个反直觉的问题：人工智能为何首先成形于军事需求与指挥控制体系，而非纯粹的大学实验室？他把克劳塞维茨、约米尼、福柯与德勒兹的线索并置，勾勒出集中化与分散化两种组织逻辑如何与机器演化彼此塑形。",
+        "description_en": "Published in 1991 as Manuel DeLanda's first book, War in the Age of Intelligent Machines is an intellectual history that braids together the history of military technology, cybernetics and self-organisation theory. It opens with a thought experiment: how would a future robot historian narrate our past? From such a vantage point, the conquest of the Americas or the fall of Rome dwindle into footnotes, while eighteenth-century chess-playing automata, Jacquard looms and punched cards, radar and fire-control systems mark the real thresholds at which intelligence migrated into machines. DeLanda moves from Renaissance mobile siege artillery and the clockwork armies of the Thirty Years War through Napoleonic campaigns and the blitzkrieg to the guided weapons and satellite reconnaissance networks of the Gulf War era. His guiding question is deliberately counter-intuitive: why did artificial intelligence take shape first inside military requirements and command-and-control systems rather than in the pure university laboratory? Read alongside Clausewitz, Jomini, Foucault and Deleuze, the book traces how centralising and decentralising logics of organisation co-evolve with machinery.",
+        "why_read_zh": "这本书最反直觉的地方，是它拒绝把人工智能讲成一段从图灵到深度学习的线性进步史。德兰达把镜头拉长到五个世纪，指出「智能」从来不是先有纯粹定义、再被装进机器的东西：它是在火炮射速、舰船编队、雷达预警与后勤计算这些具体问题里被一点点外化出来的。所谓自主武器，不过是「把人的意志移出决策回路」这一漫长趋势的当代片段。\n\n更难得的是它拒绝站队。技术乐观派把自动化当作解放，技术悲观派把机器当作诅咒，德兰达却坚持技术演化本身既非善也非恶：同一套控制与通信机制，既可能把指挥权集中到少数人手里，也可能像早期黑客重新占用军方 ARPANET 那样，成为分散协作的基础。这种可被反驳的立场迫使读者追问：决定 AI 走向的究竟是算法本身，还是围绕算法建立的组织形式？\n\n它也与书库中的《控制论导论》《计算机权力和人类理性》构成三角对照：阿什比给出调节的数学模型，魏岑鲍姆划出伦理边界，德兰达则补上常被忽略的物质与制度史。读完之后，你很难再用「技术中立」或「技术决定论」任何一种廉价说法来概括当下的人工智能浪潮。",
+        "why_read_en": "The book's most unsettling move is its refusal to tell the story of artificial intelligence as a smooth progression from Turing to deep learning. DeLanda widens the lens to five centuries and argues that intelligence was never a finished definition later installed in hardware. It was externalised piecemeal through concrete pressures: rates of fire, naval formations, radar warning, logistical calculation. Autonomous weapons are merely the latest episode in a much longer effort to remove human will from the decision loop.\n\nEqually valuable is his refusal to take sides. Technological optimists greet automation as liberation, pessimists as a curse; DeLanda insists that technical evolution is neither good nor bad in itself. The same mechanisms of control and communication can concentrate command in a few hands, or, as when early hackers reappropriated the military ARPANET, enable decentralised cooperation. Because the thesis is open to rebuttal, it forces a sharper question: what actually steers AI — the algorithms, or the organisational forms built around them?\n\nPlaced beside An Introduction to Cybernetics and Computer Power and Human Reason in this library, the book supplies the missing material and institutional history. Ashby formalises regulation, Weizenbaum draws an ethical line, and DeLanda shows where the machines and the institutions that demanded them actually came from. Afterwards, neither \"technology is neutral\" nor \"technology determines everything\" will sound adequate.",
+        "core_ideas_zh": [
+          "人工智能的起源不在纯理论，而在战争对速度、精度与指挥控制的需求之中；认知功能是被逐步外包给机器的。",
+          "「机械门」（machinic phylum）指物质在临界点上自发形成新秩序的倾向，人类技术只是顺着这些阈值引导自组织过程。",
+          "集中化与分散化是贯穿战争史的两条组织路线：前者力图把人移出决策回路，后者借分散摩擦换取适应力。",
+          "技术演化既非天然向善也非必然为恶，真正需要追问的是它由谁掌握、以何种组织形态嵌入社会。"
+        ],
+        "core_ideas_en": [
+          "AI arose not from pure theory but from military demands for speed, precision and command-and-control; cognitive functions were progressively outsourced to machines.",
+          "The machinic phylum names matter's tendency to form new orders at critical thresholds; human technology steers self-organisation along those thresholds.",
+          "Centralisation and decentralisation are two organisational currents running through military history: one removes human will from the loop, the other disperses friction to buy adaptability.",
+          "Technical evolution is neither inherently benign nor necessarily destructive; the decisive questions concern who controls it and what organisational form it takes."
+        ],
+        "key_questions_zh": [
+          "当「把人的意志移出决策回路」成为效率标杆，我们该把哪些判断留给人类？",
+          "如果智能是在军事与后勤的组织压力中被塑造出来的，今天对 AI 的治理是否也应从组织形式而非仅从模型本身入手？",
+          "从机器人历史学家的视角看，人类自认为重大的政治事件与看似琐碎的技术细节，哪一种才真正改变了历史走向？"
+        ],
+        "key_questions_en": [
+          "If removing human will from the decision loop becomes the standard of efficiency, which judgements should remain human?",
+          "If intelligence was shaped by organisational pressures in warfare and logistics, should AI governance start from organisational design rather than from models alone?",
+          "From the standpoint of a robot historian, which truly redirected history: the political events humans treat as monumental, or the technical details they overlook?"
+        ],
+        "who_should_read_zh": "适合关心人工智能史、技术哲学、军事史与组织理论的读者，尤其适合已读过控制论或 AI 伦理著作、想补上物质与制度维度的人。书中涉及混沌理论与法国哲学概念，但论证始终靠具体战例与器物推进，具备一般社科阅读基础即可把握主线。",
+        "who_should_read_en": "For readers interested in the history of AI, philosophy of technology, military history and organisational theory, especially those who have already read cybernetics or AI ethics and want the missing material and institutional dimension. Chaos theory and French philosophy appear along the way, but the argument is driven by concrete weapons and campaigns, so a general background in social science is enough to follow it.",
+        "reading_note_zh": "建议先读导论中「机器人历史学家」的思想实验，再读第一章〈Collision Course〉把握从钟表范式到马达范式的转折；随后可直接跳读第三章〈Policing the Spectrum〉关于情报、雷达与指挥系统的部分。配合书库中的《控制论导论》与《计算机权力和人类理性》并读，能看清反馈机制、组织权力与伦理边界三层问题如何彼此咬合。",
+        "reading_note_en": "Begin with the introduction's thought experiment about the robot historian, then read chapter one, \"Collision Course\", for the shift from the clockwork paradigm to the motor paradigm. Chapter three, \"Policing the Spectrum\", can be read next for its account of intelligence, radar and command systems. Pair it with An Introduction to Cybernetics and Computer Power and Human Reason in this library to see how feedback mechanisms, organisational power and ethical limits interlock."
+      }
+    },
+    {
+      "slug": "orientalism",
+      "category": "history",
+      "title_zh": "东方学",
+      "title_en": "Orientalism",
+      "author": "edward-said",
+      "author_zh": "爱德华·W·萨义德",
+      "author_en": "Edward W. Said",
+      "nationality_zh": "巴勒斯坦裔美国",
+      "nationality_en": "Palestinian-American",
+      "year": 1978,
+      "original_language": "en",
+      "list_category_zh": "每日推荐",
+      "list_category_en": "Daily Pick",
+      "theme_zh": "「东方」不是被发现的对象，而是知识、权力与想象共同制造出来的他者",
+      "theme_en": "The Orient is not an object discovered but an other manufactured by knowledge, power and imagination",
+      "tags": [
+        "history",
+        "politics",
+        "power",
+        "civilization",
+        "critical-thinking"
+      ],
+      "topics": [
+        "history",
+        "power-and-politics",
+        "civilization",
+        "philosophy"
+      ],
+      "prose": {
+        "description_zh": "《Orientalism》1978 年出版，是爱德华·W·萨义德最具影响力的著作，中文通行译名为《东方学》。全书以近代欧洲关于中东与伊斯兰世界的学术、文学与行政文本为对象，考察「东方」如何在一两百年间被改造成一个可被描述、分类与统治的对象。萨义德借用福柯的话语权力论与葛兰西的文化霸权概念，把东方学拆解为三重彼此重叠的含义：一门研究东方的学科、一种区分东西方的思维方式，以及一套为帝国支配提供合法性的话语机制。他从十八世纪的游记、词典编纂与东方语言教席，一路追到十九世纪英法学术与二十世纪美国的中东研究，指出「东方」并非被客观发现的地理事实，而是在与「西方」的对照中被反复生产出来的他者。",
+        "description_en": "First published in 1978, Orientalism is Edward W. Said's most influential book, known in Chinese as 《东方学》. Taking as its archive the scholarly, literary and administrative texts of modern Europe on the Middle East and the Islamic world, it asks how the Orient was turned over two centuries into an object that could be described, classified and governed. Drawing on Foucault's discourse and power and Gramsci's cultural hegemony, Said disentangles three overlapping meanings of Orientalism: an academic discipline, a way of thinking that divides East from West, and a discursive apparatus that lent legitimacy to imperial rule. He moves from eighteenth-century travel writing, lexicography and chairs in Oriental languages to nineteenth-century British and French scholarship and twentieth-century American Middle East studies, arguing that the Orient was never simply a geographical fact waiting to be found but an other repeatedly produced in contrast to the West.",
+        "why_read_zh": "这本书的力量，在于它把一个看似中立的学术问题变成了无法回避的权力问题。常识告诉我们，东方学是学者对东方的研究，研究得越精细就越接近真实。萨义德却给出反直觉的反转：这些知识从一开始就不是为了如实呈现东方，而是在欧洲扩张的框架内，把东方塑造成静止、非理性、有待被治理的「他者」；所谓「东方人的特性」，恰恰是西方为了确认自身理性与优越而制造出来的镜像。更尖锐的是，他并不把责任只归给西方——东方知识精英在内化的学术与教育体系里，也会参与自身的东方化。\n\n这种立场从出版之日起就遭到严肃反驳。Bernard Lewis、Robert Irwin、Aijaz Ahmad 等学者批评他把两千年欧洲思想压成一个同质整体，低估了东方学者的能动性与具体历史差异，也指出他一边反对本质主义、一边给「东方学」下总体定性的方法论张力。正是这些争论让本书历久弥新：它不是一个可以照单全收的结论，而是一套逼你重新检查「谁在定义谁、凭什么定义」的提问方式。\n\n把它与书库中的《枪炮、病菌与钢铁》对读会格外有意思：前者从地理与物质条件解释世界格局，后者提醒我们，格局之所以被看成「天然如此」，背后还有话语与制度的建构。面对今天关于文明、身份与算法偏见的讨论，这本书提供的不是答案，而是一把撬动默认前提的撬棍。",
+        "why_read_en": "The force of this book lies in turning what looks like a neutral scholarly question into an unavoidable question of power. Common sense says that Orientalism is simply the study of the Orient, and that more meticulous scholarship brings us closer to the truth. Said reverses the premise: from the outset this knowledge was shaped within European expansion, casting the Orient as static, irrational and in need of management. The supposed \"Oriental character\" was a mirror fabricated so that the West could recognise its own rationality and superiority. His argument cuts still deeper by refusing to assign blame only to the West — Eastern intellectuals, working inside internalised academic and educational institutions, can help reproduce their own Orientalisation.\n\nThe thesis has faced serious rebuttal since publication. Bernard Lewis, Robert Irwin and Aijaz Ahmad, among others, argued that Said flattens two millennia of European thought into a single homogeneous bloc, underestimates the agency of individual Orientalists and the contingency of local histories, and remains caught in the very essentialism he condemns when he totalises \"Orientalism\" itself. That controversy is precisely why the book endures: it is less a conclusion to be accepted wholesale than a discipline of asking who defines whom, and by what authority.\n\nReading it against Guns, Germs, and Steel in this library is especially revealing. Diamond explains global asymmetries through geography and material conditions; Said reminds us that the asymmetry also appears \"natural\" because discourse and institutions have made it so. For current debates on civilisation, identity and algorithmic bias, the book offers not an answer but a lever for prying loose our defaults.",
+        "core_ideas_zh": [
+          "「东方」不是自然存在的对象，而是欧洲在数百年间通过文本、学科与制度建构出来的他者。",
+          "东方学兼具学科、思维方式与权力话语三重身份，知识与帝国支配并非外在关联，而是彼此构成。",
+          "即便是最客观、最博学的学术，也受制于其所属文化与时代的前提，因此「纯粹中立的观察」值得怀疑。",
+          "被研究者也可能内化这套话语并参与自身形象的再生产，权力并不只从外部施加。"
+        ],
+        "core_ideas_en": [
+          "The Orient is not a natural object but an other constructed over centuries through texts, disciplines and institutions.",
+          "Orientalism operates simultaneously as a discipline, a mode of thought and a power discourse; knowledge and imperial rule constitute each other rather than merely coexisting.",
+          "Even the most scrupulous scholarship is conditioned by the premises of its culture and moment, so the ideal of a purely neutral observation deserves suspicion.",
+          "Those studied can internalise the discourse and help reproduce their own image; power does not act only from outside."
+        ],
+        "key_questions_zh": [
+          "当我们说「某个文明本质上如何如何」时，这句话描述的是事实，还是一套长期积累的话语？",
+          "如果知识总与权力相伴，学术研究还能怎样避免沦为支配的工具？",
+          "批判东方学之后，应当如何谈论东西方差异，而不落入新的本质化？"
+        ],
+        "key_questions_en": [
+          "When we say that a civilisation is \"by nature\" thus and so, are we describing a fact or rehearsing an accumulated discourse?",
+          "If knowledge is always entangled with power, how can scholarship avoid becoming an instrument of domination?",
+          "After criticising Orientalism, how should we speak of differences between East and West without falling into a new essentialism?"
+        ],
+        "who_should_read_zh": "适合历史学、比较文学、政治思想与国际关系读者，也适合关心文化身份、媒体叙事与殖民遗产的人。全书征引浩繁，但绪论与第一章已把核心论证交代清楚，初次阅读可先抓主线，再按兴趣回查具体文本分析。",
+        "who_should_read_en": "For readers in history, comparative literature, political thought and international relations, as well as anyone concerned with cultural identity, media narratives and colonial legacies. The archival learning is dense, but the introduction and first chapter state the core argument clearly, so a first reading can follow the main line and return to the textual case studies selectively.",
+        "reading_note_zh": "建议先读绪论〈The Scope of Orientalism〉与后记，把握三重定义与反驳策略；再读第二章关于西尔维斯特·德·萨西与厄内斯特·雷南的个案，看话语如何落入具体的语文学与制度实践。配合书库中的《文明的冲突与世界秩序的重建》或《枪炮、病菌与钢铁》对读，能看清「文明差异」在物质解释与话语建构之间的张力。",
+        "reading_note_en": "Start with the introduction, \"The Scope of Orientalism\", and the afterword to grasp the threefold definition and the strategy of rebuttal; then turn to the second chapter's studies of Silvestre de Sacy and Ernest Renan to see how discourse settled into philology and institutional practice. Read alongside The Clash of Civilizations or Guns, Germs, and Steel in this library to feel the tension between material explanations and discursive construction of civilisational difference."
+      }
     }
   ]
 }
