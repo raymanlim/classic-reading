@@ -109,4 +109,14 @@ export const bookVideos = {
   'the-great-transformation': { url: 'https://youtu.be/V_f2D3aVxKg', episode: '第61期' },
   // 2026-12-21 回填（第62期）
   'postwar': { url: 'https://youtu.be/fqMA8ukgmTQ', episode: '第62期' },
+  // 2026-12-22 回填（第63期）
+  'common-stocks-and-uncommon-profits': { url: 'https://youtu.be/xZWgZ7ZopUY', episode: '第63期' },
+  // 2026-12-28 回填（第64期）
+  'crossing-the-chasm': { url: 'https://youtu.be/znLY_9ihxMc', episode: '第64期' },
+  // 2026-12-28 回填（第65期）
+  'this-time-is-different': { url: 'https://youtu.be/BFX58BfdVzM', episode: '第65期' },
+  // 2026-12-28 回填（第66期）
+  'only-the-paranoid-survive': { url: 'https://youtu.be/7uJU8jahMzo', episode: '第66期' },
+  // 2026-12-28 回填（第67期）
+  'the-worldly-philosophers': { url: 'https://youtu.be/P-viyuIesoQ', episode: '第67期' },
 };

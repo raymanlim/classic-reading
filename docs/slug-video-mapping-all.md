@@ -1,9 +1,9 @@
 # 视频链接映射总表（书籍页 + 文章页）
 
 用途：给经典书库网站的书籍页、文章页回填对应 YouTube 视频链接。按 slug 查找，名称供人工核对。
-更新日期：2026-12-21
+更新日期：2026-12-28
 
-## 一、书籍页（每天一本经典，共 61 本）
+## 一、书籍页（每天一本经典，共 66 本）
 
 页面地址规则：https://classic-reading.pages.dev/zh/books/<书 slug>/
 
@@ -70,8 +70,13 @@
 | the-rise-and-fall-of-the-third-reich | 《第三帝国的兴亡》解读 | 第60期 | https://youtu.be/_7MXrUXnyIk |
 | the-great-transformation | 《大转型》解读 | 第61期 | https://youtu.be/V_f2D3aVxKg |
 | postwar | 《战后欧洲史》解读 | 第62期 | https://youtu.be/fqMA8ukgmTQ |
+| common-stocks-and-uncommon-profits | 《怎样选择成长股》解读 | 第63期 | https://youtu.be/xZWgZ7ZopUY |
+| crossing-the-chasm | 《跨越鸿沟》解读 | 第64期 | https://youtu.be/znLY_9ihxMc |
+| this-time-is-different | 《这次不一样》解读 | 第65期 | https://youtu.be/BFX58BfdVzM |
+| only-the-paranoid-survive | 《只有偏执狂才能生存》解读 | 第66期 | https://youtu.be/7uJU8jahMzo |
+| the-worldly-philosophers | 《世俗哲学家》解读 | 第67期 | https://youtu.be/P-viyuIesoQ |
 
-## 二、文章页（深度长文解读，共 61 篇已发布）
+## 二、文章页（深度长文解读，共 66 篇已发布）
 
 页面地址规则：https://classic-reading.pages.dev/zh/articles/<文章 slug>/
 
@@ -138,6 +143,11 @@
 | the-signature-added-later | 后补的署名：为什么"做自己"是一条执行不了的指令 | 第60期 | https://youtu.be/N-xkRnh18AQ |
 | the-opponent-has-the-better-argument | 反方的话总是更好听：为什么经典把最强的论证留给了它要反对的人 | 第61期 | https://youtu.be/WLD8AKsOK-Y |
 | the-line-the-author-never-wrote | 作者没写过的那句话：为什么经典最有名的一句，常常出自别人之笔 | 第62期 | https://youtu.be/Eq0wCLA5xFo |
+| the-precision-of-fiction | 虚构的精确度：为什么小说比报道更接近真实 | 第63期 | https://youtu.be/DtTwrQ-OwGk |
+| the-firewall-of-obsolescence | 过时的防火墙：为什么经典里已经不成立的那一半，反而最该留下 | 第64期 | https://youtu.be/KQbNHlEm2XM |
+| the-penalty-of-decency | 体面的刑罚：为什么判人有罪，常常不需要罪名 | 第65期 | https://youtu.be/T-i-YblARnE |
+| the-book-that-became-cheap | 不值钱的书：为什么经典不是被珍藏下来的，是被反复复印下来的 | 第66期 | https://youtu.be/dw4LAugXzA8 |
+| the-armor-of-jokes | 玩笑的护甲：为什么经典最锋利的判断，常常装在不值得当真的壳里 | 第67期 | https://youtu.be/Uv8oZJ8ivVU |
 
 ## 三、待制作（已排期，发布后回填）
 

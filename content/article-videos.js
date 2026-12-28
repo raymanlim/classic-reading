@@ -141,6 +141,16 @@ export const articleVideos = {
   'the-opponent-has-the-better-argument': { url: 'https://youtu.be/WLD8AKsOK-Y', episode: 61 },
   // 第 62 期（2026-12-21 回填）
   'the-line-the-author-never-wrote': { url: 'https://youtu.be/Eq0wCLA5xFo', episode: 62 },
+  // 第 63 期（2026-12-22 回填）
+  'the-precision-of-fiction': { url: 'https://youtu.be/DtTwrQ-OwGk', episode: 63 },
+  // 第 64 期（2026-12-28 回填）
+  'the-firewall-of-obsolescence': { url: 'https://youtu.be/KQbNHlEm2XM', episode: 64 },
+  // 第 65 期（2026-12-28 回填）
+  'the-penalty-of-decency': { url: 'https://youtu.be/T-i-YblARnE', episode: 65 },
+  // 第 66 期（2026-12-28 回填）
+  'the-book-that-became-cheap': { url: 'https://youtu.be/dw4LAugXzA8', episode: 66 },
+  // 第 67 期（2026-12-28 回填）
+  'the-armor-of-jokes': { url: 'https://youtu.be/Uv8oZJ8ivVU', episode: 67 },
 };
 
 /** 「不做-清单指南类」：明确不会制作视频，永久留空 */
