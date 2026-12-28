@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-28",
+  "file": "_inbox/2026-12-28.json",
+  "books": [
+    {
+      "slug": "the-fire-next-time",
+      "field": "时间检验",
+      "evidence": "1963 年由 Dial Press 首版（英文维基独立条目与百度百科中译本条目互证），距今 63 年，满足首次出版 ≥5 年。"
+    },
+    {
+      "slug": "the-fire-next-time",
+      "field": "维基百科独立条目",
+      "evidence": "英文维基百科有独立条目 The Fire Next Time（经镜像 wikioedia.org 核对全文）：1963 年 Dial Press 出版，收录两篇散文 My Dungeon Shook: Letter to my Nephew on the One Hundredth Anniversary of the Emancipation 与 Down at the Cross: Letter from a Region of My Mind；两文分别首刊于 The Progressive 与 The New Yorker。"
+    },
+    {
+      "slug": "the-fire-next-time",
+      "field": "Goodreads 评分与评价人数",
+      "evidence": "Goodreads 主条目 4.55 / 132,892 ratings、13,658 reviews（检索日 2026-12-28），满足 ≥4.0 且 ≥5000。"
+    },
+    {
+      "slug": "the-fire-next-time",
+      "field": "权威书评媒体长评",
+      "evidence": "The New York Times Book Review 长评称其为 'sermon, ultimatum, confession, deposition, testament, and chronicle…all presented in searing, brilliant prose'；The Guardian 评价 '身为美国人、身为黑人到底意味着什么，鲍德温对此的描述可能是二十世纪最雄辩、最有说服力的'；书中第二篇原刊于 The New Yorker（1962）。"
+    },
+    {
+      "slug": "the-fire-next-time",
+      "field": "权威机构书单",
+      "evidence": "入选美国国会图书馆 'Books That Shaped America'（塑造美国的书）展览清单（豆瓣书单转载该展览目录，条目列 The Fire Next Time, Vintage 1992，9.1/236 人评价为英文版豆瓣评分，不作计分依据）。"
+    },
+    {
+      "slug": "the-fire-next-time",
+      "field": "中文版核验与未计入项",
+      "evidence": "正式中文版《下一次将是烈火》吴琦译，人民文学出版社 2019-08，ISBN 9787020143740（中国海洋大学图书馆 MARC 与百度百科互证）；豆瓣 8.2 / 1,364 人评价（未达 ≥8.5 门槛，如实标注不计入门槛）；微信读书推荐值未获取。"
+    },
+    {
+      "slug": "steps-to-an-ecology-of-mind",
+      "field": "时间检验",
+      "evidence": "1972 年由 Chandler Publishing Company 首版（Google Books 馆藏记录、LSE 馆藏说明与英文维基互证），距今 54 年，满足首次出版 ≥5 年。"
+    },
+    {
+      "slug": "steps-to-an-ecology-of-mind",
+      "field": "维基百科独立条目",
+      "evidence": "英文维基百科有独立条目 Steps to an Ecology of Mind（Google Books 所引维基说明：'Steps to an Ecology of Mind is a collection of Gregory Bateson's short works over his long and varied career'，主题涵盖人类学、控制论、精神病学与认识论）。"
+    },
+    {
+      "slug": "steps-to-an-ecology-of-mind",
+      "field": "权威书评媒体长评",
+      "evidence": "The New York Review of Books 刊出 D. W. Harding 长评：'This collection amounts to a retrospective exhibition of a working life... he examines the nature of the mind, seeing it not as a nebulous something, somehow lodged somewhere in the body of each man, but as a network of interactions relating the individual with his society and his species and with the universe at large.'"
+    },
+    {
+      "slug": "steps-to-an-ecology-of-mind",
+      "field": "顶尖大学课程必读书",
+      "evidence": "伦敦政治经济学院 LSE 课程阅读清单 AN287 Environmental Anthropology、AN383 Anthropology, Art, and Poetics、AN404 Anthropology: Theory and Ethnography 均列本书为课程读物；加州大学圣塔芭芭拉分校 UCSB ENGL 236 'Studies in Literary Criticism and Theory: Ecology and Psychology' 将本书列为课程理论灵感来源。"
+    },
+    {
+      "slug": "steps-to-an-ecology-of-mind",
+      "field": "出版社与中文版核验",
+      "evidence": "2000 年 University of Chicago Press 重版（ISBN 0226039056/0226039064，533 页）；正式中文版《心灵生态学导论》殷晓蓉译，北京师范大学出版社 2023，ISBN 9787303248032，南开大学图书馆 MARC 标注统一题名 Steps to an ecology of mind。"
+    },
+    {
+      "slug": "steps-to-an-ecology-of-mind",
+      "field": "评分记录（未计入项）",
+      "evidence": "Goodreads 4.26 / 1,547 ratings（评分 ≥4.0 但评价人数未达 5000，如实标注不计入门槛）；豆瓣中文版评分未获取；Google Scholar 单书引用数未获取，未作计分。"
+    }
+  ]
+}

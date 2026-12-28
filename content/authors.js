@@ -2937,7 +2937,24 @@ export const authors = {
   ideas_en: ['The Orient is not a natural geographical fact but an other constructed by Western discourse and power',
     'Knowledge and power are inseparable: apparently neutral scholarship can serve domination',
     'Cultural identities form in relation to their opposites; only concrete human experience can dissolve essentialist labels']
-}
+},
+  'gregory-bateson': {
+    name_en: 'Gregory Bateson',
+    name_zh: '格雷戈里·贝特森',
+    life: '1904–1980',
+    nationality_zh: '英国',
+    nationality_en: 'British',
+    role_zh: '人类学家、控制论学者',
+    role_en: 'Anthropologist and cybernetician',
+    bio_zh: '英国人类学家与控制论先驱，梅西控制论会议核心成员，将系统论与信息论引入人类学、精神病学与生态学。他提出的「双重束缚」与「产生差异的差异」重塑了人们对心智、沟通与信息本质的理解。',
+    bio_en: 'English anthropologist and a pioneer of cybernetics, a core member of the Macy Conferences who brought systems theory and information theory into anthropology, psychiatry, and ecology. His notions of the double bind and "a difference which makes a difference" reshaped how mind, communication, and information are understood.',
+    ideas_zh: ['信息是「产生差异的差异」，心智存在于关系网络而非个体内部',
+      '「地图不等于疆域」：认识论的谬误会酿成生态与社会的危机',
+      '双重束缚：相互矛盾的命令如何制造无法脱身的沟通困境'],
+    ideas_en: ['Information is "a difference which makes a difference"; mind inhabits relational networks rather than isolated individuals',
+      'The map is not the territory: epistemological error produces ecological and social crisis',
+      'The double bind: how contradictory injunctions create inescapable communicative predicaments']
+  }
 };
 
 export default authors;
