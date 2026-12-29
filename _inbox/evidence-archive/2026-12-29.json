@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-29",
+  "file": "_inbox/2026-12-29.json",
+  "books": [
+    {
+      "slug": "the-age-of-spiritual-machines",
+      "field": "时间检验",
+      "evidence": "1999 年由 Viking Press 首版（英文维基独立条目与 Penguin 版本信息互证），距今 27 年，满足首次出版 ≥5 年。"
+    },
+    {
+      "slug": "the-age-of-spiritual-machines",
+      "field": "维基百科独立条目",
+      "evidence": "英文维基百科有独立条目 The Age of Spiritual Machines，确认作者 Ray Kurzweil、Viking Press、1999 年 1 月 1 日首版，并概述其人工智能与人类未来主题。https://en.wikipedia.org/wiki/The_Age_of_Spiritual_Machines"
+    },
+    {
+      "slug": "the-age-of-spiritual-machines",
+      "field": "权威书评媒体长评",
+      "evidence": "John Searle 在 The New York Review of Books 发表书评 'I Married a Computer'（1999-04-08），对本书的机器意识与中文房间式论点提出严肃反驳；Colin McGinn 在 The New York Times 发表 'Hello, HAL'（1999-01-03）。https://en.wikipedia.org/wiki/The_Age_of_Spiritual_Machines#Reception"
+    },
+    {
+      "slug": "the-age-of-spiritual-machines",
+      "field": "中文版核验与未计入项",
+      "evidence": "正式中文版《机器之心》，胡晓姣、张温卓玛、吴纯洁译，中信出版集团 2016 年 4 月，ISBN 9787508658964。Goodreads 3.89 / 4,738 ratings，未达到 ≥4.0 且 ≥5,000 门槛，不计入权威认可项。"
+    },
+    {
+      "slug": "the-age-of-revolution",
+      "field": "时间检验",
+      "evidence": "1962 年由 George Weidenfeld & Nicolson 首版（英文维基独立条目与出版社书目信息互证），距今 64 年，满足首次出版 ≥5 年。"
+    },
+    {
+      "slug": "the-age-of-revolution",
+      "field": "维基百科独立条目",
+      "evidence": "英文维基百科有本书独立条目 The Age of Revolution: Europe 1789–1848，确认作者 Eric Hobsbawm、1962 年首版，以及法国大革命与工业革命构成的双元革命论点。https://en.wikipedia.org/wiki/The_Age_of_Revolution:_Europe_1789%E2%80%931848"
+    },
+    {
+      "slug": "the-age-of-revolution",
+      "field": "Goodreads 评分与评价人数",
+      "evidence": "Goodreads 主条目 4.22 / 9,133 ratings（检索日 2026-12-29），满足 ≥4.0 且 ≥5,000。https://www.goodreads.com/book/show/11905201"
+    },
+    {
+      "slug": "the-age-of-revolution",
+      "field": "中文版核验",
+      "evidence": "正式中文版《革命的年代：1789—1848》，王章辉译，中信出版集团 2017 年 7 月版，ISBN 9787508674612；豆瓣分数未获取，不编造。https://book.cppinfo.cn/Encyclopedias/home/Index/3185975"
+    }
+  ]
+}

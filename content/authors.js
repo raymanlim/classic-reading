@@ -2954,6 +2954,23 @@ export const authors = {
     ideas_en: ['Information is "a difference which makes a difference"; mind inhabits relational networks rather than isolated individuals',
       'The map is not the territory: epistemological error produces ecological and social crisis',
       'The double bind: how contradictory injunctions create inescapable communicative predicaments']
+  },
+  'eric-j-hobsbawm': {
+    name_en: 'Eric J. Hobsbawm',
+    name_zh: '艾瑞克·霍布斯鲍姆',
+    life: '1917–2012',
+    nationality_zh: '英国',
+    nationality_en: 'British',
+    role_zh: '历史学家、马克思主义史学代表人物',
+    role_en: 'Historian and a leading figure in Marxist historiography',
+    bio_zh: '英国历史学家，伦敦大学伯贝克学院教授，英国国家学术院院士。他以「年代四部曲」串起 1789 年至 1991 年的世界历史，并以「被发明的传统」「民族与民族主义」等研究影响现代史学。其写作把宏观社会结构、日常生活与政治事件放在同一视野中，是二十世纪最有影响力的公共史学家之一。',
+    bio_en: 'British historian and professor at Birkbeck, University of London, and a Fellow of the British Academy. His four-volume Ages sequence surveys world history from 1789 to 1991, while work such as The Invention of Tradition and Nations and Nationalism since 1780 has shaped modern historiography. He brought macroscopic social structures, everyday life, and political events into a single field of vision, becoming one of the most influential public historians of the twentieth century.',
+    ideas_zh: ['以法国大革命与工业革命构成的「双元革命」解释现代世界的形成',
+      '「长十九世纪」：把政治、经济、社会与文化放进同一历史时段',
+      '民族主义、资本主义与大众政治是彼此塑造的现代力量'],
+    ideas_en: ['The twin revolutions of France and industry explain the making of the modern world',
+      'The long nineteenth century places politics, economy, society, and culture within one historical period',
+      'Nationalism, capitalism, and mass politics are mutually formative modern forces']
   }
 };
 
