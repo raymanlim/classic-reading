@@ -47,5 +47,27 @@ export const batch = [
     tags: ["fiction","novel","novel-of-ideas","dystopia","politics"],
     topics: ["literature","power-and-politics","democracy-and-liberty"],
     co_authors: []
+  },
+  {
+    slug: 'the-burnout-society',
+    category: 'philosophy',
+    title_zh: '倦怠社会',
+    title_en: 'The Burnout Society',
+    author: 'byung-chul-han',
+    author_zh: '韩炳哲',
+    author_en: 'Byung-Chul Han',
+    nationality_zh: '德国/韩国',
+    nationality_en: 'Germany / South Korea',
+    year: 2010,
+    original_language: 'de',
+    tier: 'list',
+    source: 'daily',
+    list_category_zh: '每日推荐',
+    list_category_en: 'Daily Pick',
+    theme_zh: '从规训到自我剥削：功绩主体为何在过量的肯定性中燃尽自己',
+    theme_en: 'From discipline to self-exploitation: why the achievement subject burns out under excess positivity',
+    tags: ["philosophy","society","power","attention","capitalism","critical-thinking","modern-world"],
+    topics: ["philosophy","modern-society","attention-and-depth"],
+    co_authors: []
   }
 ];

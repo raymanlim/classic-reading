@@ -2984,7 +2984,20 @@ export const authors = {
     ideas_en: ['The twin revolutions of France and industry explain the making of the modern world',
       'The long nineteenth century places politics, economy, society, and culture within one historical period',
       'Nationalism, capitalism, and mass politics are mutually formative modern forces']
-  }
+  },
+  'byung-chul-han': {
+    name_en: 'Byung-Chul Han',
+    name_zh: '韩炳哲',
+    life: '1959–',
+    nationality_zh: '德国/韩国',
+    nationality_en: 'German / South Korean',
+    role_zh: '哲学家、文化理论家',
+    role_en: 'Philosopher and cultural theorist',
+    bio_zh: '1959 年生于韩国首尔，早年学习冶金学，后赴德国研习哲学、德国文学与天主教神学，1994 年以海德格尔研究获弗莱堡大学博士学位。曾任教于巴塞尔大学、卡尔斯鲁厄建筑与艺术大学，2012 年起任柏林艺术大学教授。其写作回归哲学的批判传统，以短篇随笔形式诊断数字时代的功绩、倦怠、爱欲与透明性，代表作有《倦怠社会》《他者的消失》《爱欲之死》《妥协社会》等，被译成数十种语言。',
+    bio_en: 'Born in Seoul in 1959, Byung-Chul Han first studied metallurgy before moving to Germany to study philosophy, German literature, and Catholic theology. He earned his doctorate at the University of Freiburg in 1994 with a thesis on Heidegger and has taught at the University of Basel, the Karlsruhe University of Arts and Design, and, since 2012, the Berlin University of the Arts. Writing short, sharply argued essays in the critical philosophical tradition, he diagnoses achievement, exhaustion, erotic life, and transparency in the digital age. His books include The Burnout Society, The Disappearance of the Other, The Agony of Eros, and The Palliative Society, translated into dozens of languages.',
+    ideas_zh: ['规训社会已被以「能够」为指令的功绩社会取代', '抑郁与倦怠源于过量肯定性导致的自我剥削，而非外部他者压迫', '深度无聊与沉思能力是抵抗持续激活的精神条件'],
+    ideas_en: ['The disciplinary society has been replaced by an achievement society governed by "you can"', 'Depression and burnout stem from self-exploitation under excess positivity rather than oppression by an Outside', 'Profound boredom and the capacity for contemplation are conditions of resistance to permanent activation']
+  },
 };
 
 export default authors;

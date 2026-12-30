@@ -61,6 +61,31 @@
       "slug": "the-dispossessed",
       "field": "中文版核验",
       "evidence": "正式简体中文版《一无所有》陶雪蕾译，四川科学技术出版社 2009 年（世界科幻大师丛书），ISBN 9787536468320；另一版《失去一切的人》陶雪蕾译，北京联合出版公司 2017 年，ISBN 9787550281929。入库 title_zh 采用《一无所有》。"
+    },
+    {
+      "slug": "the-burnout-society",
+      "field": "时间检验",
+      "evidence": "德文原著 Müdigkeitsgesellschaft 于 2010 年 10 月 4 日由 Matthes & Seitz Berlin 首版，距今 16 年，满足首次出版 ≥5 年。"
+    },
+    {
+      "slug": "the-burnout-society",
+      "field": "维基百科独立条目",
+      "evidence": "英文维基百科有本书独立条目 The Burnout Society，确认作者 Byung-Chul Han、德文原名 Müdigkeitsgesellschaft、2010 年 Matthes & Seitz Berlin 首版、Erik Butler 英译 2015 年由 Stanford University Press（Stanford Briefs）出版、已译成 35 种以上语言。https://en.wikipedia.org/wiki/The_Burnout_Society"
+    },
+    {
+      "slug": "the-burnout-society",
+      "field": "出版社与中文版核验",
+      "evidence": "Stanford University Press 官方出版物 The Burnout Society（英文版 2015，Erik Butler 译，Goethe-Institut 资助翻译；Williams College 哲学系公开摘录 PDF 版权页可核）；正式中文版《倦怠社会》王一力译，中信出版社 2019 年 6 月（见识城邦·韩炳哲作品系列）。"
+    },
+    {
+      "slug": "the-burnout-society",
+      "field": "读者评分（如实记录，未达自动选题门槛）",
+      "evidence": "豆瓣《倦怠社会》（王一力译，中信出版社 2019-06）7.7 分 / 6,075 人评价（多抓鱼与高校图书馆馆藏推荐页互证 7.7–7.8 分 / 6,075 人），未达自动选题 ≥8.5 门槛；得到 App 电子版用户推荐指数 4.5 / 355 个评分；Goodreads 评分未获取。本书系用户指定单本上线，非自动轮转选题，按实核验后直上。"
+    },
+    {
+      "slug": "the-burnout-society",
+      "field": "学界与媒体评价背景",
+      "evidence": "法国哲学家 Alain Badiou、Will Davies（Inside Higher Ed 引述）等学者对韩炳哲著作作出公开回应；西班牙《国家报》称其为「德国哲学界的一颗新星」。以上仅作影响力背景，不单独计入权威认可门槛。"
     }
   ]
 }
