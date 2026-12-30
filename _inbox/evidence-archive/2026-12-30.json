@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-30",
+  "file": "_inbox/2026-12-30.json",
+  "books": [
+    {
+      "slug": "the-education-of-henry-adams",
+      "field": "时间检验",
+      "evidence": "1907 年由作者以私人版印行，1918 年作者去世后由 Houghton Mifflin 商业出版，距今 108 年，满足首次出版 ≥5 年。"
+    },
+    {
+      "slug": "the-education-of-henry-adams",
+      "field": "维基百科独立条目",
+      "evidence": "英文维基百科有本书独立条目 The Education of Henry Adams，确认作者 Henry Adams、出版社 Houghton Mifflin、1918 年出版、1919 年普利策奖及 Modern Library 二十世纪百佳非虚构第一名。https://en.wikipedia.org/wiki/The_Education_of_Henry_Adams"
+    },
+    {
+      "slug": "the-education-of-henry-adams",
+      "field": "权威奖项",
+      "evidence": "1919 年 Pulitzer Prize for Biography or Autobiography（普利策奖官方获奖页 pulitzer.org/winners/henry-adams 明确列出 The Education of Henry Adams, by Henry Adams (Houghton)），满足权威奖项项。"
+    },
+    {
+      "slug": "the-education-of-henry-adams",
+      "field": "出版社与中文版核验",
+      "evidence": "英文初版 Houghton Mifflin（1918）；正式中文版《亨利·亚当斯的教育》，周荣胜译，中国社会科学出版社 2003 年 1 月；另有中国青年出版社 2014 年刘琳红译本。"
+    },
+    {
+      "slug": "the-education-of-henry-adams",
+      "field": "评分与未计入项",
+      "evidence": "Goodreads 主条目 3.63 / 5,079 ratings，未达 ≥4.0 门槛；豆瓣《亨利·亚当斯的教育》（中国社会科学出版社 2003，周荣胜译）7.5 分且评价人数不足，未达 ≥8.5 且 ≥1000 门槛。两项如实记录，不计入权威认可。"
+    },
+    {
+      "slug": "the-education-of-henry-adams",
+      "field": "背景补充",
+      "evidence": "Modern Library 1998 年「20 世纪百佳英文非虚构」榜单列本书第 1 名（见英文维基百科条目）；该榜单不在门槛②指定清单内，仅作影响力背景，不单独计分。"
+    },
+    {
+      "slug": "the-dispossessed",
+      "field": "时间检验",
+      "evidence": "1974 年由 Harper & Row 首版（英文维基百科独立条目 infobox 与 ISBN 0-06-012563-2 互证），距今 52 年，满足首次出版 ≥5 年。"
+    },
+    {
+      "slug": "the-dispossessed",
+      "field": "维基百科独立条目",
+      "evidence": "英文维基百科有本书独立条目 The Dispossessed（副标题 An Ambiguous Utopia），确认作者 Ursula K. Le Guin、1974 年 Harper & Row 首版、双星球设定与 Hugo / Locus / Nebula 三项最佳长篇小说奖。https://en.wikipedia.org/wiki/The_Dispossessed"
+    },
+    {
+      "slug": "the-dispossessed",
+      "field": "豆瓣评分与评价人数",
+      "evidence": "豆瓣《一无所有》（陶雪蕾译，四川科学技术出版社 2009-09）8.9 分 / 1,497 人评价；另一正式中文版《失去一切的人》（陶雪蕾译，北京联合出版公司 2017-11）8.8 分 / 2,817 人评价。两版本均满足 ≥8.5 且 ≥1000。"
+    },
+    {
+      "slug": "the-dispossessed",
+      "field": "Goodreads 评分与评价人数",
+      "evidence": "Goodreads 主条目 The Dispossessed: An Ambiguous Utopia 4.26 / 144,909 ratings（检索日 2026-12-30），满足 ≥4.0 且 ≥5,000。https://www.goodreads.com/book/show/13651.The_Dispossessed"
+    },
+    {
+      "slug": "the-dispossessed",
+      "field": "权威奖项",
+      "evidence": "1975 年 Hugo Award for Best Novel、1975 年 Nebula Award for Best Novel、1975 年 Locus Award for Best Novel 三奖同获（英文维基百科条目 Awards 表）；并入选 Prometheus Award Hall of Fame。"
+    },
+    {
+      "slug": "the-dispossessed",
+      "field": "中文版核验",
+      "evidence": "正式简体中文版《一无所有》陶雪蕾译，四川科学技术出版社 2009 年（世界科幻大师丛书），ISBN 9787536468320；另一版《失去一切的人》陶雪蕾译，北京联合出版公司 2017 年，ISBN 9787550281929。入库 title_zh 采用《一无所有》。"
+    }
+  ]
+}

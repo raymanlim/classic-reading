@@ -2955,6 +2955,19 @@ export const authors = {
       'The map is not the territory: epistemological error produces ecological and social crisis',
       'The double bind: how contradictory injunctions create inescapable communicative predicaments']
   },
+  'henry-adams': {
+    name_en: 'Henry Adams',
+    name_zh: '亨利·亚当斯',
+    life: '1838–1918',
+    nationality_zh: '美国',
+    nationality_en: 'American',
+    role_zh: '历史学家、记者、小说家',
+    role_en: 'Historian, journalist and novelist',
+    bio_zh: '美国历史学家与作家，约翰·亚当斯的曾孙、约翰·昆西·亚当斯的孙子。毕业于哈佛学院，曾任《北美评论》编辑、哈佛大学中世纪与欧美史教授，并任美国历史学会主席。其九卷本《美国史》（1889—1891）以史料扎实与文风著称；晚年以第三人称写成《亨利·亚当斯的教育》（1918），自嘲式地追问十九世纪的教育如何面对二十世纪的技术加速，去世后获 1919 年普利策奖，并被 Modern Library 列为二十世纪百佳英文非虚构之首。',
+    bio_en: 'American historian and writer, great-grandson of John Adams and grandson of John Quincy Adams. He graduated from Harvard College, edited The North American Review, taught medieval and American history at Harvard, and served as president of the American Historical Association. His nine-volume History of the United States during the Administrations of Jefferson and Madison (1889–1891) is noted for its documentary command and literary style. In his later years he wrote The Education of Henry Adams (1918) in the third person, ironically examining how a nineteenth-century education confronted the technological acceleration of the twentieth century; it won the 1919 Pulitzer Prize and was ranked first on Modern Library\'s list of the century\'s best English-language nonfiction.',
+    ideas_zh: ['正规教育可能训练出与时代脱节的心智习惯，教育的核心是心智对变化的回应能力', '以「圣母」与「发电机」对照意义统一的中世纪秩序与由能量、速度主导的近代世界', '技术加速产生的是文明节奏的失衡，而非单纯的知识总量增加'],
+    ideas_en: ['Formal education may train habits of mind out of step with the age; education is fundamentally the mind\'s capacity to respond to change', 'The Virgin and the dynamo contrast a medieval order of shared meaning with a modern world driven by energy and velocity', 'Technological acceleration produces an imbalance of civilizational tempo, not merely an increase in knowledge']
+  },
   'eric-j-hobsbawm': {
     name_en: 'Eric J. Hobsbawm',
     name_zh: '艾瑞克·霍布斯鲍姆',
