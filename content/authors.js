@@ -2998,6 +2998,23 @@ export const authors = {
     ideas_zh: ['规训社会已被以「能够」为指令的功绩社会取代', '抑郁与倦怠源于过量肯定性导致的自我剥削，而非外部他者压迫', '深度无聊与沉思能力是抵抗持续激活的精神条件'],
     ideas_en: ['The disciplinary society has been replaced by an achievement society governed by "you can"', 'Depression and burnout stem from self-exploitation under excess positivity rather than oppression by an Outside', 'Profound boredom and the capacity for contemplation are conditions of resistance to permanent activation']
   },
+  'john-von-neumann': {
+    name_en: 'John von Neumann',
+    name_zh: '约翰·冯·诺伊曼',
+    life: '1903–1957',
+    nationality_zh: '匈牙利裔美国',
+    nationality_en: 'Hungarian-American',
+    role_zh: '数学家、计算机科学奠基人',
+    role_en: 'Mathematician and a founder of computer science',
+    bio_zh: '二十世纪最重要的数学家之一，1903 年生于布达佩斯，1930 年代赴普林斯顿高等研究院，参与曼哈顿计划。他提出冯·诺伊曼体系结构，奠定现代通用计算机的组织框架，并在博弈论、量子力学、遍历论与元胞自动机等领域留下奠基性工作。1955—1956 年为耶鲁大学西利曼讲座准备的未完成讲稿于 1958 年以《计算机与人脑》出版，首次从逻辑与统计数学角度系统比较人造自动机与神经系统的信息处理方式，成为计算神经科学与人工智能思想史的重要原始文献。',
+    bio_en: 'One of the most important mathematicians of the twentieth century, born in Budapest in 1903 and later based at the Institute for Advanced Study in Princeton, where he also worked on the Manhattan Project. He formulated the von Neumann architecture that underpins modern general-purpose computers and made foundational contributions to game theory, quantum mechanics, ergodic theory, and cellular automata. The unfinished manuscript prepared for Yale\'s Silliman Lectures in 1955–1956 was published posthumously in 1958 as The Computer and the Brain, the first systematic comparison of artificial automata and nervous systems from the standpoint of logic and statistics, and a foundational document in the history of cognitive science and artificial intelligence.',
+    ideas_zh: ['冯·诺伊曼体系结构：存储程序与指令、数据同处一格的组织原则',
+    '人脑同时具有数字与模拟两种成分，其通信语言是统计性的，而非数学的精确语言',
+    '低精度元件可通过大规模并行与统计可靠性构成高可靠的信息处理系统'],
+    ideas_en: ['The von Neumann architecture: stored programs with instructions and data in a common memory',
+    'The brain combines digital and analog aspects, communicating in a peculiar statistical language rather than the exact language of mathematics',
+    'Low-precision components can yield high reliability through massive parallelism and statistical organization']
+  },
 };
 
 export default authors;

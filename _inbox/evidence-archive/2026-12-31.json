@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-31",
+  "file": "_inbox/2026-12-31.json",
+  "books": [
+    {
+      "slug": "regarding-the-pain-of-others",
+      "field": "时间检验",
+      "evidence": "2003 年由 Farrar, Straus and Giroux 首次出版（英文维基百科条目 infobox 与《纽约时报书评》2003-03-11 书评互证），距今 23 年，满足首次出版 ≥5 年。Books 全量池标 2002 年（对应 2002 年 12 月 9 日《纽约客》先行刊发的长文 Looking at War），入库按正式成书年 2003 修正。"
+    },
+    {
+      "slug": "regarding-the-pain-of-others",
+      "field": "维基百科独立条目",
+      "evidence": "英文维基百科有本书独立条目 Regarding the Pain of Others，确认作者 Susan Sontag、出版社 Farrar, Straus and Giroux、2003 年出版、131 页、National Book Critics Circle Award 提名，并明确该书是继 On Photography 之后对自身观点的修订与反思。https://en.wikipedia.org/wiki/Regarding_the_Pain_of_Others"
+    },
+    {
+      "slug": "regarding-the-pain-of-others",
+      "field": "Goodreads 评分与评价人数",
+      "evidence": "Goodreads 英文主条目 Regarding the Pain of Others 为 4.10 / 25,213 ratings、2,693 reviews（检索日 2026-12-31），满足 ≥4.0 且 ≥5,000。https://www.goodreads.com/book/show/441284"
+    },
+    {
+      "slug": "regarding-the-pain-of-others",
+      "field": "权威书评媒体长评",
+      "evidence": "《纽约时报书评》2003-03-23 刊发 John Leonard 长评 Not What Happened but Why（https://www.nytimes.com/2003/03/23/books/review/023LEONAT.html）；《纽约时报》Books of the Times 2003-03-11 另刊 A Writer Who Begs to Differ...With Herself 专评。两篇均围绕本书对战争影像与旁观者伦理的论证展开。"
+    },
+    {
+      "slug": "regarding-the-pain-of-others",
+      "field": "权威奖项与中文版核验",
+      "evidence": "National Book Critics Circle Award 提名（英文维基百科条目 Reception 段）；正式简体中文版《关于他人的痛苦》黄灿然译，上海译文出版社 2006 年 6 月初版、2018 年 3 月再版，ISBN 9787532775781，国家出版发行信息公共服务平台可核。"
+    },
+    {
+      "slug": "regarding-the-pain-of-others",
+      "field": "评分与未计入项",
+      "evidence": "豆瓣《关于他人的痛苦》（上海译文出版社，黄灿然译）8.4 分，未达 ≥8.5 门槛；得到 App 电子版显示 8.3 豆瓣评分、用户推荐指数 4.3 / 11 个评分。以上如实记录，不计入权威认可。"
+    },
+    {
+      "slug": "the-computer-and-the-brain",
+      "field": "时间检验",
+      "evidence": "冯·诺伊曼为耶鲁大学 Silliman 讲座准备的未完成讲稿，1957 年 2 月作者去世后，于 1958 年由 Yale University Press 首次出版，距今 68 年，满足首次出版 ≥5 年。"
+    },
+    {
+      "slug": "the-computer-and-the-brain",
+      "field": "维基百科独立条目",
+      "evidence": "英文维基百科有本书独立条目 The Computer and the Brain，确认作者 John von Neumann、出版社 Yale University Press、1958 年首版、96 页、Silliman 讲座讲稿，2000 年第二版由 Paul 与 Patricia Churchland 作序、2012 年第三版由 Ray Kurzweil 作序。https://en.wikipedia.org/wiki/The_Computer_and_the_Brain"
+    },
+    {
+      "slug": "the-computer-and-the-brain",
+      "field": "学术引用",
+      "evidence": "Google Scholar 本书独立引用条目显示 Cited by 3352（2012 年耶鲁大学出版社版，检索日 2026-12-31），满足学术类 ≥1000 引用。https://scholar.google.com/citations?view_op=view_citation&hl=en&user=6kEXBa0AAAAJ&citation_for_view=6kEXBa0AAAAJ:qjMakFHDy7sC"
+    },
+    {
+      "slug": "the-computer-and-the-brain",
+      "field": "课程书单与出版社",
+      "evidence": "Yale University Press / Silliman Memorial Lectures Series 出版；中文版《计算机与人脑》列入《教育部基础教育课程教材发展中心 中小学生阅读指导目录（2020 年版）》（见百度百科词条引用）；商务印书馆「汉译世界学术名著丛书」1965 年甘子玉译本、2022 年王文浩译本（ISBN 9787100207027），南开大学、浙江工商大学等高校图书馆均有馆藏。"
+    },
+    {
+      "slug": "the-computer-and-the-brain",
+      "field": "评分与未计入项",
+      "evidence": "Goodreads 英文主条目 3.91 / 881 ratings，未达 ≥4.0 且 ≥5,000 门槛；豆瓣《计算机与人脑》（商务印书馆 1965，甘子玉译）8.2 分 / 374 人评价，未达 ≥8.5 且 ≥1000 门槛。两项如实记录，不计入权威认可。"
+    }
+  ]
+}
