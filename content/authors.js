@@ -3015,6 +3015,40 @@ export const authors = {
     'The brain combines digital and analog aspects, communicating in a peculiar statistical language rather than the exact language of mathematics',
     'Low-precision components can yield high reliability through massive parallelism and statistical organization']
   },
+  'marvin-minsky': {
+    name_en: 'Marvin Minsky',
+    name_zh: '马文·明斯基',
+    life: '1927–2016',
+    nationality_zh: '美国',
+    nationality_en: 'American',
+    role_zh: '认知科学家、人工智能先驱',
+    role_en: 'Cognitive scientist and a founder of artificial intelligence',
+    bio_zh: '1927 年生于纽约，1950 年获哈佛大学数学学士、1954 年获普林斯顿大学数学博士，1958 年起任教于麻省理工学院。1959 年与约翰·麦卡锡共同创立 MIT 人工智能实验室，是人工智能领域首位图灵奖得主，并参与早期神经网络学习机、机械手与机器人研究。他提出「心智社会」理论，主张心智由大量简单代理协同构成；2006 年出版《情感机器》，进一步把情绪解释为心智为不同问题类型切换的思维方式，对认知科学与人工智能哲学影响深远。',
+    bio_en: 'Born in New York in 1927, Marvin Minsky earned a BA in mathematics from Harvard in 1950 and a PhD from Princeton in 1954, joining the MIT faculty in 1958. In 1959 he co-founded MIT\'s Artificial Intelligence Laboratory with John McCarthy and later became the first Turing Award laureate in AI. His work spanned early neural-network learning machines, robotic hands, and knowledge representation. He proposed the Society of Mind theory, holding that mind arises from the collaboration of many simple agents, and in The Emotion Machine (2006) argued that emotions are ways of thinking switched on for different kinds of problems — a lasting influence on cognitive science and the philosophy of AI.',
+    ideas_zh: ['心智社会：智能由大量不具备思维的简单代理组织而成',
+    '情绪不是理性的对立面，而是大脑针对不同问题类型启用的不同思维方式',
+    '批评家—选择器架构与「手提箱」式的概念拆解方法'],
+    ideas_en: ['Society of Mind: intelligence is organised from many simple agents that are not themselves intelligent',
+    'Emotions are not opposed to reason but ways of thinking activated for different problem types',
+    'Critic-and-selector architectures and the method of unpacking "suitcase words"']
+  },
+  'eric-schlosser': {
+    name_en: 'Eric Schlosser',
+    name_zh: '艾里克·施洛瑟',
+    life: '1959–',
+    nationality_zh: '美国',
+    nationality_en: 'American',
+    role_zh: '调查记者、非虚构作家',
+    role_en: 'Investigative journalist and nonfiction author',
+    bio_zh: '1959 年生于纽约，普林斯顿大学历史学学士、牛津大学奥里尔学院英国近代史硕士，长期为《大西洋月刊》等媒体撰写调查报道。代表作包括《快餐国家》《大麻的疯狂》与《指挥与控制：核武器、大马士革事故与安全假象》。他习惯以具体行业与制度为切口，结合解密档案、事故报告、访谈与现场还原，追问技术系统与商业或官僚组织如何共同制造出被日常化的风险。',
+    bio_en: 'Born in New York in 1959, Eric Schlosser earned a history degree from Princeton and an MLitt in British imperial history from Oriel College, Oxford, before writing investigative reporting for The Atlantic Monthly and other outlets. He is the author of Fast Food Nation, Reefer Madness, and Command and Control: Nuclear Weapons, the Damascus Accident, and the Illusion of Safety. His method combines declassified records, accident reports, interviews, and scene-by-scene reconstruction to examine how technical systems and bureaucratic or commercial institutions jointly produce risks that become normalised.',
+    ideas_zh: ['以事故与现场细节切入，揭示制度性风险而非归咎于单个责任人',
+    '复杂防护与保密惯例本身可能制造新的失效路径',
+    '「可接受风险」是机构在压力与权衡中协商出的判断，而非纯技术阈值'],
+    ideas_en: ['Use accidents and on-the-ground detail to expose institutional risk rather than individual blame',
+    'Layered safeguards and secrecy practices can themselves create new failure paths',
+    '"Acceptable risk" is an institutional judgment negotiated under pressure, not a purely technical threshold']
+  },
 };
 
 export default authors;

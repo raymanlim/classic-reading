@@ -1,0 +1,61 @@
+{
+  "date": "2027-01-01",
+  "file": "_inbox/2027-01-01.json",
+  "books": [
+    {
+      "slug": "the-emotion-machine",
+      "field": "时间检验",
+      "evidence": "英文原版 The Emotion Machine: Commonsense Thinking, Artificial Intelligence, and the Future of the Human Mind 由 Simon & Schuster 于 2006 年 11 月 7 日首次出版，距今 20 年，满足首次出版 ≥5 年；正式中文版《情感机器》由王文革、程玉婷、李小刚译，浙江人民出版社 2016 年 1 月出版（ISBN 9787213069420）。"
+    },
+    {
+      "slug": "the-emotion-machine",
+      "field": "维基百科独立条目",
+      "evidence": "英文维基百科有本书独立条目 The Emotion Machine，确认作者 Marvin Minsky、出版社 Simon & Schuster、2006 年出版、ISBN 9780743276634，并概述其「情绪是不同思维方式」的核心论点与 Richard Restak 在 The Washington Post 的书评。https://en.wikipedia.org/wiki/The_Emotion_Machine"
+    },
+    {
+      "slug": "the-emotion-machine",
+      "field": "≥2 所顶尖大学课程必读书",
+      "evidence": "MIT OpenCourseWare 6.868J The Society of Mind（Fall 2011，Marvin Minsky 主讲）以本书 [EM] 为核心教材，按周指定 Introduction、Chapter 1–6 等阅读；MIT 24.263 The Nature of Creativity（Fall 2005）将本书列为 Required Readings；斯坦福大学人工智能实验室 CS 21N Can Machines Know? Can Machines Feel? 将本书列为 Suggested Course Material 并指定 Chapter 1 必读；罗切斯特大学 CSC 191/291 列为课程阅读。四所高校互证，满足 ≥2 所顶尖大学课程必读。"
+    },
+    {
+      "slug": "the-emotion-machine",
+      "field": "权威书评媒体长评",
+      "evidence": "神经学家 Richard Restak 在 The Washington Post 于 2006-12-17 刊发长评 Mind Over Matter，评价本书「把其他复杂心智活动 parsing 成更简单元素」的工作出色，同时批评其对脑机制的联系较弱；The Baltimore Sun 与 San Francisco Chronicle 亦有书评（亚马逊 Editorial Reviews 引述）。"
+    },
+    {
+      "slug": "the-emotion-machine",
+      "field": "评分与未计入项",
+      "evidence": "Goodreads 英文主条目为 3.79 / 748 ratings（检索日 2027-01-01），未达 ≥4.0 且 ≥5,000 ratings 门槛；豆瓣《情感机器》评分与评价人数未获取。以上如实记录，不计入权威认可门槛，权威认可由维基百科独立条目 + ≥2 所顶尖大学课程必读 + 权威媒体长评凑足。"
+    },
+    {
+      "slug": "command-and-control",
+      "field": "时间检验",
+      "evidence": "英文原版 Command and Control: Nuclear Weapons, the Damascus Accident, and the Illusion of Safety 由 Penguin Press 于 2013 年 9 月 17 日首次出版，距今 13 年，满足首次出版 ≥5 年；正式中文版《指挥与控制：核武器、大马士革事故与安全假象》张金勇译，社会科学文献出版社·甲骨文 2021 年 2 月出版（ISBN 9787520166911）。"
+    },
+    {
+      "slug": "command-and-control",
+      "field": "维基百科独立条目",
+      "evidence": "英文维基百科有本书独立条目 Command and Control (book)，确认作者 Eric Schlosser、出版社 Penguin Press、出版日 2013-09-17、632 页、2014 年 Pulitzer Prize for History 入围，并引述 The New York Times 书评与 Lee H. Hamilton 评价。https://en.wikipedia.org/wiki/Command_and_Control_(book)"
+    },
+    {
+      "slug": "command-and-control",
+      "field": "Goodreads 评分与评价人数",
+      "evidence": "Goodreads 主条目 Command and Control 为 4.27 / 15,232 ratings、1,649 reviews（检索日 2027-01-01），满足 ≥4.0 且 ≥5,000 ratings 门槛。https://www.goodreads.com/book/show/18904395-command-and-control"
+    },
+    {
+      "slug": "command-and-control",
+      "field": "权威奖项",
+      "evidence": "普利策奖官网列本书为 2014 Pulitzer Prize for History Finalist（https://pulitzer.org/finalists/eric-schlosser）；另获 2013 California Book Award for Nonfiction 金奖、2014 Lionel Gelber Prize 提名、2014 Andrew Carnegie Medal for Nonfiction 提名（Goodreads 书籍荣誉栏）。"
+    },
+    {
+      "slug": "command-and-control",
+      "field": "权威书评媒体长评",
+      "evidence": "The New Yorker 刊发 Louis Menand 长评，称「Command and Control is how nonfiction should be written」；The Financial Times 称其为「近年来最让人夜不能寐的图书之一」；The New York Times 书评称其「disquieting but riveting」；The Guardian 刊发 Ed Pilkington 评；中文版官方页面亦汇集上述媒体评语。"
+    },
+    {
+      "slug": "command-and-control",
+      "field": "中文版读者评分与未计入项",
+      "evidence": "豆瓣《指挥与控制：核武器、大马士革事故与安全假象》（社科文献出版社 2021，张金勇译，subject/35093994）8.5 分 / 213 人评价；另一图书馆推荐页曾录 8.9 分 / 87 人评价（时点不同）。评价人数未达 ≥1000 门槛，如实记录、不计入权威认可。"
+    }
+  ]
+}
